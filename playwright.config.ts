@@ -1,6 +1,20 @@
 import { defineConfig, devices } from '@playwright/test';
 
 const port = 4179;
+const large = { viewport: { width: 1440, height: 900 } };
+/** Chromium by default. `BROWSER=firefox` or `BROWSER=webkit` runs the same tests in another. */
+const projects = {
+  chromium: [
+    { name: 'desktop', use: { ...devices['Desktop Chrome'], ...large } },
+    { name: 'mobile', use: devices['Pixel 7'], grep: /@mobile/ },
+  ],
+  firefox: [{ name: 'firefox', use: { ...devices['Desktop Firefox'], ...large } }],
+  webkit: [
+    { name: 'webkit', use: { ...devices['Desktop Safari'], ...large } },
+    { name: 'webkit-mobile', use: devices['iPhone 14'], grep: /@mobile/ },
+  ],
+}[process.env.BROWSER ?? 'chromium'];
+
 export default defineConfig({
   testDir: 'e2e',
   fullyParallel: true,
@@ -13,11 +27,5 @@ export default defineConfig({
     port,
     reuseExistingServer: false,
   },
-  projects: [
-    {
-      name: 'desktop',
-      use: { ...devices['Desktop Chrome'], viewport: { width: 1440, height: 900 } },
-    },
-    { name: 'mobile', use: devices['Pixel 7'], grep: /@mobile/ },
-  ],
+  projects,
 });

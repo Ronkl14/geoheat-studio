@@ -1,16 +1,22 @@
+import { readFile } from 'node:fs/promises';
 import { test as base, expect, type Page } from '@playwright/test';
 
 const TILE = `<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256"><rect width="256" height="256" fill="#d7e3ea" stroke="#c3d2da"/></svg>`;
 
+type Fixtures = { external: string[]; allowFailedRequests: boolean };
 /** Replaces the external services, and fails a test on any console problem or unexpected request. */
-export const test = base.extend<{ external: string[] }>({
+export const test = base.extend<Fixtures>({
+  /** For tests that cause failures on purpose, which the browser itself logs as errors. */
+  allowFailedRequests: [false, { option: true }],
   external: [
-    async ({ page }, use) => {
+    async ({ page, allowFailedRequests }, use) => {
       const problems: string[] = [];
       const external: string[] = [];
       page.on('pageerror', (error) => problems.push(error.message));
       page.on('console', (message) => {
-        if (['error', 'warning'].includes(message.type())) problems.push(message.text());
+        const text = message.text();
+        if (allowFailedRequests && text.startsWith('Failed to load resource')) return;
+        if (['error', 'warning'].includes(message.type())) problems.push(text);
       });
       page.on('request', (request) => {
         const url = new URL(request.url());
@@ -34,7 +40,6 @@ export const test = base.extend<{ external: string[] }>({
 export { expect };
 
 export async function openFile(page: Page, name: string, content: string | Buffer) {
-  await page.getByRole('tab', { name: 'Data' }).click();
   await page.getByLabel('Data file').setInputFiles({
     name,
     mimeType: 'application/octet-stream',
@@ -42,9 +47,36 @@ export async function openFile(page: Page, name: string, content: string | Buffe
   });
 }
 
-/** Number shown for "Mapped rows" in the summary. */
-export const mappedRows = (page: Page) =>
-  page.locator('.figures div', { hasText: 'Mapped rows' }).locator('dd');
+/** Number of rows on the map, as shown in the toolbar. */
+export const mappedRows = (page: Page) => page.locator('.document-count b');
+
+/** Opens a tab, and first the panel that holds it when that is closed, as on phones. */
+export async function openTab(page: Page, name: string) {
+  const isSetup = ['Data', 'Columns', 'Places'].includes(name);
+  if (!(await page.locator(isSetup ? '.side.left' : '.side.right').isVisible())) {
+    const phone = page.locator('.bottom-bar');
+    if (await phone.isVisible())
+      await phone.getByRole('button', { name: isSetup ? 'Data' : 'Explore' }).click();
+    else await page.getByRole('button', { name: isSetup ? 'Data panel' : 'Explore panel' }).click();
+  }
+  await page.getByRole('tab', { name }).click();
+}
+
+/** Answers place searches with real responses recorded by `npm run verify:geocoding -- --live`. */
+export async function replayGeocoder(page: Page, extra: Record<string, unknown[]> = {}) {
+  const { answers } = JSON.parse(await readFile('tests/fixtures/geo/nominatim.json', 'utf8')) as {
+    answers: Record<string, unknown[]>;
+  };
+  const requests: URL[] = [];
+  await page.route('https://nominatim.openstreetmap.org/**', (route) => {
+    const url = route.request().url();
+    requests.push(new URL(url));
+    const json = extra[new URL(url).searchParams.get('q')!] ?? answers[url];
+    if (!json) throw new Error(`No recorded answer for ${url}`);
+    return route.fulfill({ json, headers: { 'access-control-allow-origin': '*' } });
+  });
+  return requests;
+}
 
 /** Share of heatmap pixels that are clearly visible. */
 export const heatCoverage = (page: Page) =>

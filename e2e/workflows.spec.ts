@@ -1,5 +1,5 @@
 import { readFile } from 'node:fs/promises';
-import { download, expect, heatCoverage, mappedRows, openFile, test } from './fixtures';
+import { download, expect, heatCoverage, mappedRows, openFile, openTab, test } from './fixtures';
 
 const VALID = `city,lat,lon,cases,species,date
 Lisbon,38.72,-9.14,12,Fox,2023-04-01
@@ -25,6 +25,7 @@ test('imports a CSV file and suggests the columns @mobile', async ({ page, exter
   await expect(page.getByLabel('Category')).toHaveValue('species');
   await expect(page.getByText('What happened to your 4 rows')).toBeVisible();
   await expect(mappedRows(page)).toHaveText('4');
+  await openTab(page, 'Summary');
   await expect(page.locator('.stats')).toContainText('52');
   expect(
     external.filter((url) => !/tile\.openstreetmap\.org\/\d+\/\d+\/\d+\.png$/.test(url)),
@@ -49,7 +50,7 @@ test('imports an Excel file and switches sheets', async ({ page }) => {
   // The demo has the same number of rows, so wait for the import itself.
   await expect(page.getByRole('tab', { name: 'Columns' })).toHaveAttribute('aria-selected', 'true');
   await expect(mappedRows(page)).toHaveText('337');
-  await page.getByRole('tab', { name: 'Data' }).click();
+  await openTab(page, 'Data');
   await expect(page.getByText('The workbook has 2 sheets.')).toBeVisible();
   await expect(page.getByLabel('Sheet')).toHaveValue('Survey');
   await page.getByLabel('Sheet').selectOption('About');
@@ -74,7 +75,7 @@ test('explains problems in a partly invalid file', async ({ page }) => {
   await expect(page.locator('.records tbody tr').nth(2)).toContainText('6', { useInnerText: true });
   await page.getByLabel('Leave out exact duplicate rows').check();
   await expect(mappedRows(page)).toHaveText('2');
-  await page.getByRole('tab', { name: 'Data' }).click();
+  await openTab(page, 'Data');
   await expect(page.getByText('The column name "count" is repeated.')).toBeVisible();
 
   const problems = await download(page, 'Rows not on the map');
@@ -118,10 +119,10 @@ test('maps columns by hand', async ({ page }) => {
 test('filters by category and date @mobile', async ({ page }) => {
   await openFile(page, 'cases.csv', VALID);
   await expect(mappedRows(page)).toHaveText('4');
-  await page.getByRole('tab', { name: 'Filter' }).click();
+  await openTab(page, 'Filter');
   await page.locator('.checks').getByLabel('Dog').uncheck();
   await expect(mappedRows(page)).toHaveText('2');
-  await page.getByLabel('Year').selectOption('2024');
+  await page.getByLabel('Year', { exact: true }).selectOption('2024');
   await expect(mappedRows(page)).toHaveText('1');
   const { content } = await download(page, 'Mapped rows');
   expect(content.toString().trim().split('\r\n')).toHaveLength(2);
@@ -143,16 +144,20 @@ test('the legend toggles categories and the summary follows the visible area', a
   await expect(mappedRows(page)).not.toHaveText('337');
   await legend.getByRole('button', { name: 'Waterbirds' }).click();
   await expect(mappedRows(page)).toHaveText('337');
-  await page.getByText('Visible area').click();
-  await expect(mappedRows(page)).toHaveText('337');
-  await page.getByRole('tab', { name: 'Style' }).click();
+  await page.getByLabel('Visible area only').check();
+  const summary = page.locator('.figures dd').first();
+  await expect(summary).toHaveText('337');
+  await openTab(page, 'Style');
   await page.getByLabel('Group nearby markers').check();
   await page.locator('.cluster').first().click();
-  await expect(mappedRows(page)).not.toHaveText('337');
+  await openTab(page, 'Summary');
+  await page.getByLabel('Visible area only').check();
+  await expect(summary).not.toHaveText('337');
+  await expect(mappedRows(page)).toHaveText('337');
 });
 
 test('changes the appearance and resets it', async ({ page }) => {
-  await page.getByRole('tab', { name: 'Style' }).click();
+  await openTab(page, 'Style');
   await expect.poll(() => heatCoverage(page)).toBeGreaterThan(0);
   const before = await heatCoverage(page);
   await page.getByRole('slider', { name: 'Radius' }).fill('50');
@@ -162,8 +167,8 @@ test('changes the appearance and resets it', async ({ page }) => {
   await expect(page.locator('.cluster')).toHaveCount(0);
   await page.getByLabel('Group nearby markers').check();
   await expect(page.locator('.cluster').first()).toBeVisible();
-  for (const basemap of ['standard', 'humanitarian', 'outline']) {
-    await page.locator('.panel').getByLabel('Base map').selectOption(basemap);
+  for (const basemap of ['Standard', 'Humanitarian', 'Land outline']) {
+    await page.locator('.choices label', { hasText: basemap }).click();
     await expect(page.locator('.map')).toHaveClass(/leaflet-container/);
   }
   await expect(page.locator('.leaflet-tile-pane canvas')).toBeVisible();
@@ -193,8 +198,8 @@ test('clicking a marker lists every record at that spot', async ({ page }) => {
   await openFile(page, 'same.csv', 'place,lat,lon,count\nA,10,20,1\nB,10,20,2');
   await expect(mappedRows(page)).toHaveText('2');
   const box = (await page.locator('.map').boundingBox())!;
-  // A single location is centered in the area next to the legend and below the toolbar.
-  await page.mouse.click(box.x + box.width / 2 + (215 - 40) / 2, box.y + box.height / 2 + 10);
+  // A single location is centered in the area between the legend and the map controls.
+  await page.mouse.click(box.x + box.width / 2 + (220 - 64) / 2, box.y + box.height / 2 - 6);
   await expect(page.locator('.popup-count')).toHaveText('2 records');
 });
 
@@ -203,6 +208,7 @@ test('matches place names only after confirmation', async ({ page }) => {
   await page.route('https://nominatim.openstreetmap.org/**', async (route) => {
     const query = new URL(route.request().url()).searchParams.get('q')!;
     queries.push(query);
+    // The country is recognized, so it limits the search instead of joining the text.
     if (query.startsWith('Slow')) await new Promise((resolve) => setTimeout(resolve, 1500));
     const results = {
       Cambridge: [
@@ -226,8 +232,8 @@ test('matches place names only after confirmation', async ({ page }) => {
   expect(queries, 'nothing is searched without a click').toEqual([]);
 
   await page.getByRole('button', { name: 'Search', exact: true }).click();
-  await expect(page.getByText('2 possible locations')).toBeVisible();
-  await expect(page.locator('.insights .figures dd').first()).toHaveText('0');
+  await expect(page.getByText('Several places have this name')).toBeVisible();
+  await expect(mappedRows(page)).toHaveText('0');
   await page.getByRole('button', { name: /Massachusetts/ }).click();
   await expect(mappedRows(page)).toHaveText('2');
   await expect(page.getByText('2 places left to match.')).toBeVisible();
@@ -267,10 +273,10 @@ test('exports the map as an image', async ({ page }) => {
 test('removes a dataset and loads the demo again', async ({ page }) => {
   await openFile(page, 'cases.csv', VALID);
   await expect(mappedRows(page)).toHaveText('4');
-  await page.getByRole('tab', { name: 'Data' }).click();
+  await openTab(page, 'Data');
   await page.getByRole('button', { name: 'Remove dataset' }).click();
   await expect(page.getByText('No data yet')).toBeVisible();
-  await expect(page.getByRole('tab')).toHaveCount(1);
+  await expect(page.getByRole('tab')).toHaveCount(0);
   await page.locator('.map-message').getByRole('button', { name: 'Load the demo dataset' }).click();
   await expect(mappedRows(page)).toHaveText('337');
 });
@@ -283,7 +289,7 @@ test('a large file stays responsive', async ({ page }) => {
   );
   await openFile(page, 'large.csv', ['lat,lon,value', ...rows].join('\n'));
   await expect(mappedRows(page)).toHaveText('50,000');
-  await page.getByRole('tab', { name: 'Style' }).click();
+  await openTab(page, 'Style');
   // Thousands of markers are grouped even though grouping is off by default.
   await expect(page.locator('.cluster').first()).toBeVisible();
   await page.getByRole('slider', { name: 'Radius' }).fill('30');
@@ -295,6 +301,8 @@ test('keyboard: tabs, export menu and help dialog', async ({ page }) => {
   await page.keyboard.press('ArrowRight');
   await expect(page.getByRole('tab', { name: 'Columns' })).toBeFocused();
   await expect(page.getByLabel('Latitude', { exact: true })).toBeVisible();
+  await page.keyboard.press('End');
+  await expect(page.getByRole('tab', { name: 'Places' })).toBeFocused();
   await page.getByRole('button', { name: 'Export' }).press('Enter');
   await expect(page.getByRole('button', { name: 'Map image' })).toBeVisible();
   await page.keyboard.press('Escape');
@@ -303,4 +311,49 @@ test('keyboard: tabs, export menu and help dialog', async ({ page }) => {
   await expect(page.getByRole('dialog', { name: 'Mapping your own data' })).toBeVisible();
   await page.keyboard.press('Escape');
   await expect(page.getByRole('dialog')).toHaveCount(0);
+});
+
+test('panels and the table take turns, and keep the data in view @mobile', async ({ page }) => {
+  await openFile(page, 'cases.csv', VALID);
+  await expect(mappedRows(page)).toHaveText('4');
+  await openTab(page, 'Columns');
+  await page.getByRole('button', { name: 'Table', exact: true }).click();
+  await expect(page.locator('.records tbody tr')).toHaveCount(4);
+  await expect(page.locator('.records')).toBeInViewport({ ratio: 0.9 });
+  await page.waitForTimeout(300); // A late redraw of removed markers would throw here.
+  if (await page.locator('.bottom-bar').isVisible()) {
+    await expect(page.locator('.side.left')).toBeHidden();
+    await openTab(page, 'Filter');
+    await expect(page.locator('.records')).toBeHidden();
+  }
+  // The view was not moved by hand, so the data is fitted again to the space that is left.
+  const heat = () =>
+    page.locator('.leaflet-heat-pane canvas').evaluate((c) => (c as HTMLCanvasElement).toDataURL());
+  await page.waitForTimeout(300);
+  const refitted = await heat();
+  await page.getByRole('button', { name: 'Fit to data' }).click();
+  await page.waitForTimeout(500);
+  expect(await heat(), 'the data was already fitted').toBe(refitted);
+});
+
+test('resizing keeps a view that was moved by hand', async ({ page }) => {
+  await openFile(page, 'cases.csv', VALID);
+  await expect(mappedRows(page)).toHaveText('4');
+  const scale = page.locator('.leaflet-control-scale-line');
+  const fitted = await scale.textContent();
+  await page.getByRole('button', { name: 'Zoom in' }).click();
+  await expect(scale).not.toHaveText(fitted!);
+  const zoomed = await scale.textContent();
+  await page.getByRole('button', { name: 'Explore panel' }).click();
+  await page.waitForTimeout(300);
+  await expect(scale).toHaveText(zoomed!);
+});
+
+test('data around the world fits on a small map @mobile', async ({ page }) => {
+  await openFile(page, 'world.csv', 'lat,lon\n61.2,-149.9\n-33.9,151.2');
+  await expect(mappedRows(page)).toHaveText('2');
+  await openTab(page, 'Summary');
+  await page.getByRole('button', { name: 'Fit to data' }).click();
+  await page.getByLabel('Visible area only').check();
+  await expect(page.locator('.figures dd').first()).toHaveText('2');
 });
