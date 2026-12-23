@@ -711,6 +711,8 @@ th {
   margin: var(--s3) var(--s3) 0;
 }
 .panel {
+  /* Keeps visually hidden inputs inside, or focusing one would scroll the whole page. */
+  position: relative;
   display: flex;
   flex: 1;
   flex-direction: column;

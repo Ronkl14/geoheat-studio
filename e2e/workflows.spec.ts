@@ -357,3 +357,16 @@ test('data around the world fits on a small map @mobile', async ({ page }) => {
   await page.getByLabel('Visible area only').check();
   await expect(page.locator('.figures dd').first()).toHaveText('2');
 });
+
+test('no control makes the page itself scroll @mobile', async ({ page }) => {
+  const header = page.locator('header').first();
+  for (const tab of ['Style', 'Filter', 'Columns', 'Data']) {
+    await openTab(page, tab);
+    const inputs = page.locator('.panel:visible').locator('input, select, button');
+    for (let i = 0; i < (await inputs.count()); i++) await inputs.nth(i).focus();
+    expect((await header.boundingBox())!.y, tab).toBe(0);
+  }
+  const size = page.viewportSize()!;
+  const scrollable = await page.evaluate(() => document.documentElement.scrollHeight);
+  expect(scrollable).toBeLessThanOrEqual(size.height);
+});
