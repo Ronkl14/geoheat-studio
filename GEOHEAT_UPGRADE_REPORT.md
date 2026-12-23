@@ -2,6 +2,8 @@
 
 23 December 2026. Baseline: commit `ee7c944`. Version 0.1.0 → 0.2.0.
 
+_This describes the first round of work. The interface, the place search and the test coverage changed again afterwards: see [QA_AND_DESIGN_REPORT.md](QA_AND_DESIGN_REPORT.md)._
+
 ## 1. Initial audit
 
 The project was small and tidy, and the baseline build, lint, formatting, type check and 8 unit tests all passed. The live site served the same JavaScript bundle as a local build of that commit. The problems below were not covered by those tests. Items marked ✔ were reproduced on the original code; the others were found by reading it.
