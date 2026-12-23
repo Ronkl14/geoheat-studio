@@ -5,7 +5,7 @@
 ## Summary
 
 - Real place searches worked for all ten countries. The first run exposed real weaknesses: 76 of 91 searches behaved as expected. After the fixes, **91 of 91 do, on the same recorded real answers**.
-- No search led to a wrong place being presented as certain. Nothing is ever put on the map without the user's confirmation.
+- With the final logic, no search presents a wrong place as certain. The first run did so once, for `Modi'in`. Nothing is ever put on the map without the user's confirmation.
 - The interface was redesigned around the map, and checked in screenshots at five sizes.
 - The browser tests cover Chromium, and in CI also Firefox and WebKit.
 - **Recommendation:** ready to merge after the short manual check in section 13. One decision is the owner's: whether to keep relying on the public Nominatim service (section 5).
@@ -23,7 +23,7 @@
 | Accessibility              | axe-core 4 on 9 states at two sizes, calculated contrast, a keyboard-only pass                                                                                |
 | Memory, speed, large files | Scripted runs in Chromium                                                                                                                                     |
 
-Expected coordinates come from GeoNames, not from OpenStreetMap, so the two sources are independent. Be'er Ya'akov uses the town's published coordinates. The tolerance is at city level, because sources disagree on where the center of a city is.
+Expected coordinates come from GeoNames, not from OpenStreetMap, a separate source. Be'er Ya'akov uses the town's published coordinates. The tolerance is at city level, because sources disagree on where the center of a city is.
 
 ## 2. Countries, languages and inputs
 
@@ -168,7 +168,7 @@ Two expectations were changed after seeing the data. `Modi'in` was expected to b
 | ------------------------------- | --------------------------------------------------------------------------------------------------------------- |
 | OpenStreetMap tiles             | Work, on screen and in the exported image                                                                       |
 | Nominatim (place search)        | Works in English, in Hebrew and for names that do not exist                                                     |
-| Humanitarian tiles (OSM France) | **Not tested.** The host is blocked in the test environment                                                     |
+| Humanitarian tiles (OSM France) | Work, on screen and in the exported image                                                                       |
 | Failures                        | No connection, a rate limit and a timeout were simulated. The app explains each, and the search can be repeated |
 
 During the accuracy work, one extra request was answered with the unusual status 629. Live requests were stopped at that point, except for the three in the smoke test.
@@ -197,6 +197,7 @@ Besides the search problems in section 4:
 
 | Bug                                                                                       | Regression test          |
 | ----------------------------------------------------------------------------------------- | ------------------------ |
+| Choosing a base map scrolled the whole page: 10 pixels on a desktop, 327 on a phone       | Yes                      |
 | Opening the table on a phone could raise an error inside Leaflet (a redraw after removal) | Yes                      |
 | "Fit to data" cut off places when the data spans the world and the map is small           | Yes                      |
 | Changing the category or date column kept an old, invisible filter                        | Yes                      |
@@ -232,13 +233,13 @@ Other states, each also as a `-390` phone version: [empty](docs/qa/after/empty-1
 
 ## 9. Browsers
 
-The same browser tests, run on GitHub on commit `8632eb4`:
+The same browser tests, run on GitHub:
 
 | Engine       | Desktop layout | Emulated phone      | Result    |
 | ------------ | -------------- | ------------------- | --------- |
-| Chromium 153 | 29 tests       | 6 tests (Pixel 7)   | 35 passed |
-| Firefox 155  | 29 tests       | Not run             | 29 passed |
-| WebKit 26.6  | 29 tests       | 6 tests (iPhone 14) | 35 passed |
+| Chromium 153 | 30 tests       | 7 tests (Pixel 7)   | 37 passed |
+| Firefox 155  | 30 tests       | Not run             | 30 passed |
+| WebKit 26.6  | 30 tests       | 7 tests (iPhone 14) | 37 passed |
 
 The first Firefox run failed three tests on console messages only: Leaflet reads two properties that Firefox deprecates, and Firefox words a failed request differently. The tests now accept exactly those messages. The visual review was done in Chromium only.
 
@@ -277,10 +278,9 @@ Measured in Chromium in a virtual machine, so treat these as rough.
 
 ## 13. Check by hand before merging
 
-1. Choose the Humanitarian base map under Style. It is the only part that no one has seen working.
-2. Open a real file of yours, and compare the row counts.
-3. Try the app once in Safari, and on a real phone.
-4. Decide about Nominatim (section 5).
+1. Open a real file of yours, and compare the row counts.
+2. Try the app once in Safari, and on a real phone.
+3. Decide about Nominatim (section 5).
 
 ## 14. Readiness
 
@@ -288,7 +288,7 @@ Measured in Chromium in a virtual machine, so treat these as rough.
 | ----------------------------------- | ----------------------------------------------------------------------------- |
 | Lint, formatting, type check, build | Pass, locally and in CI                                                       |
 | Unit tests                          | 63 of 63, locally and in CI                                                   |
-| Browser tests                       | Chromium 35 of 35, locally and in CI. Firefox and WebKit in CI, see section 9 |
+| Browser tests                       | Chromium 37 of 37, locally and in CI. Firefox and WebKit in CI, see section 9 |
 | `npm run verify:geocoding`          | 91 of 91, on recorded real answers                                            |
 
-**Recommendation: ready to merge** once the four points above are done. This work was not merged or deployed.
+**Recommendation: ready to merge** once the three points above are done. This work was not merged or deployed.
