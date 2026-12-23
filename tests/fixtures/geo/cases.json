@@ -1,0 +1,1170 @@
+[
+  {
+    "place": "ירושלים",
+    "region": "",
+    "country": "ישראל",
+    "area": "Jerusalem, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 31.769,
+      "lng": 35.2163,
+      "source": "GeoNames 281184"
+    },
+    "km": 12
+  },
+  {
+    "place": "תל אביב",
+    "region": "",
+    "country": "ישראל",
+    "area": "Tel Aviv, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.0809,
+      "lng": 34.7806,
+      "source": "GeoNames 293397"
+    },
+    "km": 12
+  },
+  {
+    "place": "חיפה",
+    "region": "",
+    "country": "ישראל",
+    "area": "Haifa, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.8184,
+      "lng": 34.9885,
+      "source": "GeoNames 294801"
+    },
+    "km": 12
+  },
+  {
+    "place": "באר שבע",
+    "region": "",
+    "country": "ישראל",
+    "area": "Be'er Sheva, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 31.2518,
+      "lng": 34.7913,
+      "source": "GeoNames 295530"
+    },
+    "km": 12
+  },
+  {
+    "place": "באר יעקב",
+    "region": "",
+    "country": "ישראל",
+    "area": "Be'er Ya'akov, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 31.944,
+      "lng": 34.839,
+      "source": "Published town coordinates (not in the GeoNames extract)"
+    },
+    "km": 12
+  },
+  {
+    "place": "רחובות",
+    "region": "",
+    "country": "ישראל",
+    "area": "Rehovot, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 31.8942,
+      "lng": 34.812,
+      "source": "GeoNames 293725"
+    },
+    "km": 12
+  },
+  {
+    "place": "ראשון לציון",
+    "region": "",
+    "country": "ישראל",
+    "area": "Rishon LeZion, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 31.971,
+      "lng": 34.7894,
+      "source": "GeoNames 293703"
+    },
+    "km": 12
+  },
+  {
+    "place": "פתח תקווה",
+    "region": "",
+    "country": "ישראל",
+    "area": "Petah Tikva, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.0871,
+      "lng": 34.8875,
+      "source": "GeoNames 293918"
+    },
+    "km": 12
+  },
+  {
+    "place": "רמת גן",
+    "region": "",
+    "country": "ישראל",
+    "area": "Ramat Gan, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.0823,
+      "lng": 34.8107,
+      "source": "GeoNames 293788"
+    },
+    "km": 12
+  },
+  {
+    "place": "אשדוד",
+    "region": "",
+    "country": "ישראל",
+    "area": "Ashdod, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 31.7921,
+      "lng": 34.6497,
+      "source": "GeoNames 295629"
+    },
+    "km": 12
+  },
+  {
+    "place": "אשקלון",
+    "region": "",
+    "country": "ישראל",
+    "area": "Ashkelon, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 31.6693,
+      "lng": 34.5715,
+      "source": "GeoNames 295620"
+    },
+    "km": 12
+  },
+  {
+    "place": "נתניה",
+    "region": "",
+    "country": "ישראל",
+    "area": "Netanya, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.3329,
+      "lng": 34.8599,
+      "source": "GeoNames 294071"
+    },
+    "km": 12
+  },
+  {
+    "place": "אילת",
+    "region": "",
+    "country": "ישראל",
+    "area": "Eilat, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 29.5581,
+      "lng": 34.9482,
+      "source": "GeoNames 295277"
+    },
+    "km": 12
+  },
+  {
+    "place": "טבריה",
+    "region": "",
+    "country": "ישראל",
+    "area": "Tiberias, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.7922,
+      "lng": 35.5312,
+      "source": "GeoNames 293322"
+    },
+    "km": 12
+  },
+  {
+    "place": "צפת",
+    "region": "",
+    "country": "ישראל",
+    "area": "Safed, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.9646,
+      "lng": 35.496,
+      "source": "GeoNames 293100"
+    },
+    "km": 12
+  },
+  {
+    "place": "קריית שמונה",
+    "region": "",
+    "country": "ישראל",
+    "area": "Kiryat Shmona, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 33.2073,
+      "lng": 35.5721,
+      "source": "GeoNames 293825"
+    },
+    "km": 12
+  },
+  {
+    "place": "מודיעין",
+    "region": "",
+    "country": "ישראל",
+    "area": "Modi'in, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 31.8939,
+      "lng": 35.015,
+      "source": "GeoNames 282926"
+    },
+    "km": 12
+  },
+  {
+    "place": "שדרות",
+    "region": "",
+    "country": "ישראל",
+    "area": "Sderot, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 31.525,
+      "lng": 34.5969,
+      "source": "GeoNames 293619"
+    },
+    "km": 12
+  },
+  {
+    "place": "הרצליה",
+    "region": "",
+    "country": "ישראל",
+    "area": "Herzliya, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.1663,
+      "lng": 34.8254,
+      "source": "GeoNames 294778"
+    },
+    "km": 12
+  },
+  {
+    "place": "נס ציונה",
+    "region": "",
+    "country": "ישראל",
+    "area": "Ness Ziona, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 31.9293,
+      "lng": 34.7987,
+      "source": "GeoNames 294074"
+    },
+    "km": 12
+  },
+  {
+    "place": "גבעתיים",
+    "region": "",
+    "country": "ישראל",
+    "area": "Givatayim, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.0722,
+      "lng": 34.8125,
+      "source": "GeoNames 294999"
+    },
+    "km": 12
+  },
+  {
+    "place": "מצפה רמון",
+    "region": "",
+    "country": "ישראל",
+    "area": "Mitzpe Ramon, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 30.6094,
+      "lng": 34.8011,
+      "source": "GeoNames 294166"
+    },
+    "km": 12
+  },
+  {
+    "place": "כפר סבא",
+    "region": "",
+    "country": "ישראל",
+    "area": "Kfar Saba, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.175,
+      "lng": 34.9069,
+      "source": "GeoNames 294514"
+    },
+    "km": 12
+  },
+  {
+    "place": "רעננה",
+    "region": "",
+    "country": "ישראל",
+    "area": "Ra'anana, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.1836,
+      "lng": 34.8739,
+      "source": "GeoNames 293807"
+    },
+    "km": 12
+  },
+  {
+    "place": "Jerusalem",
+    "region": "",
+    "country": "",
+    "area": "Jerusalem, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 31.769,
+      "lng": 35.2163,
+      "source": "GeoNames 281184"
+    },
+    "km": 12
+  },
+  {
+    "place": "Tel Aviv",
+    "region": "",
+    "country": "",
+    "area": "Tel Aviv, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.0809,
+      "lng": 34.7806,
+      "source": "GeoNames 293397"
+    },
+    "km": 12
+  },
+  {
+    "place": "Haifa",
+    "region": "",
+    "country": "",
+    "area": "Haifa, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.8184,
+      "lng": 34.9885,
+      "source": "GeoNames 294801"
+    },
+    "km": 12
+  },
+  {
+    "place": "Be'er Sheva",
+    "region": "",
+    "country": "",
+    "area": "Be'er Sheva, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 31.2518,
+      "lng": 34.7913,
+      "source": "GeoNames 295530"
+    },
+    "km": 12
+  },
+  {
+    "place": "Be'er Ya'akov",
+    "region": "",
+    "country": "",
+    "area": "Be'er Ya'akov, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 31.944,
+      "lng": 34.839,
+      "source": "Published town coordinates (not in the GeoNames extract)"
+    },
+    "km": 12
+  },
+  {
+    "place": "Rehovot",
+    "region": "",
+    "country": "",
+    "area": "Rehovot, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 31.8942,
+      "lng": 34.812,
+      "source": "GeoNames 293725"
+    },
+    "km": 12
+  },
+  {
+    "place": "Rishon LeZion",
+    "region": "",
+    "country": "",
+    "area": "Rishon LeZion, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 31.971,
+      "lng": 34.7894,
+      "source": "GeoNames 293703"
+    },
+    "km": 12
+  },
+  {
+    "place": "Petah Tikva",
+    "region": "",
+    "country": "",
+    "area": "Petah Tikva, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.0871,
+      "lng": 34.8875,
+      "source": "GeoNames 293918"
+    },
+    "km": 12
+  },
+  {
+    "place": "Ramat Gan",
+    "region": "",
+    "country": "",
+    "area": "Ramat Gan, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.0823,
+      "lng": 34.8107,
+      "source": "GeoNames 293788"
+    },
+    "km": 12
+  },
+  {
+    "place": "Ashdod",
+    "region": "",
+    "country": "",
+    "area": "Ashdod, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 31.7921,
+      "lng": 34.6497,
+      "source": "GeoNames 295629"
+    },
+    "km": 12
+  },
+  {
+    "place": "Ashkelon",
+    "region": "",
+    "country": "",
+    "area": "Ashkelon, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 31.6693,
+      "lng": 34.5715,
+      "source": "GeoNames 295620"
+    },
+    "km": 12
+  },
+  {
+    "place": "Netanya",
+    "region": "",
+    "country": "",
+    "area": "Netanya, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.3329,
+      "lng": 34.8599,
+      "source": "GeoNames 294071"
+    },
+    "km": 12
+  },
+  {
+    "place": "Eilat",
+    "region": "",
+    "country": "",
+    "area": "Eilat, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 29.5581,
+      "lng": 34.9482,
+      "source": "GeoNames 295277"
+    },
+    "km": 12
+  },
+  {
+    "place": "Tiberias",
+    "region": "",
+    "country": "",
+    "area": "Tiberias, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.7922,
+      "lng": 35.5312,
+      "source": "GeoNames 293322"
+    },
+    "km": 12
+  },
+  {
+    "place": "Safed",
+    "region": "",
+    "country": "",
+    "area": "Safed, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.9646,
+      "lng": 35.496,
+      "source": "GeoNames 293100"
+    },
+    "km": 12
+  },
+  {
+    "place": "Kiryat Shmona",
+    "region": "",
+    "country": "",
+    "area": "Kiryat Shmona, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 33.2073,
+      "lng": 35.5721,
+      "source": "GeoNames 293825"
+    },
+    "km": 12
+  },
+  {
+    "place": "Modi'in",
+    "region": "",
+    "country": "",
+    "area": "Modi'in, Israel",
+    "expect": "no-town",
+    "at": {
+      "lat": 31.8939,
+      "lng": 35.015,
+      "source": "GeoNames 282926"
+    },
+    "km": 12
+  },
+  {
+    "place": "Sderot",
+    "region": "",
+    "country": "",
+    "area": "Sderot, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 31.525,
+      "lng": 34.5969,
+      "source": "GeoNames 293619"
+    },
+    "km": 12
+  },
+  {
+    "place": "Herzliya",
+    "region": "",
+    "country": "",
+    "area": "Herzliya, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.1663,
+      "lng": 34.8254,
+      "source": "GeoNames 294778"
+    },
+    "km": 12
+  },
+  {
+    "place": "Ness Ziona",
+    "region": "",
+    "country": "",
+    "area": "Ness Ziona, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 31.9293,
+      "lng": 34.7987,
+      "source": "GeoNames 294074"
+    },
+    "km": 12
+  },
+  {
+    "place": "Givatayim",
+    "region": "",
+    "country": "",
+    "area": "Givatayim, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.0722,
+      "lng": 34.8125,
+      "source": "GeoNames 294999"
+    },
+    "km": 12
+  },
+  {
+    "place": "Mitzpe Ramon",
+    "region": "",
+    "country": "",
+    "area": "Mitzpe Ramon, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 30.6094,
+      "lng": 34.8011,
+      "source": "GeoNames 294166"
+    },
+    "km": 12
+  },
+  {
+    "place": "Kfar Saba",
+    "region": "",
+    "country": "",
+    "area": "Kfar Saba, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.175,
+      "lng": 34.9069,
+      "source": "GeoNames 294514"
+    },
+    "km": 12
+  },
+  {
+    "place": "Ra'anana",
+    "region": "",
+    "country": "",
+    "area": "Ra'anana, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.1836,
+      "lng": 34.8739,
+      "source": "GeoNames 293807"
+    },
+    "km": 12
+  },
+  {
+    "place": "Tel Aviv-Yafo",
+    "region": "",
+    "country": "",
+    "area": "Tel Aviv, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.0809,
+      "lng": 34.7806,
+      "source": "GeoNames 293397"
+    },
+    "km": 12
+  },
+  {
+    "place": "תל אביב יפו",
+    "region": "",
+    "country": "",
+    "area": "Tel Aviv, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.0809,
+      "lng": 34.7806,
+      "source": "GeoNames 293397"
+    },
+    "km": 12
+  },
+  {
+    "place": "תל אביב-יפו",
+    "region": "",
+    "country": "",
+    "area": "Tel Aviv, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.0809,
+      "lng": 34.7806,
+      "source": "GeoNames 293397"
+    },
+    "km": 12
+  },
+  {
+    "place": "Beer Sheva",
+    "region": "",
+    "country": "",
+    "area": "Be'er Sheva, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 31.2518,
+      "lng": 34.7913,
+      "source": "GeoNames 295530"
+    },
+    "km": 12
+  },
+  {
+    "place": "Beersheba",
+    "region": "",
+    "country": "",
+    "area": "Be'er Sheva, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 31.2518,
+      "lng": 34.7913,
+      "source": "GeoNames 295530"
+    },
+    "km": 12
+  },
+  {
+    "place": "Petach Tikva",
+    "region": "",
+    "country": "Israel",
+    "area": "Petah Tikva, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.0871,
+      "lng": 34.8875,
+      "source": "GeoNames 293918"
+    },
+    "km": 12
+  },
+  {
+    "place": "פתח תקוה",
+    "region": "",
+    "country": "",
+    "area": "Petah Tikva, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.0871,
+      "lng": 34.8875,
+      "source": "GeoNames 293918"
+    },
+    "km": 12
+  },
+  {
+    "place": "Tzfat",
+    "region": "",
+    "country": "",
+    "area": "Safed, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.9646,
+      "lng": 35.496,
+      "source": "GeoNames 293100"
+    },
+    "km": 12
+  },
+  {
+    "place": "Beer Yaakov",
+    "region": "",
+    "country": "",
+    "area": "Be'er Ya'akov, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 31.944,
+      "lng": 34.839,
+      "source": "Published town coordinates (not in the GeoNames extract)"
+    },
+    "km": 12
+  },
+  {
+    "place": "Modiin",
+    "region": "",
+    "country": "",
+    "area": "Modi'in, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 31.8939,
+      "lng": 35.015,
+      "source": "GeoNames 282926"
+    },
+    "km": 12
+  },
+  {
+    "place": "Haifa",
+    "region": "",
+    "country": "IL",
+    "area": "Haifa, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.8184,
+      "lng": 34.9885,
+      "source": "GeoNames 294801"
+    },
+    "km": 12
+  },
+  {
+    "place": "Haifa",
+    "region": "",
+    "country": "Israel",
+    "area": "Haifa, Israel",
+    "expect": "match",
+    "at": {
+      "lat": 32.8184,
+      "lng": 34.9885,
+      "source": "GeoNames 294801"
+    },
+    "km": 12
+  },
+  {
+    "place": "Paris",
+    "region": "Texas",
+    "country": "United States",
+    "area": "Paris, Texas, United States",
+    "expect": "match",
+    "at": {
+      "lat": 33.6609,
+      "lng": -95.5555,
+      "source": "GeoNames 4717560"
+    },
+    "km": 12
+  },
+  {
+    "place": "Springfield",
+    "region": "Illinois",
+    "country": "United States",
+    "area": "Springfield, Illinois, United States",
+    "expect": "match",
+    "at": {
+      "lat": 39.8017,
+      "lng": -89.6437,
+      "source": "GeoNames 4250542"
+    },
+    "km": 12
+  },
+  {
+    "place": "Springfield",
+    "region": "MO",
+    "country": "USA",
+    "area": "Springfield, Missouri, United States",
+    "expect": "match",
+    "at": {
+      "lat": 37.2153,
+      "lng": -93.2982,
+      "source": "GeoNames 4409896"
+    },
+    "km": 12
+  },
+  {
+    "place": "Springfield",
+    "region": "",
+    "country": "United States",
+    "area": "One of many in the United States",
+    "expect": "ambiguous",
+    "km": 12
+  },
+  {
+    "place": "Portland",
+    "region": "",
+    "country": "US",
+    "area": "Portland, Oregon or Portland, Maine",
+    "expect": "ambiguous",
+    "at": {
+      "lat": 45.5234,
+      "lng": -122.6762,
+      "source": "GeoNames 5746545"
+    },
+    "km": 12
+  },
+  {
+    "place": "Cambridge",
+    "region": "",
+    "country": "United Kingdom",
+    "area": "Cambridge, England",
+    "expect": "match",
+    "at": {
+      "lat": 52.2,
+      "lng": 0.1167,
+      "source": "GeoNames 2653941"
+    },
+    "km": 12
+  },
+  {
+    "place": "Cambridge",
+    "region": "",
+    "country": "",
+    "area": "England or Massachusetts",
+    "expect": "ambiguous",
+    "at": {
+      "lat": 52.2,
+      "lng": 0.1167,
+      "source": "GeoNames 2653941"
+    },
+    "km": 12
+  },
+  {
+    "place": "Newcastle upon Tyne",
+    "region": "",
+    "country": "UK",
+    "area": "Newcastle upon Tyne, England",
+    "expect": "match",
+    "at": {
+      "lat": 54.9733,
+      "lng": -1.614,
+      "source": "GeoNames 2641673"
+    },
+    "km": 12
+  },
+  {
+    "place": "Caerdydd",
+    "region": "",
+    "country": "GB",
+    "area": "Cardiff, Wales",
+    "expect": "match",
+    "at": {
+      "lat": 51.48,
+      "lng": -3.18,
+      "source": "GeoNames 2653822"
+    },
+    "km": 12
+  },
+  {
+    "place": "Paris",
+    "region": "",
+    "country": "France",
+    "area": "Paris, France",
+    "expect": "match",
+    "at": {
+      "lat": 48.8534,
+      "lng": 2.3488,
+      "source": "GeoNames 2988507"
+    },
+    "km": 15
+  },
+  {
+    "place": "Paris",
+    "region": "",
+    "country": "",
+    "area": "Paris, France or Paris, Texas",
+    "expect": "ambiguous",
+    "at": {
+      "lat": 48.8534,
+      "lng": 2.3488,
+      "source": "GeoNames 2988507"
+    },
+    "km": 15
+  },
+  {
+    "place": "Saint-Étienne",
+    "region": "",
+    "country": "France",
+    "area": "Saint-Étienne, France",
+    "expect": "ambiguous",
+    "at": {
+      "lat": 45.4339,
+      "lng": 4.39,
+      "source": "GeoNames 2980291"
+    },
+    "km": 12
+  },
+  {
+    "place": "Orleans",
+    "region": "",
+    "country": "FR",
+    "area": "Orléans, France",
+    "expect": "match",
+    "at": {
+      "lat": 47.9029,
+      "lng": 1.9039,
+      "source": "GeoNames 2989317"
+    },
+    "km": 12
+  },
+  {
+    "place": "München",
+    "region": "",
+    "country": "Deutschland",
+    "area": "Munich, Germany",
+    "expect": "match",
+    "at": {
+      "lat": 48.1374,
+      "lng": 11.5755,
+      "source": "GeoNames 2867714"
+    },
+    "km": 15
+  },
+  {
+    "place": "Muenchen",
+    "region": "",
+    "country": "Germany",
+    "area": "Munich, Germany",
+    "expect": "match",
+    "at": {
+      "lat": 48.1374,
+      "lng": 11.5755,
+      "source": "GeoNames 2867714"
+    },
+    "km": 15
+  },
+  {
+    "place": "Frankfurt",
+    "region": "",
+    "country": "Germany",
+    "area": "Frankfurt am Main or Frankfurt (Oder)",
+    "expect": "ambiguous",
+    "at": {
+      "lat": 50.1155,
+      "lng": 8.6842,
+      "source": "GeoNames 2925533"
+    },
+    "km": 15
+  },
+  {
+    "place": "Győr",
+    "region": "",
+    "country": "Magyarország",
+    "area": "Győr, Hungary",
+    "expect": "match",
+    "at": {
+      "lat": 47.6833,
+      "lng": 17.6351,
+      "source": "GeoNames 3052009"
+    },
+    "km": 12
+  },
+  {
+    "place": "Szekesfehervar",
+    "region": "",
+    "country": "Hungary",
+    "area": "Székesfehérvár, Hungary",
+    "expect": "match",
+    "at": {
+      "lat": 47.19,
+      "lng": 18.4103,
+      "source": "GeoNames 3044774"
+    },
+    "km": 12
+  },
+  {
+    "place": "東京",
+    "region": "",
+    "country": "日本",
+    "area": "Tokyo, Japan",
+    "expect": "match",
+    "at": {
+      "lat": 35.6895,
+      "lng": 139.6917,
+      "source": "GeoNames 1850147"
+    },
+    "km": 40
+  },
+  {
+    "place": "大阪市",
+    "region": "",
+    "country": "日本",
+    "area": "Osaka, Japan",
+    "expect": "match",
+    "at": {
+      "lat": 34.6937,
+      "lng": 135.5022,
+      "source": "GeoNames 1853909"
+    },
+    "km": 15
+  },
+  {
+    "place": "Kyoto",
+    "region": "",
+    "country": "Japan",
+    "area": "Kyoto, Japan",
+    "expect": "match",
+    "at": {
+      "lat": 35.0211,
+      "lng": 135.7538,
+      "source": "GeoNames 1857910"
+    },
+    "km": 20
+  },
+  {
+    "place": "मुंबई",
+    "region": "",
+    "country": "भारत",
+    "area": "Mumbai, India",
+    "expect": "match",
+    "at": {
+      "lat": 19.0728,
+      "lng": 72.8826,
+      "source": "GeoNames 1275339"
+    },
+    "km": 20
+  },
+  {
+    "place": "Bombay",
+    "region": "",
+    "country": "India",
+    "area": "Mumbai, India",
+    "expect": "match",
+    "at": {
+      "lat": 19.0728,
+      "lng": 72.8826,
+      "source": "GeoNames 1275339"
+    },
+    "km": 20
+  },
+  {
+    "place": "Hyderabad",
+    "region": "",
+    "country": "",
+    "area": "Hyderabad, India or Hyderabad, Pakistan",
+    "expect": "ambiguous",
+    "at": {
+      "lat": 17.384,
+      "lng": 78.4564,
+      "source": "GeoNames 1269843"
+    },
+    "km": 20
+  },
+  {
+    "place": "São Paulo",
+    "region": "",
+    "country": "Brasil",
+    "area": "São Paulo, Brazil",
+    "expect": "match",
+    "at": {
+      "lat": -23.5475,
+      "lng": -46.6361,
+      "source": "GeoNames 3448439"
+    },
+    "km": 20
+  },
+  {
+    "place": "Sao Jose dos Campos",
+    "region": "",
+    "country": "Brazil",
+    "area": "São José dos Campos, Brazil",
+    "expect": "match",
+    "at": {
+      "lat": -23.1794,
+      "lng": -45.8869,
+      "source": "GeoNames 3448636"
+    },
+    "km": 20
+  },
+  {
+    "place": "Sydney",
+    "region": "",
+    "country": "Australia",
+    "area": "Sydney, Australia",
+    "expect": "match",
+    "at": {
+      "lat": -33.8678,
+      "lng": 151.2073,
+      "source": "GeoNames 2147714"
+    },
+    "km": 20
+  },
+  {
+    "place": "Newcastle",
+    "region": "New South Wales",
+    "country": "Australia",
+    "area": "Newcastle, New South Wales, Australia",
+    "expect": "match",
+    "at": {
+      "lat": -32.9295,
+      "lng": 151.7801,
+      "source": "GeoNames 2155472"
+    },
+    "km": 15
+  },
+  {
+    "place": "Perth",
+    "region": "",
+    "country": "",
+    "area": "Perth, Australia or Perth, Scotland",
+    "expect": "ambiguous",
+    "at": {
+      "lat": -31.9522,
+      "lng": 115.8614,
+      "source": "GeoNames 2063523"
+    },
+    "km": 20
+  },
+  {
+    "place": "Xyzzyville Qwert",
+    "region": "",
+    "country": "Germany",
+    "area": "None: invented name",
+    "expect": "none",
+    "km": 12
+  },
+  {
+    "place": "עיר שלא קיימת בכלל",
+    "region": "",
+    "country": "ישראל",
+    "area": "None: invented name",
+    "expect": "none",
+    "km": 12
+  }
+]

@@ -1,0 +1,3931 @@
+{
+  "recorded": "2026-12-23",
+  "license": "Data © OpenStreetMap contributors, ODbL 1.0. https://osm.org/copyright",
+  "answers": {
+    "https://nominatim.openstreetmap.org/search?q=%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D&countrycodes=il&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "31.7788472",
+        "lon": "35.2257856",
+        "addresstype": "city",
+        "display_name": "Jerusalem, Jerusalem Subdistrict, Jerusalem District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "ירושלים | القدس",
+          "name:de": "Jerusalem",
+          "name:en": "Jerusalem",
+          "name:fr": "Jérusalem",
+          "name:he": "ירושלים",
+          "name:hu": "Jeruzsálem",
+          "int_name": "Jerusalem",
+          "loc_name": "Al Quds",
+          "_place_name": "ירושלים",
+          "official_name": "القدس",
+          "name:cy": "Jeriwsalem",
+          "name:es": "Jerusalén",
+          "name:hi": "यरुशलम",
+          "name:ja": "エルサレム",
+          "name:pt": "Jerusalém",
+          "alt_name:he": "יְרוּשָׁלַיִם"
+        }
+      },
+      {
+        "lat": "31.7884543",
+        "lon": "35.2187712",
+        "addresstype": "city",
+        "display_name": "Jerusalem, Jerusalem Subdistrict, Jerusalem District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "ירושלים",
+          "name:de": "Jerusalem",
+          "name:en": "Jerusalem",
+          "name:es": "Jerusalén",
+          "name:fr": "Jérusalem",
+          "name:he": "ירושלים",
+          "name:hi": "यरुशलम",
+          "name:hu": "Jeruzsálem",
+          "alt_name:en": "Quds;Al-Quds;Al Quds;Bayt al-Maqdis;Bayt al-Maqdes;Bayt al-Muqaddas;Beit al-Maqdis;Beit el-Maqdis;Beit el-Maqdes;Bait al-Maqdis;Bait el-Maqdis;Bait el-Maqdes;Beit Maqdis;Beyt al-Maqdis;Baytul Maqdis;Baytul-Maqdis;Beitul Maqdis;Baitul Maqdis;B"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%D7%AA%D7%9C+%D7%90%D7%91%D7%99%D7%91&countrycodes=il&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.0852997",
+        "lon": "34.7818064",
+        "addresstype": "city",
+        "display_name": "Tel-Aviv, Tel Aviv Subdistrict, Tel-Aviv District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "תל־אביב–יפו",
+          "name:de": "Tel-Aviv",
+          "name:en": "Tel-Aviv",
+          "name:es": "Tel-Aviv",
+          "name:fr": "Tel-Aviv",
+          "name:he": "תל־אביב–יפו",
+          "name:hi": "तेल अविव",
+          "short_name": "תל אביב",
+          "_place_name": "תל אביב–יפו",
+          "alt_name:he": "תֵּל־אָבִיב–יָפוֹ;תל אביב",
+          "name:cy": "Tel Aviv",
+          "_place_name:de": "Tel Aviv",
+          "_place_name:en": "Tel Aviv",
+          "_place_name:es": "Tel Aviv",
+          "_place_name:fr": "Tel Aviv",
+          "_place_name:he": "תל אביב–יפו",
+          "name:hu": "Tel-Aviv",
+          "name:ja": "テルアビブ",
+          "name:pt": "Tel Aviv",
+          "official_name:de": "Tel Aviv - Jaffa",
+          "official_name:en": "Tel Aviv - Yafo",
+          "official_name:fr": "Tel Aviv - Jaffa"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%D7%97%D7%99%D7%A4%D7%94&countrycodes=il&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.8191218",
+        "lon": "34.9983856",
+        "addresstype": "city",
+        "display_name": "Haifa, Haifa Subdistrict, Haifa District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "חיפה",
+          "name:en": "Haifa",
+          "name:fr": "Haïfa",
+          "name:he": "חיפה",
+          "name:ja": "ハイファ",
+          "name:cy": "Haifa",
+          "name:de": "Haifa",
+          "name:es": "Haifa",
+          "name:hi": "हाइफ़ा",
+          "name:hu": "Haifa",
+          "name:pt": "Haifa",
+          "int_name": "Haifa"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%D7%91%D7%90%D7%A8+%D7%A9%D7%91%D7%A2&countrycodes=il&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "31.2457442",
+        "lon": "34.7925181",
+        "addresstype": "city",
+        "display_name": "Be’er-Sheva, Beersheba Subdistrict, South District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "באר שבע",
+          "name:de": "Be’er Scheva",
+          "name:en": "Be’er-Sheva",
+          "name:fr": "Beer-Sheva",
+          "name:he": "באר שבע",
+          "name:ja": "ベエルシェバ",
+          "alt_name:en": "Beer Sheva",
+          "name:cy": "Beersheba",
+          "_place_name:de": "Beerscheba",
+          "_place_name:en": "Beersheba",
+          "name:es": "Beerseba",
+          "name:hi": "बीरशेबा",
+          "name:hu": "Beér-Seva",
+          "name:pt": "Bersebá",
+          "_place_alt_name:en": "Beer Sheva;Be'er Sheva;Beer Sheba;Beersheva;Bir es-Seba;Beerseba;Beer Seba",
+          "alt_name:fr": "Bersabée",
+          "official_name:en": "Beer Sheva"
+        }
+      },
+      {
+        "lat": "31.2508829",
+        "lon": "34.7912803",
+        "addresstype": "city",
+        "display_name": "Be'er Sheva, Beersheba Subdistrict, South District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "באר-שבע",
+          "name:en": "Be'er Sheva",
+          "name:he": "באר-שבע",
+          "int_name": "Beersheba",
+          "alt_name:en": "Beer-Sheba"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%D7%91%D7%90%D7%A8+%D7%99%D7%A2%D7%A7%D7%91&countrycodes=il&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "31.9443532",
+        "lon": "34.8398648",
+        "addresstype": "town",
+        "display_name": "Beer Yaakov, Ramla Subdistrict, Center District, 7031011, Israel",
+        "address": {
+          "postcode": "7031011",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "באר יעקב",
+          "name:en": "Beer Yaakov",
+          "name:fr": "Be'er Ya'akov",
+          "name:he": "באר יעקב"
+        }
+      },
+      {
+        "lat": "31.9418818",
+        "lon": "34.8369080",
+        "addresstype": "town",
+        "display_name": "Beer Yaaqov, Ramla Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "באר יעקב",
+          "name:en": "Beer Yaaqov",
+          "name:fr": "Be'er Ya'akov",
+          "name:he": "באר יעקב"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA&countrycodes=il&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "31.8952532",
+        "lon": "34.8105616",
+        "addresstype": "town",
+        "display_name": "Rehovot, Rehovot Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "רחובות",
+          "name:en": "Rehovot",
+          "name:fr": "Rehovot",
+          "name:he": "רחובות",
+          "name:de": "Rechowot",
+          "name:es": "Rejovot",
+          "name:hi": "रेहोवोथ"
+        }
+      },
+      {
+        "lat": "31.8920701",
+        "lon": "34.8005190",
+        "addresstype": "town",
+        "display_name": "Rehovot, Rehovot Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "רחובות",
+          "name:en": "Rehovot",
+          "name:fr": "Rehovot",
+          "name:he": "רחובות",
+          "name:hi": "रेहोवोथ"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F&countrycodes=il&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "31.9635712",
+        "lon": "34.8101149",
+        "addresstype": "town",
+        "display_name": "Rishon LeZion, Rehovot Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "ראשון לציון",
+          "name:en": "Rishon LeZion",
+          "name:fr": "Rishon LeZion",
+          "name:he": "ראשון לציון",
+          "name:de": "Rischon LeZion",
+          "name:es": "Rishon LeZion",
+          "name:hi": "रीशोन लेट्सीयोन"
+        }
+      },
+      {
+        "lat": "31.9712675",
+        "lon": "34.7915297",
+        "addresstype": "town",
+        "display_name": "Rishon LeZion, Rehovot Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "ראשון לציון",
+          "name:en": "Rishon LeZion",
+          "name:fr": "Rishon LeZion",
+          "name:he": "ראשון לציון",
+          "int_name": "Rishon LeZiyyon",
+          "alt_name:en": "Rishon LeTsiyon;Rishon LeTsiyon;Rishon LeZiyyon"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%D7%A4%D7%AA%D7%97+%D7%AA%D7%A7%D7%95%D7%95%D7%94&countrycodes=il&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.0877639",
+        "lon": "34.8859985",
+        "addresstype": "town",
+        "display_name": "Petah Tikva, Petah Tikva Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "פתח תקווה",
+          "name:en": "Petah Tikva",
+          "name:fr": "Petah Tikva",
+          "name:he": "פתח תקווה",
+          "name:de": "Petah Tikwa",
+          "name:es": "Petaj Tikva",
+          "name:hi": "पेटा टिक्वा",
+          "name:ja": "ペタク・チクヴァ"
+        }
+      },
+      {
+        "lat": "32.0906377",
+        "lon": "34.8765290",
+        "addresstype": "town",
+        "display_name": "Petah Tikva, Petah Tikva Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "פתח תקווה",
+          "name:de": "Petah Tikwa",
+          "name:en": "Petah Tikva",
+          "name:fr": "Petah Tikva",
+          "name:he": "פתח תקווה",
+          "name:hi": "पेटा टिक्वा",
+          "int_name": "Petah Tiqwa",
+          "alt_name:en": "Petah Tiqwa;Petah Tikwa"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%D7%A8%D7%9E%D7%AA+%D7%92%D7%9F&countrycodes=il&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.0705594",
+        "lon": "34.8276246",
+        "addresstype": "town",
+        "display_name": "רמת גן, Tel Aviv Subdistrict, Tel-Aviv District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "רמת גן",
+          "name:he": "רמת גן"
+        }
+      },
+      {
+        "lat": "32.0686867",
+        "lon": "34.8246812",
+        "addresstype": "town",
+        "display_name": "Ramat Gan, Tel Aviv Subdistrict, Tel-Aviv District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "רמת גן",
+          "name:en": "Ramat Gan",
+          "name:fr": "Ramat Gan",
+          "name:he": "רמת גן",
+          "name:de": "Ramat Gan",
+          "name:es": "Ramat Gan",
+          "name:hi": "रमत गन"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%D7%90%D7%A9%D7%93%D7%95%D7%93&countrycodes=il&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "31.7977314",
+        "lon": "34.6529922",
+        "addresstype": "town",
+        "display_name": "Ashdod, Ashkelon Subdistrict, South District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "אשדוד",
+          "name:de": "Aschdod",
+          "name:en": "Ashdod",
+          "name:fr": "Ashdod",
+          "name:he": "אשדוד",
+          "name:cy": "Ashdod",
+          "name:es": "Asdod",
+          "name:hi": "अश्दोद",
+          "name:hu": "Asdód",
+          "name:ja": "アシュドッド",
+          "name:pt": "Asdode"
+        }
+      },
+      {
+        "lat": "31.7957770",
+        "lon": "34.6488713",
+        "addresstype": "town",
+        "display_name": "Ashdod, Ashkelon Subdistrict, South District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "אשדוד",
+          "name:de": "Aschdod",
+          "name:en": "Ashdod",
+          "name:es": "Asdod",
+          "name:fr": "Ashdod",
+          "name:he": "אשדוד"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%D7%90%D7%A9%D7%A7%D7%9C%D7%95%D7%9F&countrycodes=il&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "31.6653191",
+        "lon": "34.5650440",
+        "addresstype": "town",
+        "display_name": "Ashkelon, Ashkelon Subdistrict, South District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "אשקלון",
+          "name:de": "Aschkelon",
+          "name:en": "Ashkelon",
+          "name:fr": "Ascalon",
+          "name:he": "אשקלון",
+          "name:es": "Ascalón",
+          "name:hi": "अश्कलोन",
+          "name:ja": "アシュケロン",
+          "official_name:en": "Ashqelon"
+        }
+      },
+      {
+        "lat": "31.6738510",
+        "lon": "34.5752428",
+        "addresstype": "town",
+        "display_name": "Ashkelon, Ashkelon Subdistrict, South District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "אשקלון",
+          "name:de": "Aschkelon",
+          "name:en": "Ashkelon",
+          "name:es": "Ascalón",
+          "name:fr": "Ascalon",
+          "name:he": "אשקלון"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%D7%A0%D7%AA%D7%A0%D7%99%D7%94&countrycodes=il&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.3286181",
+        "lon": "34.8566246",
+        "addresstype": "town",
+        "display_name": "Netanya, HaSharon Subdistrict, Center District, 42***, Israel",
+        "address": {
+          "postcode": "42***",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "נתניה",
+          "name:en": "Netanya",
+          "name:fr": "Netanya",
+          "name:he": "נתניה",
+          "name:ja": "ネタニヤ",
+          "name:de": "Netanja",
+          "name:es": "Netanya",
+          "name:hi": "नेतन्या",
+          "name:hu": "Netánja",
+          "name:pt": "Netanya",
+          "alt_name": "Natanya"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%D7%90%D7%99%D7%9C%D7%AA&countrycodes=il&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "29.5569348",
+        "lon": "34.9497949",
+        "addresstype": "city",
+        "display_name": "Eilat, Beersheba Subdistrict, South District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "אילת",
+          "name:de": "Eilat",
+          "name:en": "Eilat",
+          "name:es": "Eilat",
+          "name:fr": "Eilat",
+          "name:he": "אילת",
+          "name:hi": "ऐलात",
+          "int_name": "Eilat",
+          "alt_name:en": "Elath;Elat;Ilat",
+          "old_name:en": "Umm Rashrash"
+        }
+      },
+      {
+        "lat": "29.5540306",
+        "lon": "34.9452748",
+        "addresstype": "city",
+        "display_name": "Eilat, Beersheba Subdistrict, South District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "אילת",
+          "name:en": "Eilat",
+          "name:he": "אילת"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%D7%98%D7%91%D7%A8%D7%99%D7%94&countrycodes=il&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.7938522",
+        "lon": "35.5328566",
+        "addresstype": "town",
+        "display_name": "Tiberias, Kinneret Subdistrict, North District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "טבריה",
+          "name:de": "Tiberias",
+          "name:en": "Tiberias",
+          "name:es": "Tiberíades",
+          "name:fr": "Tibériade",
+          "name:he": "טבריה",
+          "name:ja": "ティベリア",
+          "alt_name:en": "Tveria",
+          "name:hi": "टबरिया",
+          "name:hu": "Tibériás"
+        }
+      },
+      {
+        "lat": "32.7870039",
+        "lon": "35.5191284",
+        "addresstype": "town",
+        "display_name": "Tiberias, Kinneret Subdistrict, North District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "טבריה",
+          "name:de": "Tiberias",
+          "name:en": "Tiberias",
+          "name:es": "Tiberíades",
+          "name:fr": "Tibériade",
+          "name:he": "טבריה",
+          "name:hi": "तिबेरियास"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%D7%A6%D7%A4%D7%AA&countrycodes=il&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.9646301",
+        "lon": "35.5024510",
+        "addresstype": "town",
+        "display_name": "Safed, Safed Subdistrict, North District, 1311502, Israel",
+        "address": {
+          "postcode": "1311502",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "צפת",
+          "name:en": "Safed",
+          "name:fr": "Safed",
+          "name:he": "צפת",
+          "alt_name:en": "Zefat;Tzfat;Tzefat;Zfat",
+          "name:de": "Safed",
+          "name:es": "Safed",
+          "name:hi": "सफ़त",
+          "_place_alt_name:en": "Safad;Safed;Sfat;Tsefat;Tzfas"
+        }
+      },
+      {
+        "lat": "32.9702644",
+        "lon": "35.4987497",
+        "addresstype": "town",
+        "display_name": "Safed, Safed Subdistrict, North District, 1311502, Israel",
+        "address": {
+          "postcode": "1311502",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "צפת",
+          "name:en": "Safed",
+          "name:fr": "Safed",
+          "name:he": "צפת",
+          "alt_name:en": "Tzfat;Tzefat;Zefat;Zfat;Tsfat"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%D7%A7%D7%A8%D7%99%D7%99%D7%AA+%D7%A9%D7%9E%D7%95%D7%A0%D7%94&countrycodes=il&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "33.2074733",
+        "lon": "35.5707828",
+        "addresstype": "town",
+        "display_name": "Kiryat Shmona, Safed Subdistrict, North District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "קרית שמונה",
+          "name:en": "Kiryat Shmona",
+          "name:fr": "Kiryat Shmona",
+          "name:he": "קרית שמונה",
+          "alt_name": "קריית יוסף",
+          "alt_name:en": "Qiryat Shemona",
+          "alt_name:he": "קריית שמונה",
+          "name:de": "Kirjat Schmona",
+          "name:es": "Qiryat Shemona",
+          "_place_name:fr": "Qiryat Shemona",
+          "name:hi": "किर्यत शमोना",
+          "alt_name:de": "Qiryat Shemona"
+        }
+      },
+      {
+        "lat": "33.2074733",
+        "lon": "35.5707828",
+        "addresstype": "town",
+        "display_name": "Kiryat Shmona, Safed Subdistrict, North District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "קרית שמונה",
+          "name:en": "Kiryat Shmona",
+          "name:fr": "Kiryat Shmona",
+          "name:he": "קרית שמונה",
+          "alt_name": "קריית יוסף;קריית שמונה",
+          "alt_name:en": "Qiryat Shemona",
+          "alt_name:he": "קריית שמונה",
+          "name:de": "Kirjat Schmona",
+          "name:es": "Qiryat Shemona",
+          "_place_name:fr": "Qiryat Shemona",
+          "name:hi": "किर्यत शमोना",
+          "alt_name:de": "Qiryat Shemona"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%D7%9E%D7%95%D7%93%D7%99%D7%A2%D7%99%D7%9F&countrycodes=il&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "31.9085744",
+        "lon": "35.0069297",
+        "addresstype": "town",
+        "display_name": "Modiin-Maccabim-Reut, Ramla Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "מודיעין-מכבים-רעות",
+          "name:en": "Modiin-Maccabim-Reut",
+          "name:fr": "Modiin-Maccabim-Reout",
+          "name:he": "מודיעין-מכבים-רעות",
+          "alt_name:he": "מודיעין",
+          "name:de": "Modiʿin",
+          "name:es": "Modi'in-Maccabim-Re'ut",
+          "name:hi": "मोदीन मक्कबिम रियुट",
+          "name:pt": "Modi'in-Maccabim-Re'ut"
+        }
+      },
+      {
+        "lat": "31.8988391",
+        "lon": "35.0156304",
+        "addresstype": "town",
+        "display_name": "Modiin-Maccabim-Reut, Ramla Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "מודיעין-מכבים-רעות",
+          "name:en": "Modiin-Maccabim-Reut",
+          "name:fr": "Modiin-Maccabim-Reout",
+          "name:he": "מודיעין-מכבים-רעות",
+          "name:hi": "मोदीन मक्कबिम रियुट",
+          "alt_name:en": "Modiin",
+          "alt_name:he": "מודיעין"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%D7%A9%D7%93%D7%A8%D7%95%D7%AA&countrycodes=il&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "31.5264740",
+        "lon": "34.5969696",
+        "addresstype": "town",
+        "display_name": "Sderot, Ashkelon Subdistrict, South District, 8720178, Israel",
+        "address": {
+          "postcode": "8720178",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "שדרות",
+          "name:de": "Sderot",
+          "name:en": "Sderot",
+          "name:es": "Sederot",
+          "name:fr": "Sdérot",
+          "name:he": "שדרות",
+          "name:ja": "スデロット",
+          "name:pt": "Sderot"
+        }
+      },
+      {
+        "lat": "31.5312634",
+        "lon": "34.5942807",
+        "addresstype": "town",
+        "display_name": "Sderot, Ashkelon Subdistrict, South District, 8720178, Israel",
+        "address": {
+          "postcode": "8720178",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "שדרות",
+          "name:en": "Sderot",
+          "name:fr": "Sdérot",
+          "name:he": "שדרות"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94&countrycodes=il&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.1656255",
+        "lon": "34.8469023",
+        "addresstype": "town",
+        "display_name": "Herzliya, Tel Aviv Subdistrict, Tel-Aviv District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "הרצליה",
+          "name:en": "Herzliya",
+          "name:fr": "Herzliya",
+          "name:he": "הרצליה",
+          "name:hi": "हर्जलिया",
+          "name:de": "Herzlia",
+          "name:es": "Herzliya",
+          "int_name": "Herzliya"
+        }
+      },
+      {
+        "lat": "32.1676842",
+        "lon": "34.8308279",
+        "addresstype": "civil",
+        "display_name": "Herzliya, Tel Aviv Subdistrict, Tel-Aviv District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "הרצליה",
+          "name:en": "Herzliya",
+          "name:fr": "Herzliya",
+          "name:he": "הרצליה"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%D7%A0%D7%A1+%D7%A6%D7%99%D7%95%D7%A0%D7%94&countrycodes=il&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "31.9295577",
+        "lon": "34.7990609",
+        "addresstype": "town",
+        "display_name": "Nes Ziona, Rehovot Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "נס ציונה",
+          "name:en": "Nes Ziona",
+          "name:fr": "Ness Ziona",
+          "name:he": "נס ציונה",
+          "name:de": "Nes Ziona",
+          "_place_name:en": "Ness Ziona",
+          "name:es": "Ness Tziona"
+        }
+      },
+      {
+        "lat": "31.9232490",
+        "lon": "34.7966660",
+        "addresstype": "town",
+        "display_name": "Ness Ziona, Rehovot Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "נס ציונה",
+          "name:en": "Ness Ziona",
+          "name:fr": "Ness Ziona",
+          "name:he": "נס ציונה"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%D7%92%D7%91%D7%A2%D7%AA%D7%99%D7%99%D7%9D&countrycodes=il&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.0729606",
+        "lon": "34.8113279",
+        "addresstype": "town",
+        "display_name": "Givatayim, Tel Aviv Subdistrict, Tel-Aviv District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "גבעתיים",
+          "name:en": "Givatayim",
+          "name:fr": "Givatayim",
+          "name:he": "גבעתיים",
+          "alt_name:en": "Gevataym"
+        }
+      },
+      {
+        "lat": "32.0701124",
+        "lon": "34.8098654",
+        "addresstype": "town",
+        "display_name": "Givatayim, Tel Aviv Subdistrict, Tel-Aviv District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "גבעתיים",
+          "name:en": "Givatayim",
+          "name:he": "גבעתיים"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%D7%9E%D7%A6%D7%A4%D7%94+%D7%A8%D7%9E%D7%95%D7%9F&countrycodes=il&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "30.6119687",
+        "lon": "34.8012169",
+        "addresstype": "town",
+        "display_name": "Mizpe Ramon, Beersheba Subdistrict, South District, 8060000, Israel",
+        "address": {
+          "postcode": "8060000",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "מצפה רמון",
+          "name:en": "Mizpe Ramon",
+          "name:es": "Mitzpé Ramón",
+          "name:fr": "Mitzpe Ramon",
+          "name:he": "מצפה רמון",
+          "name:de": "Mitzpe Ramon",
+          "_place_name:en": "Mitspe Ramon",
+          "name:hi": "मित्ज़पे रमोन",
+          "alt_name:en": "Mahane Ramon;Mizpe Ramon;Mitzpe Ramon"
+        }
+      },
+      {
+        "lat": "30.6124330",
+        "lon": "34.8018727",
+        "addresstype": "town",
+        "display_name": "Mitzpe Ramon, Mizpe Ramon, Beersheba Subdistrict, South District, 8060000, Israel",
+        "address": {
+          "postcode": "8060000",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "מצפה רמון",
+          "name:en": "Mitzpe Ramon",
+          "name:he": "מצפה רמון"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%D7%9B%D7%A4%D7%A8+%D7%A1%D7%91%D7%90&countrycodes=il&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.1773471",
+        "lon": "34.9074590",
+        "addresstype": "town",
+        "display_name": "Kfar Saba, Petah Tikva Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "כפר סבא",
+          "name:en": "Kfar Saba",
+          "name:fr": "Kfar Saba",
+          "name:he": "כפר סבא",
+          "alt_name:en": "Kfar Sava",
+          "name:de": "Kfar Saba",
+          "name:es": "Kfar Saba",
+          "int_name": "Kfar Sava"
+        }
+      },
+      {
+        "lat": "32.1802141",
+        "lon": "34.9152516",
+        "addresstype": "town",
+        "display_name": "Kfar Saba, Petah Tikva Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "כפר סבא",
+          "name:en": "Kfar Saba",
+          "name:fr": "Kfar Saba",
+          "name:he": "כפר סבא",
+          "int_name": "Kfar Sava",
+          "alt_name:en": "Kfar Sava"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%D7%A8%D7%A2%D7%A0%D7%A0%D7%94&countrycodes=il&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.1860244",
+        "lon": "34.8678359",
+        "addresstype": "town",
+        "display_name": "Raanana, Petah Tikva Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "רעננה",
+          "name:en": "Raanana",
+          "name:fr": "Raanana",
+          "name:he": "רעננה",
+          "name:de": "Ra’anana",
+          "name:es": "Ra'anana",
+          "name:hi": "रानाना"
+        }
+      },
+      {
+        "lat": "32.1872492",
+        "lon": "34.8678688",
+        "addresstype": "city",
+        "display_name": "Raanana, Petah Tikva Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "רעננה",
+          "name:en": "Raanana",
+          "name:fr": "Raanana",
+          "name:he": "רעננה"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Jerusalem&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "31.7788472",
+        "lon": "35.2257856",
+        "addresstype": "city",
+        "display_name": "Jerusalem, Jerusalem Subdistrict, Jerusalem District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "ירושלים | القدس",
+          "name:de": "Jerusalem",
+          "name:en": "Jerusalem",
+          "name:fr": "Jérusalem",
+          "name:he": "ירושלים",
+          "name:hu": "Jeruzsálem",
+          "int_name": "Jerusalem",
+          "loc_name": "Al Quds",
+          "_place_name": "ירושלים",
+          "official_name": "القدس",
+          "name:cy": "Jeriwsalem",
+          "name:es": "Jerusalén",
+          "name:hi": "यरुशलम",
+          "name:ja": "エルサレム",
+          "name:pt": "Jerusalém",
+          "alt_name:he": "יְרוּשָׁלַיִם"
+        }
+      },
+      {
+        "lat": "31.7884543",
+        "lon": "35.2187712",
+        "addresstype": "city",
+        "display_name": "Jerusalem, Jerusalem Subdistrict, Jerusalem District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "ירושלים",
+          "name:de": "Jerusalem",
+          "name:en": "Jerusalem",
+          "name:es": "Jerusalén",
+          "name:fr": "Jérusalem",
+          "name:he": "ירושלים",
+          "name:hi": "यरुशलम",
+          "name:hu": "Jeruzsálem",
+          "alt_name:en": "Quds;Al-Quds;Al Quds;Bayt al-Maqdis;Bayt al-Maqdes;Bayt al-Muqaddas;Beit al-Maqdis;Beit el-Maqdis;Beit el-Maqdes;Bait al-Maqdis;Bait el-Maqdis;Bait el-Maqdes;Beit Maqdis;Beyt al-Maqdis;Baytul Maqdis;Baytul-Maqdis;Beitul Maqdis;Baitul Maqdis;B"
+        }
+      },
+      {
+        "lat": "31.7428253",
+        "lon": "35.0640690",
+        "addresstype": "state",
+        "display_name": "Jerusalem District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "מחוז ירושלים",
+          "name:de": "Bezirk Jerusalem",
+          "name:en": "Jerusalem District",
+          "name:es": "Distrito de Jerusalén",
+          "name:fr": "District de Jérusalem",
+          "name:he": "מחוז ירושלים",
+          "name:hu": "Jeruzsálemi körzet",
+          "name:ja": "エルサレム地区",
+          "name:pt": "Distrito de Jerusalém",
+          "int_name": "Jerusalem District",
+          "alt_name:pt": "Jerusalém (distrito)"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Tel+Aviv&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.0852997",
+        "lon": "34.7818064",
+        "addresstype": "city",
+        "display_name": "Tel-Aviv, Tel Aviv Subdistrict, Tel-Aviv District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "תל־אביב–יפו",
+          "name:de": "Tel-Aviv",
+          "name:en": "Tel-Aviv",
+          "name:es": "Tel-Aviv",
+          "name:fr": "Tel-Aviv",
+          "name:he": "תל־אביב–יפו",
+          "name:hi": "तेल अविव",
+          "short_name": "תל אביב",
+          "_place_name": "תל אביב–יפו",
+          "alt_name:he": "תֵּל־אָבִיב–יָפוֹ;תל אביב",
+          "name:cy": "Tel Aviv",
+          "_place_name:de": "Tel Aviv",
+          "_place_name:en": "Tel Aviv",
+          "_place_name:es": "Tel Aviv",
+          "_place_name:fr": "Tel Aviv",
+          "_place_name:he": "תל אביב–יפו",
+          "name:hu": "Tel-Aviv",
+          "name:ja": "テルアビブ",
+          "name:pt": "Tel Aviv",
+          "official_name:de": "Tel Aviv - Jaffa",
+          "official_name:en": "Tel Aviv - Yafo",
+          "official_name:fr": "Tel Aviv - Jaffa"
+        }
+      },
+      {
+        "lat": "32.0878132",
+        "lon": "34.7849936",
+        "addresstype": "city",
+        "display_name": "Tel Aviv, Tel-Aviv, Tel Aviv Subdistrict, Tel-Aviv District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "תל־אביב–יפו",
+          "name:en": "Tel Aviv",
+          "name:fr": "Tel Aviv",
+          "name:he": "תל־אביב–יפו"
+        }
+      },
+      {
+        "lat": "32.0956658",
+        "lon": "34.8062579",
+        "addresstype": "state",
+        "display_name": "Tel-Aviv District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "מחוז תל אביב",
+          "name:de": "Bezirk Tel-Aviv",
+          "name:en": "Tel-Aviv District",
+          "name:es": "Distrito de Tel-Aviv",
+          "name:fr": "District de Tel-Aviv",
+          "name:he": "מחוז תל אביב",
+          "name:hu": "Tel-Avivi körzet",
+          "name:ja": "テルアビブ地区",
+          "name:pt": "Distrito de Tel-Aviv",
+          "alt_name:pt": "Tel-Aviv (distrito)"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Haifa&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.8191218",
+        "lon": "34.9983856",
+        "addresstype": "city",
+        "display_name": "Haifa, Haifa Subdistrict, Haifa District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "חיפה",
+          "name:en": "Haifa",
+          "name:fr": "Haïfa",
+          "name:he": "חיפה",
+          "name:ja": "ハイファ",
+          "name:cy": "Haifa",
+          "name:de": "Haifa",
+          "name:es": "Haifa",
+          "name:hi": "हाइफ़ा",
+          "name:hu": "Haifa",
+          "name:pt": "Haifa",
+          "int_name": "Haifa"
+        }
+      },
+      {
+        "lat": "32.6266598",
+        "lon": "34.9807274",
+        "addresstype": "state",
+        "display_name": "Haifa District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "מחוז חיפה",
+          "name:de": "Bezirk Haifa",
+          "name:en": "Haifa District",
+          "name:es": "Distrito de Haifa",
+          "name:fr": "District de Haïfa",
+          "name:he": "מחוז חיפה",
+          "name:hu": "Haifai körzet",
+          "name:ja": "ハイファ地区",
+          "name:pt": "Distrito de Haifa",
+          "alt_name:pt": "Haifa (distrito)"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Be%27er+Sheva&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "31.2457442",
+        "lon": "34.7925181",
+        "addresstype": "city",
+        "display_name": "Be’er-Sheva, Beersheba Subdistrict, South District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "באר שבע",
+          "name:de": "Be’er Scheva",
+          "name:en": "Be’er-Sheva",
+          "name:fr": "Beer-Sheva",
+          "name:he": "באר שבע",
+          "name:ja": "ベエルシェバ",
+          "alt_name:en": "Beer Sheva",
+          "name:cy": "Beersheba",
+          "_place_name:de": "Beerscheba",
+          "_place_name:en": "Beersheba",
+          "name:es": "Beerseba",
+          "name:hi": "बीरशेबा",
+          "name:hu": "Beér-Seva",
+          "name:pt": "Bersebá",
+          "_place_alt_name:en": "Beer Sheva;Be'er Sheva;Beer Sheba;Beersheva;Bir es-Seba;Beerseba;Beer Seba",
+          "alt_name:fr": "Bersabée",
+          "official_name:en": "Beer Sheva"
+        }
+      },
+      {
+        "lat": "31.2508829",
+        "lon": "34.7912803",
+        "addresstype": "city",
+        "display_name": "Be'er Sheva, Beersheba Subdistrict, South District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "באר-שבע",
+          "name:en": "Be'er Sheva",
+          "name:he": "באר-שבע",
+          "int_name": "Beersheba",
+          "alt_name:en": "Beer-Sheba"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Be%27er+Ya%27akov&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "31.9443532",
+        "lon": "34.8398648",
+        "addresstype": "town",
+        "display_name": "Beer Yaakov, Ramla Subdistrict, Center District, 7031011, Israel",
+        "address": {
+          "postcode": "7031011",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "באר יעקב",
+          "name:en": "Beer Yaakov",
+          "name:fr": "Be'er Ya'akov",
+          "name:he": "באר יעקב"
+        }
+      },
+      {
+        "lat": "31.9418818",
+        "lon": "34.8369080",
+        "addresstype": "town",
+        "display_name": "Beer Yaaqov, Ramla Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "באר יעקב",
+          "name:en": "Beer Yaaqov",
+          "name:fr": "Be'er Ya'akov",
+          "name:he": "באר יעקב"
+        }
+      },
+      {
+        "lat": "31.9324623",
+        "lon": "34.8305707",
+        "addresstype": "railway",
+        "display_name": "Be'er Ya'akov, Ha'Etrog, Hoter, Beer Yaakov, Ramla Subdistrict, Center District, 7032074, Israel",
+        "address": {
+          "postcode": "7032074",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "באר יעקב",
+          "name:en": "Be'er Ya'akov",
+          "name:he": "באר יעקב"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Rehovot&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "31.8952532",
+        "lon": "34.8105616",
+        "addresstype": "town",
+        "display_name": "Rehovot, Rehovot Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "רחובות",
+          "name:en": "Rehovot",
+          "name:fr": "Rehovot",
+          "name:he": "רחובות",
+          "name:de": "Rechowot",
+          "name:es": "Rejovot",
+          "name:hi": "रेहोवोथ"
+        }
+      },
+      {
+        "lat": "31.8920701",
+        "lon": "34.8005190",
+        "addresstype": "town",
+        "display_name": "Rehovot, Rehovot Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "רחובות",
+          "name:en": "Rehovot",
+          "name:fr": "Rehovot",
+          "name:he": "רחובות",
+          "name:hi": "रेहोवोथ"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Rishon+LeZion&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "31.9635712",
+        "lon": "34.8101149",
+        "addresstype": "town",
+        "display_name": "Rishon LeZion, Rehovot Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "ראשון לציון",
+          "name:en": "Rishon LeZion",
+          "name:fr": "Rishon LeZion",
+          "name:he": "ראשון לציון",
+          "name:de": "Rischon LeZion",
+          "name:es": "Rishon LeZion",
+          "name:hi": "रीशोन लेट्सीयोन"
+        }
+      },
+      {
+        "lat": "31.9712675",
+        "lon": "34.7915297",
+        "addresstype": "town",
+        "display_name": "Rishon LeZion, Rehovot Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "ראשון לציון",
+          "name:en": "Rishon LeZion",
+          "name:fr": "Rishon LeZion",
+          "name:he": "ראשון לציון",
+          "int_name": "Rishon LeZiyyon",
+          "alt_name:en": "Rishon LeTsiyon;Rishon LeTsiyon;Rishon LeZiyyon"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Petah+Tikva&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.0877639",
+        "lon": "34.8859985",
+        "addresstype": "town",
+        "display_name": "Petah Tikva, Petah Tikva Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "פתח תקווה",
+          "name:en": "Petah Tikva",
+          "name:fr": "Petah Tikva",
+          "name:he": "פתח תקווה",
+          "name:de": "Petah Tikwa",
+          "name:es": "Petaj Tikva",
+          "name:hi": "पेटा टिक्वा",
+          "name:ja": "ペタク・チクヴァ"
+        }
+      },
+      {
+        "lat": "32.0906377",
+        "lon": "34.8765290",
+        "addresstype": "town",
+        "display_name": "Petah Tikva, Petah Tikva Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "פתח תקווה",
+          "name:de": "Petah Tikwa",
+          "name:en": "Petah Tikva",
+          "name:fr": "Petah Tikva",
+          "name:he": "פתח תקווה",
+          "name:hi": "पेटा टिक्वा",
+          "int_name": "Petah Tiqwa",
+          "alt_name:en": "Petah Tiqwa;Petah Tikwa"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Ramat+Gan&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.0686867",
+        "lon": "34.8246812",
+        "addresstype": "town",
+        "display_name": "Ramat Gan, Tel Aviv Subdistrict, Tel-Aviv District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "רמת גן",
+          "name:en": "Ramat Gan",
+          "name:fr": "Ramat Gan",
+          "name:he": "רמת גן",
+          "name:de": "Ramat Gan",
+          "name:es": "Ramat Gan",
+          "name:hi": "रमत गन"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Ashdod&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "31.7977314",
+        "lon": "34.6529922",
+        "addresstype": "town",
+        "display_name": "Ashdod, Ashkelon Subdistrict, South District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "אשדוד",
+          "name:de": "Aschdod",
+          "name:en": "Ashdod",
+          "name:fr": "Ashdod",
+          "name:he": "אשדוד",
+          "name:cy": "Ashdod",
+          "name:es": "Asdod",
+          "name:hi": "अश्दोद",
+          "name:hu": "Asdód",
+          "name:ja": "アシュドッド",
+          "name:pt": "Asdode"
+        }
+      },
+      {
+        "lat": "31.7957770",
+        "lon": "34.6488713",
+        "addresstype": "town",
+        "display_name": "Ashdod, Ashkelon Subdistrict, South District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "אשדוד",
+          "name:de": "Aschdod",
+          "name:en": "Ashdod",
+          "name:es": "Asdod",
+          "name:fr": "Ashdod",
+          "name:he": "אשדוד"
+        }
+      },
+      {
+        "lat": "31.7366309",
+        "lon": "34.6563769",
+        "addresstype": "village",
+        "display_name": "Beit Ezra, Beer Tuvia Regional Council, Ashkelon Subdistrict, South District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "בית עזרא",
+          "name:en": "Beit Ezra",
+          "name:fr": "Beit Ezra",
+          "name:he": "בית עזרא"
+        }
+      },
+      {
+        "lat": "31.7453369",
+        "lon": "34.6769880",
+        "addresstype": "village",
+        "display_name": "Emunim, Beer Tuvia Regional Council, Ashkelon Subdistrict, South District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "אמונים",
+          "name:en": "Emunim",
+          "name:fr": "Emunim",
+          "name:he": "אמונים"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Ashkelon&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "31.6653191",
+        "lon": "34.5650440",
+        "addresstype": "town",
+        "display_name": "Ashkelon, Ashkelon Subdistrict, South District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "אשקלון",
+          "name:de": "Aschkelon",
+          "name:en": "Ashkelon",
+          "name:fr": "Ascalon",
+          "name:he": "אשקלון",
+          "name:es": "Ascalón",
+          "name:hi": "अश्कलोन",
+          "name:ja": "アシュケロン",
+          "official_name:en": "Ashqelon"
+        }
+      },
+      {
+        "lat": "31.6738510",
+        "lon": "34.5752428",
+        "addresstype": "town",
+        "display_name": "Ashkelon, Ashkelon Subdistrict, South District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "אשקלון",
+          "name:de": "Aschkelon",
+          "name:en": "Ashkelon",
+          "name:es": "Ascalón",
+          "name:fr": "Ascalon",
+          "name:he": "אשקלון"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Netanya&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.3286181",
+        "lon": "34.8566246",
+        "addresstype": "town",
+        "display_name": "Netanya, HaSharon Subdistrict, Center District, 42***, Israel",
+        "address": {
+          "postcode": "42***",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "נתניה",
+          "name:en": "Netanya",
+          "name:fr": "Netanya",
+          "name:he": "נתניה",
+          "name:ja": "ネタニヤ",
+          "name:de": "Netanja",
+          "name:es": "Netanya",
+          "name:hi": "नेतन्या",
+          "name:hu": "Netánja",
+          "name:pt": "Netanya",
+          "alt_name": "Natanya"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Eilat&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "29.5569348",
+        "lon": "34.9497949",
+        "addresstype": "city",
+        "display_name": "Eilat, Beersheba Subdistrict, South District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "אילת",
+          "name:de": "Eilat",
+          "name:en": "Eilat",
+          "name:es": "Eilat",
+          "name:fr": "Eilat",
+          "name:he": "אילת",
+          "name:hi": "ऐलात",
+          "int_name": "Eilat",
+          "alt_name:en": "Elath;Elat;Ilat",
+          "old_name:en": "Umm Rashrash"
+        }
+      },
+      {
+        "lat": "29.5540306",
+        "lon": "34.9452748",
+        "addresstype": "city",
+        "display_name": "Eilat, Beersheba Subdistrict, South District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "אילת",
+          "name:en": "Eilat",
+          "name:he": "אילת"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Tiberias&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.7938522",
+        "lon": "35.5328566",
+        "addresstype": "town",
+        "display_name": "Tiberias, Kinneret Subdistrict, North District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "טבריה",
+          "name:de": "Tiberias",
+          "name:en": "Tiberias",
+          "name:es": "Tiberíades",
+          "name:fr": "Tibériade",
+          "name:he": "טבריה",
+          "name:ja": "ティベリア",
+          "alt_name:en": "Tveria",
+          "name:hi": "टबरिया",
+          "name:hu": "Tibériás"
+        }
+      },
+      {
+        "lat": "32.7870039",
+        "lon": "35.5191284",
+        "addresstype": "town",
+        "display_name": "Tiberias, Kinneret Subdistrict, North District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "טבריה",
+          "name:de": "Tiberias",
+          "name:en": "Tiberias",
+          "name:es": "Tiberíades",
+          "name:fr": "Tibériade",
+          "name:he": "טבריה",
+          "name:hi": "तिबेरियास"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Safed&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.9646301",
+        "lon": "35.5024510",
+        "addresstype": "town",
+        "display_name": "Safed, Safed Subdistrict, North District, 1311502, Israel",
+        "address": {
+          "postcode": "1311502",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "צפת",
+          "name:en": "Safed",
+          "name:fr": "Safed",
+          "name:he": "צפת",
+          "alt_name:en": "Zefat;Tzfat;Tzefat;Zfat",
+          "name:de": "Safed",
+          "name:es": "Safed",
+          "name:hi": "सफ़त",
+          "_place_alt_name:en": "Safad;Safed;Sfat;Tsefat;Tzfas"
+        }
+      },
+      {
+        "lat": "32.9702644",
+        "lon": "35.4987497",
+        "addresstype": "town",
+        "display_name": "Safed, Safed Subdistrict, North District, 1311502, Israel",
+        "address": {
+          "postcode": "1311502",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "צפת",
+          "name:en": "Safed",
+          "name:fr": "Safed",
+          "name:he": "צפת",
+          "alt_name:en": "Tzfat;Tzefat;Zefat;Zfat;Tsfat"
+        }
+      },
+      {
+        "lat": "66.2245259",
+        "lon": "35.6684242",
+        "addresstype": "sea",
+        "display_name": "White Sea",
+        "address": {},
+        "namedetails": {
+          "name": "Белое море",
+          "name:cy": "Môr Gwyn",
+          "name:de": "Weißes Meer",
+          "name:en": "White Sea",
+          "name:es": "Mar Blanco",
+          "name:fr": "Mer Blanche",
+          "name:he": "הים הלבן",
+          "name:hi": "श्वेत सागर",
+          "name:hu": "Fehér-tenger",
+          "name:ja": "白海",
+          "name:pt": "Mar Branco",
+          "alt_name:de": "Weißmeer"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Kiryat+Shmona&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "33.2074733",
+        "lon": "35.5707828",
+        "addresstype": "town",
+        "display_name": "Kiryat Shmona, Safed Subdistrict, North District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "קרית שמונה",
+          "name:en": "Kiryat Shmona",
+          "name:fr": "Kiryat Shmona",
+          "name:he": "קרית שמונה",
+          "alt_name": "קריית יוסף",
+          "alt_name:en": "Qiryat Shemona",
+          "alt_name:he": "קריית שמונה",
+          "name:de": "Kirjat Schmona",
+          "name:es": "Qiryat Shemona",
+          "_place_name:fr": "Qiryat Shemona",
+          "name:hi": "किर्यत शमोना",
+          "alt_name:de": "Qiryat Shemona"
+        }
+      },
+      {
+        "lat": "33.2074733",
+        "lon": "35.5707828",
+        "addresstype": "town",
+        "display_name": "Kiryat Shmona, Safed Subdistrict, North District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "קרית שמונה",
+          "name:en": "Kiryat Shmona",
+          "name:fr": "Kiryat Shmona",
+          "name:he": "קרית שמונה",
+          "alt_name": "קריית יוסף;קריית שמונה",
+          "alt_name:en": "Qiryat Shemona",
+          "alt_name:he": "קריית שמונה",
+          "name:de": "Kirjat Schmona",
+          "name:es": "Qiryat Shemona",
+          "_place_name:fr": "Qiryat Shemona",
+          "name:hi": "किर्यत शमोना",
+          "alt_name:de": "Qiryat Shemona"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Modi%27in&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "31.7892357",
+        "lon": "35.2133193",
+        "addresstype": "pedestrian",
+        "display_name": "Modiin, Kerem Avraham, מקור ברוך, Jerusalem, Jerusalem Subdistrict, Jerusalem District, 9432301, Israel",
+        "address": {
+          "postcode": "9432301",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "מודיעין",
+          "name:en": "Modiin",
+          "name:he": "מודיעין",
+          "alt_name:en": "Modi'in"
+        }
+      },
+      {
+        "lat": "32.1096492",
+        "lon": "34.8951313",
+        "addresstype": "residential",
+        "display_name": "Modiin, Sgula Industrial zone, Sgula, Petah Tikva, Petah Tikva Subdistrict, Center District, 4947900, Israel",
+        "address": {
+          "postcode": "4947900",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "מודיעין",
+          "name:en": "Modiin",
+          "name:he": "מודיעין",
+          "alt_name:en": "Modi'in"
+        }
+      },
+      {
+        "lat": "32.1269509",
+        "lon": "34.8537847",
+        "addresstype": "residential",
+        "display_name": "Modiin, Amidar, Ramat HaSharon, Tel Aviv Subdistrict, Tel-Aviv District, 4726529, Israel",
+        "address": {
+          "postcode": "4726529",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "מודיעין",
+          "name:en": "Modiin",
+          "name:he": "מודיעין",
+          "alt_name:en": "Modi'in"
+        }
+      },
+      {
+        "lat": "32.1387956",
+        "lon": "34.8991408",
+        "addresstype": "residential",
+        "display_name": "Modiin, Neve Neeman, Ramot Menachem, Hod HaSharon, Petah Tikva Subdistrict, Center District, 4532302, Israel",
+        "address": {
+          "postcode": "4532302",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "מודיעין",
+          "name:en": "Modiin",
+          "name:he": "מודיעין",
+          "alt_name:en": "Modi'in"
+        }
+      },
+      {
+        "lat": "32.0620104",
+        "lon": "34.8481593",
+        "addresstype": "residential",
+        "display_name": "Modiin, קרית אונו, Ne'ot Ariel Sharon, Kiryat Ono, Tel Aviv Subdistrict, Tel-Aviv District, 5530002, Israel",
+        "address": {
+          "postcode": "5530002",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "מודיעין",
+          "name:en": "Modiin",
+          "name:he": "מודיעין",
+          "alt_name:en": "Modi'in"
+        }
+      },
+      {
+        "lat": "32.1667460",
+        "lon": "34.8009437",
+        "addresstype": "residential",
+        "display_name": "Modiin, Herzliya Pituach, Herzliya, Tel Aviv Subdistrict, Tel-Aviv District, 4675095, Israel",
+        "address": {
+          "postcode": "4675095",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "מודיעין",
+          "name:en": "Modiin",
+          "name:he": "מודיעין",
+          "alt_name:en": "Modi'in"
+        }
+      },
+      {
+        "lat": "32.0187880",
+        "lon": "34.7748880",
+        "addresstype": "residential",
+        "display_name": "Modiin, Holon, Kiryat Avoda, Holon, Tel Aviv Subdistrict, Tel-Aviv District, 5832337, Israel",
+        "address": {
+          "postcode": "5832337",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "מודיעין",
+          "name:en": "Modiin",
+          "name:he": "מודיעין",
+          "alt_name:en": "Modi'in"
+        }
+      },
+      {
+        "lat": "32.0935467",
+        "lon": "34.7806684",
+        "addresstype": "residential",
+        "display_name": "Modiin, The Old North - Northern part, Tel Aviv, Tel-Aviv, Tel Aviv Subdistrict, Tel-Aviv District, 6296802, Israel",
+        "address": {
+          "postcode": "6296802",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "מודיעין",
+          "name:en": "Modiin",
+          "name:he": "מודיעין",
+          "alt_name:en": "Modi'in"
+        }
+      },
+      {
+        "lat": "32.0124287",
+        "lon": "34.7598168",
+        "addresstype": "residential",
+        "display_name": "Modiin, בת ים, Bat Yam, Tel Aviv Subdistrict, Tel-Aviv District, 5850905, Israel",
+        "address": {
+          "postcode": "5850905",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "מודיעין",
+          "name:en": "Modiin",
+          "name:he": "מודיעין",
+          "alt_name:en": "Modi'in"
+        }
+      },
+      {
+        "lat": "32.4677683",
+        "lon": "34.9597377",
+        "addresstype": "residential",
+        "display_name": "Modiin, Pardes Hana-Karkur, Hadera Subdistrict, Haifa District, 3079566, Israel",
+        "address": {
+          "postcode": "3079566",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "מודיעין",
+          "name:en": "Modiin",
+          "name:he": "מודיעין",
+          "alt_name:en": "Modi'in"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Sderot&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "31.5264740",
+        "lon": "34.5969696",
+        "addresstype": "town",
+        "display_name": "Sderot, Ashkelon Subdistrict, South District, 8720178, Israel",
+        "address": {
+          "postcode": "8720178",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "שדרות",
+          "name:de": "Sderot",
+          "name:en": "Sderot",
+          "name:es": "Sederot",
+          "name:fr": "Sdérot",
+          "name:he": "שדרות",
+          "name:ja": "スデロット",
+          "name:pt": "Sderot"
+        }
+      },
+      {
+        "lat": "31.5312634",
+        "lon": "34.5942807",
+        "addresstype": "town",
+        "display_name": "Sderot, Ashkelon Subdistrict, South District, 8720178, Israel",
+        "address": {
+          "postcode": "8720178",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "שדרות",
+          "name:en": "Sderot",
+          "name:fr": "Sdérot",
+          "name:he": "שדרות"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Herzliya&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.1656255",
+        "lon": "34.8469023",
+        "addresstype": "town",
+        "display_name": "Herzliya, Tel Aviv Subdistrict, Tel-Aviv District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "הרצליה",
+          "name:en": "Herzliya",
+          "name:fr": "Herzliya",
+          "name:he": "הרצליה",
+          "name:hi": "हर्जलिया",
+          "name:de": "Herzlia",
+          "name:es": "Herzliya",
+          "int_name": "Herzliya"
+        }
+      },
+      {
+        "lat": "32.1676842",
+        "lon": "34.8308279",
+        "addresstype": "civil",
+        "display_name": "Herzliya, Tel Aviv Subdistrict, Tel-Aviv District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "הרצליה",
+          "name:en": "Herzliya",
+          "name:fr": "Herzliya",
+          "name:he": "הרצליה"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Ness+Ziona&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "31.9232490",
+        "lon": "34.7966660",
+        "addresstype": "town",
+        "display_name": "Ness Ziona, Rehovot Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "נס ציונה",
+          "name:en": "Ness Ziona",
+          "name:fr": "Ness Ziona",
+          "name:he": "נס ציונה"
+        }
+      },
+      {
+        "lat": "31.9295577",
+        "lon": "34.7990609",
+        "addresstype": "town",
+        "display_name": "Nes Ziona, Rehovot Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "נס ציונה",
+          "name:en": "Nes Ziona",
+          "name:fr": "Ness Ziona",
+          "name:he": "נס ציונה",
+          "name:de": "Nes Ziona",
+          "_place_name:en": "Ness Ziona",
+          "name:es": "Ness Tziona"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Givatayim&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.0701124",
+        "lon": "34.8098654",
+        "addresstype": "town",
+        "display_name": "Givatayim, Tel Aviv Subdistrict, Tel-Aviv District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "גבעתיים",
+          "name:en": "Givatayim",
+          "name:he": "גבעתיים"
+        }
+      },
+      {
+        "lat": "32.0729606",
+        "lon": "34.8113279",
+        "addresstype": "town",
+        "display_name": "Givatayim, Tel Aviv Subdistrict, Tel-Aviv District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "גבעתיים",
+          "name:en": "Givatayim",
+          "name:fr": "Givatayim",
+          "name:he": "גבעתיים",
+          "alt_name:en": "Gevataym"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Mitzpe+Ramon&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "30.6124330",
+        "lon": "34.8018727",
+        "addresstype": "town",
+        "display_name": "Mitzpe Ramon, Mizpe Ramon, Beersheba Subdistrict, South District, 8060000, Israel",
+        "address": {
+          "postcode": "8060000",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "מצפה רמון",
+          "name:en": "Mitzpe Ramon",
+          "name:he": "מצפה רמון"
+        }
+      },
+      {
+        "lat": "30.6119687",
+        "lon": "34.8012169",
+        "addresstype": "town",
+        "display_name": "Mizpe Ramon, Beersheba Subdistrict, South District, 8060000, Israel",
+        "address": {
+          "postcode": "8060000",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "מצפה רמון",
+          "name:en": "Mizpe Ramon",
+          "name:es": "Mitzpé Ramón",
+          "name:fr": "Mitzpe Ramon",
+          "name:he": "מצפה רמון",
+          "name:de": "Mitzpe Ramon",
+          "_place_name:en": "Mitspe Ramon",
+          "name:hi": "मित्ज़पे रमोन",
+          "alt_name:en": "Mahane Ramon;Mizpe Ramon;Mitzpe Ramon"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Kfar+Saba&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.1773471",
+        "lon": "34.9074590",
+        "addresstype": "town",
+        "display_name": "Kfar Saba, Petah Tikva Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "כפר סבא",
+          "name:en": "Kfar Saba",
+          "name:fr": "Kfar Saba",
+          "name:he": "כפר סבא",
+          "alt_name:en": "Kfar Sava",
+          "name:de": "Kfar Saba",
+          "name:es": "Kfar Saba",
+          "int_name": "Kfar Sava"
+        }
+      },
+      {
+        "lat": "32.1802141",
+        "lon": "34.9152516",
+        "addresstype": "town",
+        "display_name": "Kfar Saba, Petah Tikva Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "כפר סבא",
+          "name:en": "Kfar Saba",
+          "name:fr": "Kfar Saba",
+          "name:he": "כפר סבא",
+          "int_name": "Kfar Sava",
+          "alt_name:en": "Kfar Sava"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Ra%27anana&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.1860244",
+        "lon": "34.8678359",
+        "addresstype": "town",
+        "display_name": "Raanana, Petah Tikva Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "רעננה",
+          "name:en": "Raanana",
+          "name:fr": "Raanana",
+          "name:he": "רעננה",
+          "name:de": "Ra’anana",
+          "name:es": "Ra'anana",
+          "name:hi": "रानाना"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Tel+Aviv-Yafo&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.0852997",
+        "lon": "34.7818064",
+        "addresstype": "city",
+        "display_name": "Tel-Aviv, Tel Aviv Subdistrict, Tel-Aviv District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "תל־אביב–יפו",
+          "name:de": "Tel-Aviv",
+          "name:en": "Tel-Aviv",
+          "name:es": "Tel-Aviv",
+          "name:fr": "Tel-Aviv",
+          "name:he": "תל־אביב–יפו",
+          "name:hi": "तेल अविव",
+          "short_name": "תל אביב",
+          "_place_name": "תל אביב–יפו",
+          "alt_name:he": "תֵּל־אָבִיב–יָפוֹ;תל אביב",
+          "name:cy": "Tel Aviv",
+          "_place_name:de": "Tel Aviv",
+          "_place_name:en": "Tel Aviv",
+          "_place_name:es": "Tel Aviv",
+          "_place_name:fr": "Tel Aviv",
+          "_place_name:he": "תל אביב–יפו",
+          "name:hu": "Tel-Aviv",
+          "name:ja": "テルアビブ",
+          "name:pt": "Tel Aviv",
+          "official_name:de": "Tel Aviv - Jaffa",
+          "official_name:en": "Tel Aviv - Yafo",
+          "official_name:fr": "Tel Aviv - Jaffa"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%D7%AA%D7%9C+%D7%90%D7%91%D7%99%D7%91+%D7%99%D7%A4%D7%95&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.0852997",
+        "lon": "34.7818064",
+        "addresstype": "city",
+        "display_name": "Tel-Aviv, Tel Aviv Subdistrict, Tel-Aviv District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "תל־אביב–יפו",
+          "name:de": "Tel-Aviv",
+          "name:en": "Tel-Aviv",
+          "name:es": "Tel-Aviv",
+          "name:fr": "Tel-Aviv",
+          "name:he": "תל־אביב–יפו",
+          "name:hi": "तेल अविव",
+          "short_name": "תל אביב",
+          "_place_name": "תל אביב–יפו",
+          "alt_name:he": "תֵּל־אָבִיב–יָפוֹ;תל אביב",
+          "name:cy": "Tel Aviv",
+          "_place_name:de": "Tel Aviv",
+          "_place_name:en": "Tel Aviv",
+          "_place_name:es": "Tel Aviv",
+          "_place_name:fr": "Tel Aviv",
+          "_place_name:he": "תל אביב–יפו",
+          "name:hu": "Tel-Aviv",
+          "name:ja": "テルアビブ",
+          "name:pt": "Tel Aviv",
+          "official_name:de": "Tel Aviv - Jaffa",
+          "official_name:en": "Tel Aviv - Yafo",
+          "official_name:fr": "Tel Aviv - Jaffa"
+        }
+      },
+      {
+        "lat": "32.0878132",
+        "lon": "34.7849936",
+        "addresstype": "city",
+        "display_name": "Tel Aviv, Tel-Aviv, Tel Aviv Subdistrict, Tel-Aviv District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "תל־אביב–יפו",
+          "name:en": "Tel Aviv",
+          "name:fr": "Tel Aviv",
+          "name:he": "תל־אביב–יפו"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%D7%AA%D7%9C+%D7%90%D7%91%D7%99%D7%91-%D7%99%D7%A4%D7%95&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.0852997",
+        "lon": "34.7818064",
+        "addresstype": "city",
+        "display_name": "Tel-Aviv, Tel Aviv Subdistrict, Tel-Aviv District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "תל־אביב–יפו",
+          "name:de": "Tel-Aviv",
+          "name:en": "Tel-Aviv",
+          "name:es": "Tel-Aviv",
+          "name:fr": "Tel-Aviv",
+          "name:he": "תל־אביב–יפו",
+          "name:hi": "तेल अविव",
+          "short_name": "תל אביב",
+          "_place_name": "תל אביב–יפו",
+          "alt_name:he": "תֵּל־אָבִיב–יָפוֹ;תל אביב",
+          "name:cy": "Tel Aviv",
+          "_place_name:de": "Tel Aviv",
+          "_place_name:en": "Tel Aviv",
+          "_place_name:es": "Tel Aviv",
+          "_place_name:fr": "Tel Aviv",
+          "_place_name:he": "תל אביב–יפו",
+          "name:hu": "Tel-Aviv",
+          "name:ja": "テルアビブ",
+          "name:pt": "Tel Aviv",
+          "official_name:de": "Tel Aviv - Jaffa",
+          "official_name:en": "Tel Aviv - Yafo",
+          "official_name:fr": "Tel Aviv - Jaffa"
+        }
+      },
+      {
+        "lat": "32.0878132",
+        "lon": "34.7849936",
+        "addresstype": "city",
+        "display_name": "Tel Aviv, Tel-Aviv, Tel Aviv Subdistrict, Tel-Aviv District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "תל־אביב–יפו",
+          "name:en": "Tel Aviv",
+          "name:fr": "Tel Aviv",
+          "name:he": "תל־אביב–יפו"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Beer+Sheva&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "31.2457442",
+        "lon": "34.7925181",
+        "addresstype": "city",
+        "display_name": "Be’er-Sheva, Beersheba Subdistrict, South District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "באר שבע",
+          "name:de": "Be’er Scheva",
+          "name:en": "Be’er-Sheva",
+          "name:fr": "Beer-Sheva",
+          "name:he": "באר שבע",
+          "name:ja": "ベエルシェバ",
+          "alt_name:en": "Beer Sheva",
+          "name:cy": "Beersheba",
+          "_place_name:de": "Beerscheba",
+          "_place_name:en": "Beersheba",
+          "name:es": "Beerseba",
+          "name:hi": "बीरशेबा",
+          "name:hu": "Beér-Seva",
+          "name:pt": "Bersebá",
+          "_place_alt_name:en": "Beer Sheva;Be'er Sheva;Beer Sheba;Beersheva;Bir es-Seba;Beerseba;Beer Seba",
+          "alt_name:fr": "Bersabée",
+          "official_name:en": "Beer Sheva"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Beersheba&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "31.2457442",
+        "lon": "34.7925181",
+        "addresstype": "city",
+        "display_name": "Be’er-Sheva, Beersheba Subdistrict, South District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "באר שבע",
+          "name:de": "Be’er Scheva",
+          "name:en": "Be’er-Sheva",
+          "name:fr": "Beer-Sheva",
+          "name:he": "באר שבע",
+          "name:ja": "ベエルシェバ",
+          "alt_name:en": "Beer Sheva",
+          "name:cy": "Beersheba",
+          "_place_name:de": "Beerscheba",
+          "_place_name:en": "Beersheba",
+          "name:es": "Beerseba",
+          "name:hi": "बीरशेबा",
+          "name:hu": "Beér-Seva",
+          "name:pt": "Bersebá",
+          "_place_alt_name:en": "Beer Sheva;Be'er Sheva;Beer Sheba;Beersheva;Bir es-Seba;Beerseba;Beer Seba",
+          "alt_name:fr": "Bersabée",
+          "official_name:en": "Beer Sheva"
+        }
+      },
+      {
+        "lat": "31.2508829",
+        "lon": "34.7912803",
+        "addresstype": "city",
+        "display_name": "Be'er Sheva, Beersheba Subdistrict, South District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "באר-שבע",
+          "name:en": "Be'er Sheva",
+          "name:he": "באר-שבע",
+          "int_name": "Beersheba",
+          "alt_name:en": "Beer-Sheba"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Petach+Tikva&countrycodes=il&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.0877639",
+        "lon": "34.8859985",
+        "addresstype": "town",
+        "display_name": "Petah Tikva, Petah Tikva Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "פתח תקווה",
+          "name:en": "Petah Tikva",
+          "name:fr": "Petah Tikva",
+          "name:he": "פתח תקווה",
+          "name:de": "Petah Tikwa",
+          "name:es": "Petaj Tikva",
+          "name:hi": "पेटा टिक्वा",
+          "name:ja": "ペタク・チクヴァ"
+        }
+      },
+      {
+        "lat": "32.0906377",
+        "lon": "34.8765290",
+        "addresstype": "town",
+        "display_name": "Petah Tikva, Petah Tikva Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "פתח תקווה",
+          "name:de": "Petah Tikwa",
+          "name:en": "Petah Tikva",
+          "name:fr": "Petah Tikva",
+          "name:he": "פתח תקווה",
+          "name:hi": "पेटा टिक्वा",
+          "int_name": "Petah Tiqwa",
+          "alt_name:en": "Petah Tiqwa;Petah Tikwa"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%D7%A4%D7%AA%D7%97+%D7%AA%D7%A7%D7%95%D7%94&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.0877639",
+        "lon": "34.8859985",
+        "addresstype": "town",
+        "display_name": "Petah Tikva, Petah Tikva Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "פתח תקווה",
+          "name:en": "Petah Tikva",
+          "name:fr": "Petah Tikva",
+          "name:he": "פתח תקווה",
+          "name:de": "Petah Tikwa",
+          "name:es": "Petaj Tikva",
+          "name:hi": "पेटा टिक्वा",
+          "name:ja": "ペタク・チクヴァ"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Tzfat&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.9646301",
+        "lon": "35.5024510",
+        "addresstype": "town",
+        "display_name": "Safed, Safed Subdistrict, North District, 1311502, Israel",
+        "address": {
+          "postcode": "1311502",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "צפת",
+          "name:en": "Safed",
+          "name:fr": "Safed",
+          "name:he": "צפת",
+          "alt_name:en": "Zefat;Tzfat;Tzefat;Zfat",
+          "name:de": "Safed",
+          "name:es": "Safed",
+          "name:hi": "सफ़त",
+          "_place_alt_name:en": "Safad;Safed;Sfat;Tsefat;Tzfas"
+        }
+      },
+      {
+        "lat": "32.9702644",
+        "lon": "35.4987497",
+        "addresstype": "town",
+        "display_name": "Safed, Safed Subdistrict, North District, 1311502, Israel",
+        "address": {
+          "postcode": "1311502",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "צפת",
+          "name:en": "Safed",
+          "name:fr": "Safed",
+          "name:he": "צפת",
+          "alt_name:en": "Tzfat;Tzefat;Zefat;Zfat;Tsfat"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Beer+Yaakov&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "31.9443532",
+        "lon": "34.8398648",
+        "addresstype": "town",
+        "display_name": "Beer Yaakov, Ramla Subdistrict, Center District, 7031011, Israel",
+        "address": {
+          "postcode": "7031011",
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "באר יעקב",
+          "name:en": "Beer Yaakov",
+          "name:fr": "Be'er Ya'akov",
+          "name:he": "באר יעקב"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Modiin&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "31.9085744",
+        "lon": "35.0069297",
+        "addresstype": "town",
+        "display_name": "Modiin-Maccabim-Reut, Ramla Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "מודיעין-מכבים-רעות",
+          "name:en": "Modiin-Maccabim-Reut",
+          "name:fr": "Modiin-Maccabim-Reout",
+          "name:he": "מודיעין-מכבים-רעות",
+          "alt_name:he": "מודיעין",
+          "name:de": "Modiʿin",
+          "name:es": "Modi'in-Maccabim-Re'ut",
+          "name:hi": "मोदीन मक्कबिम रियुट",
+          "name:pt": "Modi'in-Maccabim-Re'ut"
+        }
+      },
+      {
+        "lat": "31.8988391",
+        "lon": "35.0156304",
+        "addresstype": "town",
+        "display_name": "Modiin-Maccabim-Reut, Ramla Subdistrict, Center District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "מודיעין-מכבים-רעות",
+          "name:en": "Modiin-Maccabim-Reut",
+          "name:fr": "Modiin-Maccabim-Reout",
+          "name:he": "מודיעין-מכבים-רעות",
+          "name:hi": "मोदीन मक्कबिम रियुट",
+          "alt_name:en": "Modiin",
+          "alt_name:he": "מודיעין"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Haifa&countrycodes=il&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "32.8191218",
+        "lon": "34.9983856",
+        "addresstype": "city",
+        "display_name": "Haifa, Haifa Subdistrict, Haifa District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "חיפה",
+          "name:en": "Haifa",
+          "name:fr": "Haïfa",
+          "name:he": "חיפה",
+          "name:ja": "ハイファ",
+          "name:cy": "Haifa",
+          "name:de": "Haifa",
+          "name:es": "Haifa",
+          "name:hi": "हाइफ़ा",
+          "name:hu": "Haifa",
+          "name:pt": "Haifa",
+          "int_name": "Haifa"
+        }
+      },
+      {
+        "lat": "32.6266598",
+        "lon": "34.9807274",
+        "addresstype": "state",
+        "display_name": "Haifa District, Israel",
+        "address": {
+          "country_code": "il"
+        },
+        "namedetails": {
+          "name": "מחוז חיפה",
+          "name:de": "Bezirk Haifa",
+          "name:en": "Haifa District",
+          "name:es": "Distrito de Haifa",
+          "name:fr": "District de Haïfa",
+          "name:he": "מחוז חיפה",
+          "name:hu": "Haifai körzet",
+          "name:ja": "ハイファ地区",
+          "name:pt": "Distrito de Haifa",
+          "alt_name:pt": "Haifa (distrito)"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Paris%2C+Texas&countrycodes=us&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "33.6617962",
+        "lon": "-95.5555130",
+        "addresstype": "town",
+        "display_name": "Paris, Lamar County, Texas, United States",
+        "address": {
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Paris",
+          "name:en": "Paris",
+          "_place_name:en": "Paris"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Springfield%2C+Illinois&countrycodes=us&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "39.7990175",
+        "lon": "-89.6439575",
+        "addresstype": "city",
+        "display_name": "Springfield, Sangamon County, Illinois, United States",
+        "address": {
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Springfield",
+          "name:en": "Springfield",
+          "_place_name:en": "Springfield"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Springfield%2C+MO&countrycodes=us&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "37.2081729",
+        "lon": "-93.2922715",
+        "addresstype": "city",
+        "display_name": "Springfield, Greene County, Missouri, United States",
+        "address": {
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Springfield",
+          "name:en": "Springfield",
+          "_place_name:en": "Springfield"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Springfield&countrycodes=us&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "39.7990175",
+        "lon": "-89.6439575",
+        "addresstype": "city",
+        "display_name": "Springfield, Sangamon County, Illinois, United States",
+        "address": {
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Springfield",
+          "name:en": "Springfield",
+          "_place_name:en": "Springfield"
+        }
+      },
+      {
+        "lat": "42.1018764",
+        "lon": "-72.5886727",
+        "addresstype": "city",
+        "display_name": "Springfield, Hampden County, Massachusetts, United States",
+        "address": {
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Springfield",
+          "name:en": "Springfield",
+          "_place_name:en": "Springfield"
+        }
+      },
+      {
+        "lat": "37.2081729",
+        "lon": "-93.2922715",
+        "addresstype": "city",
+        "display_name": "Springfield, Greene County, Missouri, United States",
+        "address": {
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Springfield",
+          "name:en": "Springfield",
+          "_place_name:en": "Springfield"
+        }
+      },
+      {
+        "lat": "39.9234046",
+        "lon": "-83.8101380",
+        "addresstype": "city",
+        "display_name": "Springfield, Clark County, Ohio, United States",
+        "address": {
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Springfield",
+          "name:en": "Springfield",
+          "_place_name:en": "Springfield"
+        }
+      },
+      {
+        "lat": "44.0462362",
+        "lon": "-123.0220289",
+        "addresstype": "city",
+        "display_name": "Springfield, Lane County, Oregon, United States",
+        "address": {
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Springfield",
+          "name:en": "Springfield",
+          "_place_name:en": "Springfield",
+          "name:ja": "スプリングフィールド"
+        }
+      },
+      {
+        "lat": "43.2988213",
+        "lon": "-72.4817747",
+        "addresstype": "town",
+        "display_name": "Springfield, Windsor County, Vermont, United States",
+        "address": {
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Springfield",
+          "name:en": "Springfield",
+          "official_name": "Town of Springfield",
+          "_place_name:en": "Springfield"
+        }
+      },
+      {
+        "lat": "37.6853413",
+        "lon": "-85.2221819",
+        "addresstype": "city",
+        "display_name": "Springfield, Washington County, Kentucky, United States",
+        "address": {
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Springfield",
+          "name:en": "Springfield",
+          "_place_name:en": "Springfield"
+        }
+      },
+      {
+        "lat": "32.3724131",
+        "lon": "-81.3114988",
+        "addresstype": "village",
+        "display_name": "Springfield, Effingham County, Georgia, United States",
+        "address": {
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Springfield",
+          "name:en": "Springfield",
+          "_place_name:en": "Springfield"
+        }
+      },
+      {
+        "lat": "38.7749935",
+        "lon": "-77.1803819",
+        "addresstype": "census",
+        "display_name": "Springfield, Fairfax County, Virginia, 22150, United States",
+        "address": {
+          "postcode": "22150",
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Springfield"
+        }
+      },
+      {
+        "lat": "38.7791227",
+        "lon": "-77.1861196",
+        "addresstype": "city",
+        "display_name": "Springfield, Fairfax County, Virginia, 22150, United States",
+        "address": {
+          "postcode": "22150",
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Springfield"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Portland&countrycodes=us&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "45.5202471",
+        "lon": "-122.6741940",
+        "addresstype": "city",
+        "display_name": "Portland, Multnomah County, Oregon, United States",
+        "address": {
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Portland",
+          "name:en": "Portland",
+          "name:cy": "Portland, Oregon",
+          "name:de": "Portland",
+          "name:es": "Portland",
+          "name:fr": "Portland",
+          "name:he": "פורטלנד",
+          "name:hi": "पोर्टलैंड",
+          "name:hu": "Portland",
+          "name:ja": "ポートランド",
+          "name:pt": "Portland"
+        }
+      },
+      {
+        "lat": "43.6573605",
+        "lon": "-70.2586618",
+        "addresstype": "city",
+        "display_name": "Portland, Cumberland County, Maine, United States",
+        "address": {
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Portland",
+          "name:en": "Portland",
+          "name:cy": "Portland",
+          "name:de": "Portland",
+          "_place_name:en": "Portland",
+          "name:es": "Portland",
+          "name:fr": "Portland",
+          "name:he": "פורטלנד",
+          "name:hu": "Portland",
+          "name:ja": "ポートランド",
+          "name:pt": "Portland"
+        }
+      },
+      {
+        "lat": "27.8818828",
+        "lon": "-97.3188666",
+        "addresstype": "town",
+        "display_name": "Portland, San Patricio County, Texas, 78374, United States",
+        "address": {
+          "postcode": "78374",
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Portland",
+          "name:en": "Portland"
+        }
+      },
+      {
+        "lat": "40.4344895",
+        "lon": "-84.9777455",
+        "addresstype": "town",
+        "display_name": "Portland, Jay County, Indiana, United States",
+        "address": {
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Portland",
+          "name:en": "Portland",
+          "_place_name:en": "Portland"
+        }
+      },
+      {
+        "lat": "41.5729076",
+        "lon": "-72.6406905",
+        "addresstype": "town",
+        "display_name": "Portland, Lower Connecticut River Valley Planning Region, Connecticut, 06480, United States",
+        "address": {
+          "postcode": "06480",
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Portland",
+          "name:en": "Portland"
+        }
+      },
+      {
+        "lat": "33.2378972",
+        "lon": "-91.5115095",
+        "addresstype": "village",
+        "display_name": "Portland, Ashley County, Arkansas, United States",
+        "address": {
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Portland",
+          "name:en": "Portland",
+          "_place_name:en": "Portland"
+        }
+      },
+      {
+        "lat": "47.4983191",
+        "lon": "-97.3703689",
+        "addresstype": "village",
+        "display_name": "Portland, Traill County, North Dakota, 58274, United States",
+        "address": {
+          "postcode": "58274",
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Portland",
+          "name:en": "Portland",
+          "_place_name:en": "Portland"
+        }
+      },
+      {
+        "lat": "42.8692006",
+        "lon": "-84.9030517",
+        "addresstype": "town",
+        "display_name": "Portland, Ionia County, Michigan, 48875, United States",
+        "address": {
+          "postcode": "48875",
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Portland",
+          "name:en": "Portland",
+          "_place_name:en": "Portland"
+        }
+      },
+      {
+        "lat": "36.5817089",
+        "lon": "-86.5163833",
+        "addresstype": "town",
+        "display_name": "Portland, Sumner County, Middle Tennessee, Tennessee, 37148, United States",
+        "address": {
+          "postcode": "37148",
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Portland",
+          "name:en": "Portland",
+          "_place_name:en": "Portland"
+        }
+      },
+      {
+        "lat": "40.9221629",
+        "lon": "-75.0979793",
+        "addresstype": "village",
+        "display_name": "Portland, Northampton County, Pennsylvania, 18351, United States",
+        "address": {
+          "postcode": "18351",
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Portland",
+          "name:en": "Portland",
+          "_place_name:en": "Portland"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Cambridge&countrycodes=gb&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "52.1975846",
+        "lon": "0.1391537",
+        "addresstype": "city",
+        "display_name": "Cambridge, Cambridgeshire, Cambridgeshire and Peterborough, England, United Kingdom",
+        "address": {
+          "country_code": "gb"
+        },
+        "namedetails": {
+          "name": "Cambridge",
+          "name:cy": "Caergrawnt",
+          "name:de": "Cambridge",
+          "name:en": "Cambridge",
+          "name:es": "Cambridge",
+          "name:fr": "Cambridge",
+          "name:he": "קיימברידג'",
+          "name:hi": "कैम्ब्रिज",
+          "name:hu": "Cambridge",
+          "name:ja": "ケンブリッジ",
+          "name:pt": "Cambridge"
+        }
+      },
+      {
+        "lat": "52.2055314",
+        "lon": "0.1186637",
+        "addresstype": "city",
+        "display_name": "Cambridge, Cambridgeshire, Cambridgeshire and Peterborough, England, CB2 3NR, United Kingdom",
+        "address": {
+          "postcode": "CB2 3NR",
+          "country_code": "gb"
+        },
+        "namedetails": {
+          "name": "Cambridge",
+          "name:cy": "Caergrawnt",
+          "name:en": "Cambridge",
+          "name:hu": "Cambridge"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Cambridge&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "52.1975846",
+        "lon": "0.1391537",
+        "addresstype": "city",
+        "display_name": "Cambridge, Cambridgeshire, Cambridgeshire and Peterborough, England, United Kingdom",
+        "address": {
+          "country_code": "gb"
+        },
+        "namedetails": {
+          "name": "Cambridge",
+          "name:cy": "Caergrawnt",
+          "name:de": "Cambridge",
+          "name:en": "Cambridge",
+          "name:es": "Cambridge",
+          "name:fr": "Cambridge",
+          "name:he": "קיימברידג'",
+          "name:hi": "कैम्ब्रिज",
+          "name:hu": "Cambridge",
+          "name:ja": "ケンブリッジ",
+          "name:pt": "Cambridge"
+        }
+      },
+      {
+        "lat": "52.2055314",
+        "lon": "0.1186637",
+        "addresstype": "city",
+        "display_name": "Cambridge, Cambridgeshire, Cambridgeshire and Peterborough, England, CB2 3NR, United Kingdom",
+        "address": {
+          "postcode": "CB2 3NR",
+          "country_code": "gb"
+        },
+        "namedetails": {
+          "name": "Cambridge",
+          "name:cy": "Caergrawnt",
+          "name:en": "Cambridge",
+          "name:hu": "Cambridge"
+        }
+      },
+      {
+        "lat": "42.3656347",
+        "lon": "-71.1040018",
+        "addresstype": "city",
+        "display_name": "Cambridge, Middlesex County, Massachusetts, United States",
+        "address": {
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Cambridge",
+          "name:en": "Cambridge",
+          "name:de": "Cambridge",
+          "_place_name:en": "Cambridge",
+          "name:ja": "ケンブリッジ"
+        }
+      },
+      {
+        "lat": "43.3600536",
+        "lon": "-80.3123023",
+        "addresstype": "city",
+        "display_name": "Cambridge, Region of Waterloo, Southwestern Ontario, Ontario, Canada",
+        "address": {
+          "country_code": "ca"
+        },
+        "namedetails": {
+          "name": "Cambridge",
+          "official_name": "City of Cambridge",
+          "name:en": "Cambridge"
+        }
+      },
+      {
+        "lat": "41.3025257",
+        "lon": "-90.1962861",
+        "addresstype": "village",
+        "display_name": "Cambridge, Henry County, Illinois, United States",
+        "address": {
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Cambridge",
+          "name:en": "Cambridge",
+          "_place_name:en": "Cambridge"
+        }
+      },
+      {
+        "lat": "-37.8917889",
+        "lon": "175.4691069",
+        "addresstype": "town",
+        "display_name": "Cambridge, Waipā District, Waikato, 3434, New Zealand",
+        "address": {
+          "postcode": "3434",
+          "country_code": "nz"
+        },
+        "namedetails": {
+          "name": "Cambridge",
+          "name:en": "Cambridge",
+          "name:ja": "ケンブリッジ"
+        }
+      },
+      {
+        "lat": "38.5700533",
+        "lon": "-76.0772680",
+        "addresstype": "town",
+        "display_name": "Cambridge, Dorchester County, Maryland, 21613, United States",
+        "address": {
+          "postcode": "21613",
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Cambridge",
+          "name:en": "Cambridge",
+          "_place_name:en": "Cambridge"
+        }
+      },
+      {
+        "lat": "41.8990768",
+        "lon": "-93.5294029",
+        "addresstype": "village",
+        "display_name": "Cambridge, Union Township, Story County, Iowa, United States",
+        "address": {
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Cambridge",
+          "name:en": "Cambridge",
+          "_place_name:en": "Cambridge"
+        }
+      },
+      {
+        "lat": "40.0247143",
+        "lon": "-81.5900711",
+        "addresstype": "town",
+        "display_name": "Cambridge, Cambridge Township, Guernsey County, Ohio, 43725, United States",
+        "address": {
+          "postcode": "43725",
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Cambridge",
+          "name:en": "Cambridge",
+          "_place_name:en": "Cambridge"
+        }
+      },
+      {
+        "lat": "38.2217369",
+        "lon": "-85.6166270",
+        "addresstype": "city",
+        "display_name": "Cambridge, Jefferson County, Kentucky, United States",
+        "address": {
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Cambridge",
+          "name:en": "Cambridge",
+          "_place_name:en": "Cambridge"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Newcastle+upon+Tyne&countrycodes=gb&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "54.9738474",
+        "lon": "-1.6131572",
+        "addresstype": "city",
+        "display_name": "Newcastle upon Tyne, Tyne and Wear, North East, England, United Kingdom",
+        "address": {
+          "country_code": "gb"
+        },
+        "namedetails": {
+          "name": "Newcastle upon Tyne",
+          "name:en": "Newcastle upon Tyne",
+          "_place_name:en": "Newcastle upon Tyne",
+          "name:fr": "Newcastle upon Tyne",
+          "name:he": "ניוקאסל",
+          "name:hu": "Newcastle",
+          "name:ja": "ニューカッスル・アポン・タイン",
+          "alt_name": "Newcastle"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Caerdydd&countrycodes=gb&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "51.4816546",
+        "lon": "-3.1791934",
+        "addresstype": "city",
+        "display_name": "Cardiff, Wales, CF10 2AF, United Kingdom",
+        "address": {
+          "postcode": "CF10 2AF",
+          "country_code": "gb"
+        },
+        "namedetails": {
+          "name": "Cardiff",
+          "name:cy": "Caerdydd",
+          "name:de": "Cardiff",
+          "name:en": "Cardiff",
+          "name:es": "Cardiff",
+          "name:fr": "Cardiff",
+          "name:he": "קרדיף",
+          "name:hi": "कार्डिफ़",
+          "name:hu": "Cardiff",
+          "name:ja": "カーディフ",
+          "name:pt": "Cardiff"
+        }
+      },
+      {
+        "lat": "51.5016662",
+        "lon": "-3.1929974",
+        "addresstype": "county",
+        "display_name": "Cardiff, Wales, CF, United Kingdom",
+        "address": {
+          "postcode": "CF",
+          "country_code": "gb"
+        },
+        "namedetails": {
+          "name": "Cardiff",
+          "name:cy": "Caerdydd",
+          "name:en": "Cardiff"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Paris&countrycodes=fr&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "48.8588897",
+        "lon": "2.3200410",
+        "addresstype": "suburb",
+        "display_name": "Paris, Ile-de-France, Metropolitan France, France",
+        "address": {
+          "country_code": "fr"
+        },
+        "namedetails": {
+          "name": "Paris",
+          "name:de": "Paris",
+          "name:es": "París",
+          "name:fr": "Paris",
+          "name:he": "פריז",
+          "name:hi": "पैरिस",
+          "name:hu": "Párizs",
+          "name:ja": "パリ",
+          "loc_name:fr": "Paname",
+          "old_name:fr": "Lutèce"
+        }
+      },
+      {
+        "lat": "48.8534951",
+        "lon": "2.3483915",
+        "addresstype": "city",
+        "display_name": "Paris, Ile-de-France, Metropolitan France, France",
+        "address": {
+          "country_code": "fr"
+        },
+        "namedetails": {
+          "name": "Paris",
+          "name:de": "Paris",
+          "name:es": "París",
+          "name:fr": "Paris",
+          "name:he": "פריז",
+          "name:hi": "पैरिस",
+          "name:hu": "Párizs",
+          "name:ja": "パリ",
+          "loc_name:fr": "Paname",
+          "old_name:fr": "Lutèce",
+          "name:en": "Paris",
+          "name:pt": "Paris",
+          "loc_name": "Paname",
+          "old_name": "Lutèce"
+        }
+      },
+      {
+        "lat": "48.8588897",
+        "lon": "2.3200410",
+        "addresstype": "city_district",
+        "display_name": "Paris, Ile-de-France, Metropolitan France, France",
+        "address": {
+          "country_code": "fr"
+        },
+        "namedetails": {
+          "name": "Paris",
+          "name:de": "Paris",
+          "name:es": "París",
+          "name:fr": "Paris",
+          "name:he": "פריז",
+          "name:hi": "पैरिस",
+          "name:hu": "Párizs",
+          "name:ja": "パリ",
+          "loc_name:fr": "Paname",
+          "old_name:fr": "Lutèce"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Paris&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "48.8588897",
+        "lon": "2.3200410",
+        "addresstype": "suburb",
+        "display_name": "Paris, Ile-de-France, Metropolitan France, France",
+        "address": {
+          "country_code": "fr"
+        },
+        "namedetails": {
+          "name": "Paris",
+          "name:de": "Paris",
+          "name:es": "París",
+          "name:fr": "Paris",
+          "name:he": "פריז",
+          "name:hi": "पैरिस",
+          "name:hu": "Párizs",
+          "name:ja": "パリ",
+          "loc_name:fr": "Paname",
+          "old_name:fr": "Lutèce"
+        }
+      },
+      {
+        "lat": "48.8534951",
+        "lon": "2.3483915",
+        "addresstype": "city",
+        "display_name": "Paris, Ile-de-France, Metropolitan France, France",
+        "address": {
+          "country_code": "fr"
+        },
+        "namedetails": {
+          "name": "Paris",
+          "name:de": "Paris",
+          "name:es": "París",
+          "name:fr": "Paris",
+          "name:he": "פריז",
+          "name:hi": "पैरिस",
+          "name:hu": "Párizs",
+          "name:ja": "パリ",
+          "loc_name:fr": "Paname",
+          "old_name:fr": "Lutèce",
+          "name:en": "Paris",
+          "name:pt": "Paris",
+          "loc_name": "Paname",
+          "old_name": "Lutèce"
+        }
+      },
+      {
+        "lat": "33.6617962",
+        "lon": "-95.5555130",
+        "addresstype": "town",
+        "display_name": "Paris, Lamar County, Texas, United States",
+        "address": {
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Paris",
+          "name:en": "Paris",
+          "_place_name:en": "Paris"
+        }
+      },
+      {
+        "lat": "48.8588897",
+        "lon": "2.3200410",
+        "addresstype": "city_district",
+        "display_name": "Paris, Ile-de-France, Metropolitan France, France",
+        "address": {
+          "country_code": "fr"
+        },
+        "namedetails": {
+          "name": "Paris",
+          "name:de": "Paris",
+          "name:es": "París",
+          "name:fr": "Paris",
+          "name:he": "פריז",
+          "name:hi": "पैरिस",
+          "name:hu": "Párizs",
+          "name:ja": "パリ",
+          "loc_name:fr": "Paname",
+          "old_name:fr": "Lutèce"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Saint-%C3%89tienne&countrycodes=fr&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "45.4401467",
+        "lon": "4.3873058",
+        "addresstype": "city",
+        "display_name": "Saint-Étienne, Loire, Auvergne-Rhône-Alpes, Metropolitan France, France",
+        "address": {
+          "country_code": "fr"
+        },
+        "namedetails": {
+          "name": "Saint-Étienne",
+          "name:fr": "Saint-Étienne",
+          "loc_name": "Sainté",
+          "_place_name:fr": "Saint-Étienne",
+          "name:hi": "सेंट इटियेन",
+          "name:hu": "Saint-Étienne",
+          "name:ja": "サン＝テティエンヌ"
+        }
+      },
+      {
+        "lat": "46.1148482",
+        "lon": "-0.5034125",
+        "addresstype": "village",
+        "display_name": "Saint-Étienne-la-Cigogne, Plaine-d'Argenson, Niort, Deux-Sèvres, Nouvelle-Aquitaine, Metropolitan France, 79360, France",
+        "address": {
+          "postcode": "79360",
+          "country_code": "fr"
+        },
+        "namedetails": {
+          "name": "Saint-Étienne-la-Cigogne",
+          "name:fr": "Saint-Étienne-la-Cigogne",
+          "alt_name": "Saint-Étienne"
+        }
+      },
+      {
+        "lat": "45.4096042",
+        "lon": "4.4849156",
+        "addresstype": "municipality",
+        "display_name": "Saint-Étienne, Loire, Auvergne-Rhône-Alpes, Metropolitan France, France",
+        "address": {
+          "country_code": "fr"
+        },
+        "namedetails": {
+          "name": "Saint-Étienne",
+          "name:fr": "Saint-Étienne"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Orleans&countrycodes=fr&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "47.9030936",
+        "lon": "1.9085115",
+        "addresstype": "city",
+        "display_name": "Orléans, Loiret, Centre-Val de Loire, Metropolitan France, 45000, France",
+        "address": {
+          "postcode": "45000",
+          "country_code": "fr"
+        },
+        "namedetails": {
+          "name": "Orléans",
+          "name:en": "Orléans",
+          "name:es": "Orleans",
+          "name:fr": "Orléans",
+          "name:he": "אורליאן",
+          "name:ja": "オルレアン",
+          "name:pt": "Orleães",
+          "alt_name:en": "Orleans",
+          "_place_name:fr": "Orléans",
+          "name:hi": "ऒर्ल्योन",
+          "name:hu": "Orléans"
+        }
+      },
+      {
+        "lat": "47.8672710",
+        "lon": "1.9979360",
+        "addresstype": "municipality",
+        "display_name": "Orléans, Loiret, Centre-Val de Loire, Metropolitan France, France",
+        "address": {
+          "country_code": "fr"
+        },
+        "namedetails": {
+          "name": "Orléans",
+          "name:fr": "Orléans"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=M%C3%BCnchen&countrycodes=de&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "48.1371079",
+        "lon": "11.5753822",
+        "addresstype": "city",
+        "display_name": "Munich, Bavaria, Germany",
+        "address": {
+          "country_code": "de"
+        },
+        "namedetails": {
+          "name": "München",
+          "name:de": "München",
+          "name:en": "Munich",
+          "name:es": "Múnich",
+          "name:fr": "Munich",
+          "name:he": "מינכן",
+          "name:hi": "म्यूनिख",
+          "name:hu": "München",
+          "name:ja": "ミュンヘン",
+          "name:pt": "Munique",
+          "int_name": "Munich"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Muenchen&countrycodes=de&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "48.1371079",
+        "lon": "11.5753822",
+        "addresstype": "city",
+        "display_name": "Munich, Bavaria, Germany",
+        "address": {
+          "country_code": "de"
+        },
+        "namedetails": {
+          "name": "München",
+          "name:de": "München",
+          "name:en": "Munich",
+          "name:es": "Múnich",
+          "name:fr": "Munich",
+          "name:he": "מינכן",
+          "name:hi": "म्यूनिख",
+          "name:hu": "München",
+          "name:ja": "ミュンヘン",
+          "name:pt": "Munique",
+          "int_name": "Munich"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Frankfurt&countrycodes=de&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "50.1106444",
+        "lon": "8.6820917",
+        "addresstype": "city",
+        "display_name": "Frankfurt, Hesse, Germany",
+        "address": {
+          "country_code": "de"
+        },
+        "namedetails": {
+          "name": "Frankfurt am Main",
+          "name:cy": "Frankfurt am Main",
+          "name:de": "Frankfurt am Main",
+          "name:en": "Frankfurt",
+          "name:es": "Fráncfort del Meno",
+          "name:fr": "Francfort-sur-le-Main",
+          "name:he": "פרנקפורט על המיין",
+          "name:hi": "फ्रैंकफर्ट ऐम माइन",
+          "name:hu": "Frankfurt am Main",
+          "name:ja": "フランクフルト・アム・マイン",
+          "name:pt": "Frankfurt sobre o Meno",
+          "alt_name": "Mainhattan;Frankfurt a. M.;Frankfurt (Main)",
+          "reg_name": "Frankfurt",
+          "short_name": "FFM",
+          "alt_name:hu": "Majna-Frankfurt",
+          "alt_name:pt": "Francoforte do Meno",
+          "official_name": "Frankfurt am Main",
+          "_place_name:he": "פרנקפורט",
+          "_place_name:hi": "फ़्रैंकफ़र्ट",
+          "_place_alt_name": "Mainhattan;FFM;Frankfurt a. M.",
+          "official_name:de": "Frankfurt am Main",
+          "_place_short_name": "Frankfurt",
+          "alt_name:en": "Frankfort"
+        }
+      },
+      {
+        "lat": "52.3412273",
+        "lon": "14.5494520",
+        "addresstype": "city",
+        "display_name": "Frankfurt (Oder), Brandenburg, Germany",
+        "address": {
+          "country_code": "de"
+        },
+        "namedetails": {
+          "name": "Frankfurt (Oder)",
+          "name:de": "Frankfurt (Oder)",
+          "official_name": "Kreisfreie Stadt Frankfurt (Oder)",
+          "name:es": "Fráncfort del Óder",
+          "name:fr": "Francfort-sur-l'Oder",
+          "alt_name:de": "Frankfurt an der Oder"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Gy%C5%91r&countrycodes=hu&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "47.6835029",
+        "lon": "17.6342832",
+        "addresstype": "city",
+        "display_name": "Gyor, Győri járás, Győr-Moson-Sopron, Transdanubia, Hungary",
+        "address": {
+          "country_code": "hu"
+        },
+        "namedetails": {
+          "name": "Győr",
+          "name:de": "Raab",
+          "name:hu": "Győr",
+          "name:en": "Gyor",
+          "name:he": "גיור",
+          "name:ja": "ジェール"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Szekesfehervar&countrycodes=hu&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "47.1910169",
+        "lon": "18.4108110",
+        "addresstype": "city",
+        "display_name": "Székesfehérvár, Székesfehérvári járás, Fejér, Transdanubia, Hungary",
+        "address": {
+          "country_code": "hu"
+        },
+        "namedetails": {
+          "name": "Székesfehérvár",
+          "name:he": "סקשפהרוואר",
+          "name:hu": "Székesfehérvár",
+          "name:ja": "セーケシュフェヘールヴァール",
+          "old_name:de": "Stuhlweißenburg",
+          "_place_name:hu": "Székesfehérvár"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%E6%9D%B1%E4%BA%AC&countrycodes=jp&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "35.6768601",
+        "lon": "139.7638947",
+        "addresstype": "province",
+        "display_name": "Tokyo, Japan",
+        "address": {
+          "country_code": "jp"
+        },
+        "namedetails": {
+          "name": "東京都",
+          "name:de": "Tokio",
+          "name:en": "Tokyo",
+          "name:es": "Tokio",
+          "name:fr": "Tokyo",
+          "name:ja": "東京",
+          "name:pt": "Tóquio",
+          "name:cy": "Tokyo",
+          "name:he": "טוקיו",
+          "name:hi": "टोक्यो",
+          "name:hu": "Tokió",
+          "_place_name:ja": "東京都",
+          "official_name:en": "Tokyo Metropolis",
+          "official_name:ja": "東京都",
+          "old_name:fr": "Tokio",
+          "old_name:ja": "東亰"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%E5%A4%A7%E9%98%AA%E5%B8%82&countrycodes=jp&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "34.6937569",
+        "lon": "135.5014539",
+        "addresstype": "city",
+        "display_name": "Osaka, Osaka Prefecture, Japan",
+        "address": {
+          "country_code": "jp"
+        },
+        "namedetails": {
+          "name": "大阪市",
+          "name:en": "Osaka",
+          "name:es": "Osaka",
+          "name:fr": "Osaka",
+          "name:ja": "大阪市",
+          "name:cy": "Osaka",
+          "name:de": "Osaka",
+          "name:he": "אוסקה",
+          "name:hi": "ओसक",
+          "name:hu": "Oszaka",
+          "name:pt": "Osaka",
+          "alt_name": "大阪",
+          "old_name": "難波",
+          "alt_name:en": "Osaka City"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Kyoto&countrycodes=jp&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "35.0115754",
+        "lon": "135.7681441",
+        "addresstype": "city",
+        "display_name": "Kyoto, Kyoto Prefecture, Japan",
+        "address": {
+          "country_code": "jp"
+        },
+        "namedetails": {
+          "name": "京都市",
+          "name:en": "Kyoto",
+          "name:es": "Kioto",
+          "name:fr": "Kyoto",
+          "name:he": "קיוטו",
+          "name:ja": "京都市",
+          "name:pt": "Quioto",
+          "alt_name:es": "Quioto",
+          "name:cy": "Kyoto",
+          "name:de": "Kyōto",
+          "name:hi": "क्योटो",
+          "name:hu": "Kiotó"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=%E0%A4%AE%E0%A5%81%E0%A4%82%E0%A4%AC%E0%A4%88&countrycodes=in&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "19.0549990",
+        "lon": "72.8692035",
+        "addresstype": "city",
+        "display_name": "Mumbai, Mumbai Suburban District, Maharashtra, India",
+        "address": {
+          "country_code": "in"
+        },
+        "namedetails": {
+          "name": "Mumbai",
+          "name:en": "Mumbai",
+          "name:fr": "Bombay",
+          "name:he": "מומבאי",
+          "name:hi": "मुंबई",
+          "name:ja": "ムンバイ",
+          "alt_name:en": "Bombay",
+          "alt_name:fr": "Mumbai",
+          "name:de": "Mumbai",
+          "name:es": "Bombay",
+          "_place_name:fr": "Mumbai",
+          "old_name": "Bombay",
+          "alt_name:es": "Mumbai",
+          "old_name:fr": "Bombai"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Bombay&countrycodes=in&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "19.0549990",
+        "lon": "72.8692035",
+        "addresstype": "city",
+        "display_name": "Mumbai, Mumbai Suburban District, Maharashtra, India",
+        "address": {
+          "country_code": "in"
+        },
+        "namedetails": {
+          "name": "Mumbai",
+          "name:en": "Mumbai",
+          "name:fr": "Bombay",
+          "name:he": "מומבאי",
+          "name:hi": "मुंबई",
+          "name:ja": "ムンバイ",
+          "alt_name:en": "Bombay",
+          "alt_name:fr": "Mumbai",
+          "name:de": "Mumbai",
+          "name:es": "Bombay",
+          "_place_name:fr": "Mumbai",
+          "old_name": "Bombay",
+          "alt_name:es": "Mumbai",
+          "old_name:fr": "Bombai"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Hyderabad&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "17.3605890",
+        "lon": "78.4740613",
+        "addresstype": "city",
+        "display_name": "Hyderabad, Bahadurpura mandal, Hyderabad, Telangana, India",
+        "address": {
+          "country_code": "in"
+        },
+        "namedetails": {
+          "name": "Hyderabad",
+          "name:hi": "हैदराबाद",
+          "name:de": "Hyderabad",
+          "name:en": "Hyderabad",
+          "name:es": "Hyderabad",
+          "name:fr": "Hyderabad",
+          "name:he": "היידראבאד",
+          "name:hu": "Haidarábád",
+          "name:ja": "ハイデラバード",
+          "name:pt": "Haiderabade"
+        }
+      },
+      {
+        "lat": "25.4075358",
+        "lon": "68.3613456",
+        "addresstype": "city",
+        "display_name": "حیدرآباد, Hyderabad District, Hyderabad Division, Sindh, Pakistan",
+        "address": {
+          "country_code": "pk"
+        },
+        "namedetails": {
+          "name": "حیدرآباد",
+          "name:de": "Hyderabad",
+          "name:es": "Hyderabad",
+          "name:hi": "हैदराबाद",
+          "name:ja": "ハイデラバード",
+          "name:pt": "Hyderabad"
+        }
+      },
+      {
+        "lat": "25.3868287",
+        "lon": "68.3714971",
+        "addresstype": "city",
+        "display_name": "Hyderabad City Taluka, Hyderabad District, Hyderabad Division, Sindh, 91000, Pakistan",
+        "address": {
+          "postcode": "91000",
+          "country_code": "pk"
+        },
+        "namedetails": {
+          "name": "تعلقہ حیدرآباد شہر",
+          "name:en": "Hyderabad City Taluka",
+          "_place_name": "حیدرآباد",
+          "alt_name:en": "Hyderabad City Tehsil",
+          "name:de": "Hyderabad",
+          "_place_name:en": "Hyderabad",
+          "name:es": "Hyderabad",
+          "name:fr": "Hyderâbâd",
+          "name:hi": "हैदराबाद",
+          "name:ja": "ハイデラバード",
+          "name:pt": "Hyderabad"
+        }
+      },
+      {
+        "lat": "17.3887860",
+        "lon": "78.4610647",
+        "addresstype": "state_district",
+        "display_name": "Hyderabad, Telangana, India",
+        "address": {
+          "country_code": "in"
+        },
+        "namedetails": {
+          "name": "Hyderabad",
+          "official_name": "Hyderabad District"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=S%C3%A3o+Paulo&countrycodes=br&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "-23.5506507",
+        "lon": "-46.6333824",
+        "addresstype": "municipality",
+        "display_name": "São Paulo, Southeast Region, Brazil",
+        "address": {
+          "country_code": "br"
+        },
+        "namedetails": {
+          "name": "São Paulo",
+          "name:es": "San Pablo",
+          "name:he": "סאו פאולו",
+          "name:hi": "साओ पाउलो",
+          "name:ja": "サンパウロ",
+          "name:pt": "São Paulo",
+          "loc_name": "Sampa",
+          "official_name": "Município de São Paulo",
+          "name:de": "São Paulo",
+          "name:en": "São Paulo",
+          "_place_name:es": "São Paulo",
+          "name:fr": "São Paulo",
+          "old_name": "São Paulo de Piratininga",
+          "short_name": "São Paulo"
+        }
+      },
+      {
+        "lat": "-1.2043218",
+        "lon": "-47.1583944",
+        "addresstype": "suburb",
+        "display_name": "São Paulo, Capanema, Pará, North Region, 68700-540, Brazil",
+        "address": {
+          "postcode": "68700-540",
+          "country_code": "br"
+        },
+        "namedetails": {
+          "name": "São Paulo"
+        }
+      },
+      {
+        "lat": "-22.0702705",
+        "lon": "-48.4333875",
+        "addresstype": "state",
+        "display_name": "São Paulo, Southeast Region, Brazil",
+        "address": {
+          "country_code": "br"
+        },
+        "namedetails": {
+          "name": "São Paulo",
+          "name:de": "São Paulo",
+          "name:en": "São Paulo",
+          "name:es": "San Pablo",
+          "name:he": "סאו פאולו",
+          "name:hi": "साओ पाउलो",
+          "name:ja": "サンパウロ",
+          "name:pt": "São Paulo",
+          "short_name": "SP",
+          "official_name": "Estado de São Paulo",
+          "name:fr": "São Paulo",
+          "_place_name:ja": "サン・パウロ"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Sao+Jose+dos+Campos&countrycodes=br&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "-23.0555000",
+        "lon": "-45.9583375",
+        "addresstype": "municipality",
+        "display_name": "São José dos Campos, São Paulo, Southeast Region, Brazil",
+        "address": {
+          "country_code": "br"
+        },
+        "namedetails": {
+          "name": "São José dos Campos",
+          "name:en": "São José dos Campos",
+          "name:pt": "São José dos Campos",
+          "int_name": "Sao Jose dos Campos"
+        }
+      },
+      {
+        "lat": "-23.1867782",
+        "lon": "-45.8854538",
+        "addresstype": "city",
+        "display_name": "São José dos Campos, São Paulo, Southeast Region, Brazil",
+        "address": {
+          "country_code": "br"
+        },
+        "namedetails": {
+          "name": "São José dos Campos",
+          "name:pt": "São José dos Campos",
+          "int_name": "Sao Jose dos Campos"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Sydney&countrycodes=au&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "-33.8698439",
+        "lon": "151.2082848",
+        "addresstype": "city",
+        "display_name": "Sydney, New South Wales, Australia",
+        "address": {
+          "country_code": "au"
+        },
+        "namedetails": {
+          "name": "Sydney",
+          "name:en": "Sydney",
+          "name:he": "סידני",
+          "name:de": "Sydney",
+          "name:es": "Sídney",
+          "name:fr": "Sydney",
+          "name:hi": "सिड्णि",
+          "name:ja": "シドニー"
+        }
+      },
+      {
+        "lat": "-33.8890382",
+        "lon": "151.2050397",
+        "addresstype": "municipality",
+        "display_name": "City of Sydney, Inner West, Sydney, New South Wales, Australia",
+        "address": {
+          "country_code": "au"
+        },
+        "namedetails": {
+          "name": "City of Sydney",
+          "name:en": "City of Sydney",
+          "short_name": "Sydney"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Newcastle%2C+New+South+Wales&countrycodes=au&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "-32.9192953",
+        "lon": "151.7795348",
+        "addresstype": "suburb",
+        "display_name": "Newcastle, Newcastle-Maitland, New South Wales, 2300, Australia",
+        "address": {
+          "postcode": "2300",
+          "country_code": "au"
+        },
+        "namedetails": {
+          "name": "Newcastle",
+          "name:en": "Newcastle",
+          "name:ja": "ニューカッスル"
+        }
+      },
+      {
+        "lat": "-32.9272881",
+        "lon": "151.7812534",
+        "addresstype": "city",
+        "display_name": "Newcastle, Newcastle-Maitland, New South Wales, 2300, Australia",
+        "address": {
+          "postcode": "2300",
+          "country_code": "au"
+        },
+        "namedetails": {
+          "name": "Newcastle",
+          "name:en": "Newcastle",
+          "name:he": "ניוקאסל",
+          "name:ja": "ニューカッスル"
+        }
+      },
+      {
+        "lat": "-32.8762675",
+        "lon": "151.7039180",
+        "addresstype": "municipality",
+        "display_name": "City of Newcastle, Hexham, Newcastle-Maitland, New South Wales, Australia",
+        "address": {
+          "country_code": "au"
+        },
+        "namedetails": {
+          "name": "City of Newcastle",
+          "name:en": "City of Newcastle",
+          "alt_name": "Newcastle City Council",
+          "short_name": "Newcastle"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Perth&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [
+      {
+        "lat": "-31.9558967",
+        "lon": "115.8605784",
+        "addresstype": "city",
+        "display_name": "Perth, Western Australia, 6000, Australia",
+        "address": {
+          "postcode": "6000",
+          "country_code": "au"
+        },
+        "namedetails": {
+          "name": "Perth",
+          "name:cy": "Perth",
+          "name:de": "Perth",
+          "name:en": "Perth",
+          "name:es": "Perth",
+          "name:fr": "Perth",
+          "name:he": "פרת",
+          "name:hi": "पर्थ",
+          "name:hu": "Perth",
+          "name:ja": "パース",
+          "name:pt": "Perth"
+        }
+      },
+      {
+        "lat": "56.3958757",
+        "lon": "-3.4303103",
+        "addresstype": "city",
+        "display_name": "Perth, Perth and Kinross, Scotland, PH1 5TZ, United Kingdom",
+        "address": {
+          "postcode": "PH1 5TZ",
+          "country_code": "gb"
+        },
+        "namedetails": {
+          "name": "Perth",
+          "name:cy": "Perth",
+          "name:de": "Perth",
+          "name:en": "Perth",
+          "name:hu": "Perth"
+        }
+      },
+      {
+        "lat": "43.4935991",
+        "lon": "-81.0164111",
+        "addresstype": "county",
+        "display_name": "Perth County, Southwestern Ontario, Ontario, Canada",
+        "address": {
+          "country_code": "ca"
+        },
+        "namedetails": {
+          "name": "Perth County",
+          "_place_name": "Perth",
+          "official_name": "County of Perth"
+        }
+      },
+      {
+        "lat": "43.0175246",
+        "lon": "-74.1939820",
+        "addresstype": "village",
+        "display_name": "Town of Perth, Fulton County, New York, 12086, United States",
+        "address": {
+          "postcode": "12086",
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Town of Perth",
+          "name:en": "Town of Perth",
+          "_place_name": "Perth",
+          "official_name": "Town of Perth",
+          "_place_name:en": "Perth"
+        }
+      },
+      {
+        "lat": "44.8992423",
+        "lon": "-76.2487294",
+        "addresstype": "town",
+        "display_name": "Perth, Lanark County, Eastern Ontario, Ontario, Canada",
+        "address": {
+          "country_code": "ca"
+        },
+        "namedetails": {
+          "name": "Perth"
+        }
+      },
+      {
+        "lat": "48.7163932",
+        "lon": "-99.4579209",
+        "addresstype": "hamlet",
+        "display_name": "Perth, Towner County, North Dakota, United States",
+        "address": {
+          "country_code": "us"
+        },
+        "namedetails": {
+          "name": "Perth",
+          "name:en": "Perth",
+          "_place_name:en": "Perth"
+        }
+      }
+    ],
+    "https://nominatim.openstreetmap.org/search?q=Xyzzyville+Qwert&countrycodes=de&format=jsonv2&limit=10&addressdetails=1&namedetails=1": [],
+    "https://nominatim.openstreetmap.org/search?q=%D7%A2%D7%99%D7%A8+%D7%A9%D7%9C%D7%90+%D7%A7%D7%99%D7%99%D7%9E%D7%AA+%D7%91%D7%9B%D7%9C%D7%9C&countrycodes=il&format=jsonv2&limit=10&addressdetails=1&namedetails=1": []
+  }
+}

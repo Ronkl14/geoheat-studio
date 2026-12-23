@@ -1,0 +1,73 @@
+﻿City,Country,Latitude,Longitude,Visitors,Category,Date
+Jerusalem,Israel,31.7645,35.2162,209,Culture,2023-02-09
+Jerusalem,Israel,31.7682,35.2196,20,Transport,2024-05-23
+Jerusalem,Israel,31.7656,35.2197,10,Culture,2024-03-20
+Tel Aviv,Israel,32.0694,34.7718,201,Transport,2023-12-08
+Tel Aviv,Israel,32.0778,34.7889,132,Education,2023-08-13
+Tel Aviv,Israel,32.0824,34.7883,214,Culture,2024-12-14
+Haifa,Israel,32.833,34.9922,102,Health,2023-02-06
+Haifa,Israel,32.8079,34.9917,8,Culture,2023-05-10
+Haifa,Israel,32.8035,34.9869,99,Transport,2023-12-28
+Be'er Sheva,Israel,31.2523,34.7937,178,Education,2024-11-26
+Be'er Sheva,Israel,31.2536,34.7893,105,Education,2024-11-13
+Be'er Sheva,Israel,31.2387,34.7826,58,Culture,2023-02-11
+Be'er Ya'akov,Israel,31.947,34.831,150,Health,2023-06-20
+Be'er Ya'akov,Israel,31.9298,34.8465,162,Culture,2023-11-09
+Be'er Ya'akov,Israel,31.9577,34.841,126,Education,2023-08-15
+Rehovot,Israel,31.8936,34.8082,41,Education,2024-12-09
+Rehovot,Israel,31.8936,34.8158,137,Education,2023-09-12
+Rehovot,Israel,31.8836,34.8129,11,Transport,2023-12-28
+Rishon LeZion,Israel,31.9638,34.7867,47,Transport,2023-09-18
+Rishon LeZion,Israel,31.9794,34.786,62,Health,2023-07-24
+Rishon LeZion,Israel,31.9801,34.7834,131,Transport,2023-01-26
+Petah Tikva,Israel,32.0805,34.8827,182,Transport,2024-12-12
+Petah Tikva,Israel,32.1008,34.8848,61,Education,2023-08-07
+Petah Tikva,Israel,32.0822,34.8872,235,Education,2024-11-12
+Ramat Gan,Israel,32.0913,34.8024,174,Education,2024-12-25
+Ramat Gan,Israel,32.0733,34.8185,116,Transport,2023-12-13
+Ramat Gan,Israel,32.0812,34.8156,26,Health,2023-03-01
+Ashdod,Israel,31.7816,34.6578,211,Health,2024-11-12
+Ashdod,Israel,31.7818,34.6507,10,Education,2023-09-24
+Ashdod,Israel,31.8051,34.6484,228,Health,2023-01-09
+Ashkelon,Israel,31.6607,34.5715,200,Transport,2024-09-14
+Ashkelon,Israel,31.6793,34.5627,194,Transport,2024-11-19
+Ashkelon,Israel,31.6788,34.5718,216,Health,2023-09-17
+Netanya,Israel,32.3185,34.8587,51,Education,2023-03-05
+Netanya,Israel,32.3321,34.8644,147,Education,2024-11-17
+Netanya,Israel,32.3338,34.8595,203,Education,2023-04-07
+Eilat,Israel,29.5514,34.9536,134,Culture,2023-02-15
+Eilat,Israel,29.5529,34.9577,160,Health,2024-08-17
+Eilat,Israel,29.5591,34.9478,68,Transport,2023-08-05
+Tiberias,Israel,32.7897,35.529,85,Education,2023-07-03
+Tiberias,Israel,32.7836,35.5273,36,Health,2024-03-09
+Tiberias,Israel,32.8037,35.5406,61,Education,2024-08-06
+Safed,Israel,32.9793,35.5026,46,Culture,2024-06-14
+Safed,Israel,32.9555,35.4924,189,Transport,2023-06-18
+Safed,Israel,32.9634,35.5001,103,Transport,2024-09-03
+Kiryat Shmona,Israel,33.1957,35.5805,63,Education,2023-05-09
+Kiryat Shmona,Israel,33.1935,35.5777,74,Health,2024-11-27
+Kiryat Shmona,Israel,33.2207,35.5702,142,Culture,2024-02-09
+Modi'in,Israel,31.8806,35.0188,113,Education,2024-01-21
+Modi'in,Israel,31.8816,35.0102,160,Health,2023-05-28
+Modi'in,Israel,31.8826,35.0052,146,Culture,2024-10-05
+Sderot,Israel,31.5113,34.6011,33,Health,2024-01-06
+Sderot,Israel,31.5161,34.5931,83,Health,2024-08-17
+Sderot,Israel,31.5302,34.5923,210,Education,2024-01-01
+Herzliya,Israel,32.1519,34.8255,53,Culture,2023-08-04
+Herzliya,Israel,32.171,34.8284,173,Culture,2024-09-10
+Herzliya,Israel,32.1719,34.835,92,Health,2023-07-12
+Ness Ziona,Israel,31.9438,34.8054,8,Education,2024-07-06
+Ness Ziona,Israel,31.916,34.802,102,Transport,2023-12-10
+Ness Ziona,Israel,31.9157,34.7924,73,Culture,2023-05-12
+Givatayim,Israel,32.0861,34.822,145,Transport,2023-01-10
+Givatayim,Israel,32.0637,34.8062,90,Culture,2023-08-09
+Givatayim,Israel,32.0723,34.8065,134,Education,2023-05-27
+Mitzpe Ramon,Israel,30.5971,34.7991,15,Culture,2023-05-10
+Mitzpe Ramon,Israel,30.6133,34.7928,140,Health,2024-06-24
+Mitzpe Ramon,Israel,30.6239,34.7941,190,Health,2023-12-17
+Kfar Saba,Israel,32.1788,34.9116,212,Health,2023-11-19
+Kfar Saba,Israel,32.1839,34.9111,182,Health,2023-01-02
+Kfar Saba,Israel,32.164,34.9041,31,Culture,2024-09-02
+Ra'anana,Israel,32.1874,34.8764,179,Health,2024-05-01
+Ra'anana,Israel,32.1823,34.8653,133,Education,2023-12-24
+Ra'anana,Israel,32.1828,34.8801,221,Transport,2023-12-25
