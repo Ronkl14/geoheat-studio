@@ -2,13 +2,22 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-    <meta name="theme-color" content="#101727" />
-    <title>GeoHeat Studio — Spreadsheet to Map</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!--
+      Besides limiting injected content, connect-src backs the privacy statement: the page can
+      only send data to its own origin and to the place search service.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tile.openstreetmap.org https://*.tile.openstreetmap.fr; connect-src 'self' https://nominatim.openstreetmap.org; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <title>GeoHeat Studio: turn a spreadsheet into a map</title>
     <meta
       name="description"
-      content="Turn spreadsheet data into interactive, exportable geographic visualizations."
+      content="Turn CSV and Excel data into interactive heatmaps and marker maps. Free, open source, and your file never leaves your browser."
     />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   </head>
   <body>
     <div id="root"></div>

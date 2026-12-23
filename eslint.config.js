@@ -1,36 +1,15 @@
 import js from '@eslint/js';
-import tsParser from 'typescript-eslint';
+import { defineConfig } from 'eslint/config';
 import reactHooks from 'eslint-plugin-react-hooks';
 import reactRefresh from 'eslint-plugin-react-refresh';
+import tseslint from 'typescript-eslint';
 
-export default tsParser.config(
-  { ignores: ['dist/**', 'node_modules/**'] },
+export default defineConfig(
+  { ignores: ['dist/**', 'node_modules/**', 'playwright-report/**', 'test-results/**'] },
   js.configs.recommended,
-  ...tsParser.configs.recommended,
+  ...tseslint.configs.recommended,
   {
     files: ['src/**/*.{ts,tsx}'],
-    languageOptions: {
-      parserOptions: { ecmaFeatures: { jsx: true } },
-      globals: {
-        window: 'readonly',
-        document: 'readonly',
-        console: 'readonly',
-        fetch: 'readonly',
-        URL: 'readonly',
-        Blob: 'readonly',
-        File: 'readonly',
-        AbortSignal: 'readonly',
-        Date: 'readonly',
-        Math: 'readonly',
-        Object: 'readonly',
-        String: 'readonly',
-        Number: 'readonly',
-        Array: 'readonly',
-        Set: 'readonly',
-        Map: 'readonly',
-        RegExp: 'readonly',
-      },
-    },
     plugins: { 'react-hooks': reactHooks, 'react-refresh': reactRefresh },
     rules: {
       ...reactHooks.configs.flat.recommended.rules,
@@ -38,7 +17,20 @@ export default tsParser.config(
     },
   },
   {
-    files: ['tests/**/*.mjs'],
-    languageOptions: { globals: { test: 'readonly', assert: 'readonly', File: 'readonly' } },
+    files: ['tests/**/*.mjs', 'scripts/**/*.mjs'],
+    languageOptions: {
+      globals: Object.fromEntries(
+        [
+          'AbortController',
+          'File',
+          'Response',
+          'TextEncoder',
+          'URL',
+          'console',
+          'performance',
+          'process',
+        ].map((name) => [name, 'readonly']),
+      ),
+    },
   },
 );
