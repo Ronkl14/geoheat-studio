@@ -19,7 +19,17 @@ export function importFile(
     signal.addEventListener('abort', cancel);
     worker.onmessage = ({ data }: MessageEvent<ParseResponse>) =>
       finish(() => (data.ok ? resolve(data.result) : reject(new Error(data.message))));
-    worker.onerror = () => finish(() => reject(new Error('The file could not be read.')));
+    // Without a message, the worker itself failed to load, which says nothing about the file.
+    worker.onerror = ({ message }) =>
+      finish(() =>
+        reject(
+          new Error(
+            message
+              ? 'The file could not be read.'
+              : 'The import could not start. Check your connection and try again.',
+          ),
+        ),
+      );
     if (signal.aborted) cancel();
     else worker.postMessage({ file, options });
   });

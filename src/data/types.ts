@@ -4,7 +4,7 @@ export type NumberFormat = 'dot' | 'comma';
 export type DateOrder = 'dmy' | 'mdy';
 
 export type MappedColumn =
-  'latitude' | 'longitude' | 'place' | 'country' | 'value' | 'category' | 'date';
+  'latitude' | 'longitude' | 'place' | 'region' | 'country' | 'value' | 'category' | 'date';
 
 export type ColumnMapping = Record<MappedColumn, string> & {
   mode: 'coordinates' | 'places';
@@ -42,6 +42,8 @@ export type MappedPoint = {
   lat: number | null;
   lng: number | null;
   place: string;
+  /** State, province or district, which tells apart towns of the same name in one country. */
+  region: string;
   country: string;
   /** `null` when the value is missing or not a number. Never silently replaced with zero. */
   value: number | null;

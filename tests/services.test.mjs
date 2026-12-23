@@ -1,12 +1,21 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import Papa from 'papaparse';
 import { guessMapping } from '../src/data/columns.ts';
 import { applyPlaceMatches, mapRows, placeKey } from '../src/data/mapping.ts';
 import { binHeat, clusterLocations, groupLocations } from '../src/map/geometry.ts';
 import { assignCategoryColors, CATEGORY_COLORS, OTHER_COLOR } from '../src/map/palettes.ts';
 import { createMappedCsv, createProblemsCsv } from '../src/services/csvExport.ts';
-import { createGeocoder, readCandidates } from '../src/services/geocode.ts';
+import {
+  assessAnswer,
+  createGeocoder,
+  createPlaceQuery,
+  createSearchUrl,
+  distanceKm,
+  readAnswer,
+  simplerSpelling,
+} from '../src/services/geocode.ts';
 
 const readCsv = (text) => Papa.parse(text, { header: true }).data;
 
@@ -62,6 +71,7 @@ test('an exported file can be imported again with the same result', () => {
 
 const reply = (body, status = 200) => new Response(JSON.stringify(body), { status });
 const haifa = { display_name: 'Haifa, Israel', lat: '32.8', lon: '35.0', addresstype: 'city' };
+const ask = (text, country = '') => ({ text, place: text, country });
 const live = () => new AbortController().signal;
 
 test('geocoder caches answers and spaces out requests', async () => {
@@ -75,11 +85,24 @@ test('geocoder caches answers and spaces out requests', async () => {
       return reply([haifa]);
     },
   });
-  const [first] = await geocoder.search('Haifa', live());
-  assert.deepEqual(first, { name: 'Haifa, Israel', kind: 'city', lat: 32.8, lng: 35 });
-  await geocoder.search('  haifa ', live());
+  const { candidates, more } = await geocoder.search(ask('Haifa'), live());
+  assert.deepEqual(candidates, [
+    {
+      name: 'Haifa, Israel',
+      title: 'Haifa',
+      area: 'Israel',
+      kind: 'city',
+      lat: 32.8,
+      lng: 35,
+      settlement: true,
+      match: 'exact',
+      country: '',
+    },
+  ]);
+  assert.equal(more, false);
+  await geocoder.search(ask('  haifa '), live());
   assert.equal(times.length, 1, 'the second search is answered from the cache');
-  await geocoder.search('São Paulo, Brasil', live());
+  await geocoder.search(ask('São Paulo, Brasil'), live());
   assert.ok(times[1] - times[0] >= 55, `requests were ${times[1] - times[0]} ms apart`);
   assert.equal(new URL(urls[1]).searchParams.get('q'), 'São Paulo, Brasil');
 });
@@ -90,7 +113,7 @@ test('requests stay spaced even when the first one is sent late', async () => {
     minInterval: 60,
     fetch: async () => (times.push(performance.now()), reply([])),
   });
-  const both = [geocoder.search('a', live()), geocoder.search('b', live())];
+  const both = [geocoder.search(ask('a'), live()), geocoder.search(ask('b'), live())];
   const busyUntil = performance.now() + 40; // Blocks timers, as a slow page would.
   while (performance.now() < busyUntil);
   await Promise.all(both);
@@ -98,7 +121,7 @@ test('requests stay spaced even when the first one is sent late', async () => {
 });
 
 test('geocoder reports limits, outages and empty answers', async () => {
-  const search = (fetch) => createGeocoder({ fetch }).search('x', live());
+  const search = (fetch) => createGeocoder({ fetch }).search(ask('x'), live());
   await assert.rejects(
     search(async () => reply({}, 429)),
     /limiting requests/,
@@ -117,23 +140,115 @@ test('geocoder reports limits, outages and empty answers', async () => {
     search(async () => new Response('<html>')),
     /unexpected answer/,
   );
-  assert.deepEqual(await search(async () => reply([])), []);
+  assert.deepEqual((await search(async () => reply([]))).candidates, []);
 });
 
 test('a cancelled search never sends a request', async () => {
   let calls = 0;
   const geocoder = createGeocoder({ fetch: async () => (calls++, reply([])) });
-  await geocoder.search('a', live());
+  await geocoder.search(ask('a'), live());
   const controller = new AbortController();
-  const waiting = geocoder.search('b', controller.signal);
+  const waiting = geocoder.search(ask('b'), controller.signal);
   controller.abort();
   await assert.rejects(waiting, { name: 'AbortError' });
   assert.equal(calls, 1);
 });
 
+test('after a rate limit nothing is sent until the pause is over', async () => {
+  let calls = 0;
+  const geocoder = createGeocoder({ minInterval: 0, fetch: async () => (calls++, reply({}, 429)) });
+  await assert.rejects(geocoder.search(ask('a'), live()), /Try again in 60 seconds/);
+  await assert.rejects(geocoder.search(ask('b'), live()), /limiting requests/);
+  assert.equal(calls, 1);
+});
+
+test('a slow service is reported as such, and the search can be repeated', async () => {
+  let slow = true;
+  const geocoder = createGeocoder({
+    minInterval: 0,
+    timeout: 20,
+    fetch: (url, { signal }) =>
+      slow
+        ? new Promise((_, reject) => {
+            const hold = setTimeout(() => {}, 1000);
+            signal.addEventListener('abort', () => (clearTimeout(hold), reject(signal.reason)));
+          })
+        : Promise.resolve(reply([haifa])),
+  });
+  await assert.rejects(geocoder.search(ask('Haifa'), live()), /took too long/);
+  slow = false;
+  assert.equal((await geocoder.search(ask('Haifa'), live())).candidates.length, 1);
+});
+
+test('a recognized country limits the search instead of joining the text', () => {
+  const at = (place, region, country) => createPlaceQuery({ place, region, country });
+  assert.deepEqual(at('Haifa', '', 'IL'), { text: 'Haifa', place: 'Haifa', country: 'il' });
+  assert.equal(at('חיפה', '', 'ישראל').country, 'il');
+  assert.equal(at('Paris', 'Texas', 'USA').text, 'Paris, Texas');
+  assert.deepEqual(at('Leiden', '', 'Atlantis'), {
+    text: 'Leiden, Atlantis',
+    place: 'Leiden',
+    country: '',
+  });
+  const place = { place: 'Haifa', region: '' };
+  assert.equal(createPlaceQuery({ ...place, country: '' }, 'il').country, 'il');
+  assert.equal(createPlaceQuery({ ...place, country: 'Atlantis' }, 'il').country, '');
+  assert.match(createSearchUrl('Haifa', 'il'), /countrycodes=il/);
+});
+
+test('entering one town twice is not ambiguity, but two towns are', () => {
+  const town = (lat, lon, extra) => ({
+    display_name: 'Newtown, X',
+    lat: String(lat),
+    lon: String(lon),
+    addresstype: 'town',
+    address: { country_code: 'x' },
+    ...extra,
+  });
+  const read = (...entries) => readAnswer(entries, 'Newtown');
+  const twice = read(town(10, 10, { addresstype: 'suburb' }), town(10.01, 10.01));
+  assert.equal(twice.candidates.length, 1);
+  assert.equal(twice.candidates[0].kind, 'town', 'the town itself is preferred');
+  assert.equal(assessAnswer(twice), 'match');
+  assert.equal(assessAnswer(read(town(10, 10), town(12, 10))), 'ambiguous');
+  const abroad = read(town(10, 10), town(10.01, 10.01, { address: { country_code: 'y' } }));
+  assert.equal(abroad.candidates.length, 2, 'towns facing each other across a border both stay');
+  const street = town(10, 10, { addresstype: 'road' });
+  assert.equal(assessAnswer(read(street)), 'no-town');
+  assert.equal(assessAnswer(read()), 'none');
+  assert.equal(read(street, town(12, 10)).candidates[0].kind, 'town', 'towns come first');
+});
+
+test('another spelling is suggested only for apostrophes inside words', () => {
+  assert.equal(simplerSpelling("Modi'in"), 'Modiin');
+  assert.equal(simplerSpelling('Be’er Ya’akov'), 'Beer Yaakov');
+  assert.equal(simplerSpelling('Haifa'), '');
+});
+
+const recorded = (name) =>
+  JSON.parse(readFileSync(new URL(`fixtures/geo/${name}.json`, import.meta.url), 'utf8'));
+
+test('recorded real answers lead to the expected town for every reference case', async () => {
+  const { answers } = recorded('nominatim');
+  const geocoder = createGeocoder({
+    minInterval: 0,
+    fetch: async (url) => reply(answers[url] ?? assert.fail(`no recording of ${url}`)),
+  });
+  for (const item of recorded('cases')) {
+    const label = [item.place, item.region, item.country].join(' | ');
+    const answer = await geocoder.search(createPlaceQuery(item), live());
+    const verdict = assessAnswer(answer);
+    assert.equal(verdict, item.expect, label);
+    if (!item.at || verdict === 'no-town') continue;
+    const near = answer.candidates.filter((candidate) => distanceKm(candidate, item.at) <= item.km);
+    assert.ok(near.length, `${label}: the expected town is listed`);
+    if (verdict === 'match') assert.equal(near[0], answer.candidates[0], `${label}: listed first`);
+  }
+});
+
 test('malformed geocoding results are dropped', () => {
   const bad = [null, {}, { display_name: 'x', lat: '', lon: '1' }, { ...haifa, lat: '95' }];
-  assert.equal(readCandidates([...bad, haifa]).length, 1);
+  assert.equal(readAnswer([...bad, haifa], 'Haifa').candidates.length, 1);
 });
 
 const points = [

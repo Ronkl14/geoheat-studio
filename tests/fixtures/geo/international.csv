@@ -1,0 +1,36 @@
+city,region,country,latitude,longitude,value,category,date
+Paris,Texas,United States,33.6609,-95.5555,174,Education,2024-02-07
+Springfield,Illinois,United States,,,366,Health,2023-12-10
+Springfield,MO,USA,,,130,Transport,2024-02-13
+Springfield,,United States,,,200,Culture,2023-06-14
+Portland,,US,,,387,Education,2024-01-09
+Cambridge,,United Kingdom,,,53,Health,2023-11-10
+Cambridge,,,52.2,0.1167,326,Transport,2023-04-09
+Newcastle upon Tyne,,UK,,,224,Culture,2024-04-25
+Caerdydd,,GB,,,192,Education,2024-01-26
+Paris,,France,48.8534,2.3488,390,Health,2024-09-18
+Paris,,,,,105,Transport,2023-01-24
+Saint-Étienne,,France,,,211,Culture,2024-10-25
+Orleans,,FR,47.9029,1.9039,71,Education,2024-08-02
+München,,Deutschland,,,467,Health,2023-03-16
+Muenchen,,Germany,,,213,Transport,2024-05-10
+Frankfurt,,Germany,50.1155,8.6842,131,Culture,2024-07-21
+Győr,,Magyarország,,,123,Education,2024-08-18
+Szekesfehervar,,Hungary,,,343,Health,2024-02-06
+東京,,日本,35.6895,139.6917,330,Transport,2023-02-07
+大阪市,,日本,,,257,Culture,2024-09-08
+Kyoto,,Japan,,,232,Education,2024-08-14
+मुंबई,,भारत,19.0728,72.8826,72,Health,2023-04-03
+Bombay,,India,,,90,Transport,2024-09-03
+Hyderabad,,,,,164,Culture,2023-06-09
+São Paulo,,Brasil,-23.5475,-46.6361,415,Education,2023-01-24
+Sao Jose dos Campos,,Brazil,,,446,Health,2024-07-14
+Sydney,,Australia,,,382,Transport,2023-07-09
+Newcastle,New South Wales,Australia,-32.9295,151.7801,174,Culture,2023-08-09
+Perth,,,,,295,Education,2024-03-22
+Paris,,France,,,20,Health,2024-01-05
+PARIS,,france,,,22,Health,2024-01-06
+Xyzzyville Qwert,,Germany,,,3,Culture,2024-02-01
+,,Hungary,,,6,Culture,2024-02-02
+Szeged,,Hungary,246.25,20.15,8,Culture,2024-02-03
+Szeged,,Hungary,46.253,20.148,n/a,Culture,2024-02-03

@@ -15,6 +15,7 @@ const toCsv = (lines: unknown[][]) =>
 
 const STANDARD: [string, (point: MappedPoint) => unknown][] = [
   ['place', (p) => p.place],
+  ['region', (p) => p.region],
   ['country', (p) => p.country],
   ['latitude', (p) => p.lat],
   ['longitude', (p) => p.lng],
@@ -34,7 +35,16 @@ export function createMappedCsv(
   mapping?: ColumnMapping,
 ): string {
   const used = new Set<string>(
-    mapping ? [mapping.place, mapping.country, mapping.value, mapping.category, mapping.date] : [],
+    mapping
+      ? [
+          mapping.place,
+          mapping.region,
+          mapping.country,
+          mapping.value,
+          mapping.category,
+          mapping.date,
+        ]
+      : [],
   );
   if (mapping?.mode === 'coordinates') used.add(mapping.latitude).add(mapping.longitude);
   const extra = headers.filter((header) => !used.has(header));

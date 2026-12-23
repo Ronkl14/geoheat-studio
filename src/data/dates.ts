@@ -47,7 +47,8 @@ export function normalizeDate(input: unknown, order: DateOrder | null = null): s
   if (!text) return '';
   if (/^[12]\d{3}(?:\.0+)?$/.test(text)) return text.slice(0, 4);
 
-  let match = /^([12]\d{3})[-/.](\d{1,2})(?:[-/.](\d{1,2})(?:\D.*)?)?$/.exec(text);
+  let match =
+    /^([12]\d{3})(?:[-/.] ?|年)(\d{1,2})(?:(?:[-/.] ?|月)(\d{1,2})日?(?:\D.*)?)?[.月]?$/.exec(text);
   if (match) {
     const [, year, month, day] = match;
     if (day) return dayKey(+year, +month, +day);

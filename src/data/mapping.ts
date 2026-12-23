@@ -1,6 +1,8 @@
+import { countryCode } from './countries.ts';
 import { isInRange, parseCoordinate } from './coordinates.ts';
 import { detectDateOrder, normalizeDate } from './dates.ts';
 import { cellText } from './format.ts';
+import { typographicKey } from './names.ts';
 import { detectNumberFormat, parseNumber } from './numbers.ts';
 import type {
   ColumnMapping,
@@ -16,11 +18,16 @@ import type {
 export const NO_CATEGORY = '(No category)';
 export const ALL_RECORDS = 'All records';
 
-/** Identical place + country text shares one key, so a confirmed match applies to all of them. */
-export function placeKey(place: string, country: string): string {
-  return JSON.stringify(
-    [place, country].map((s) => s.normalize('NFC').trim().replace(/\s+/g, ' ').toLowerCase()),
-  );
+/**
+ * Rows that name the same place share one key, so a confirmed match applies to all of them.
+ * Israel, ישראל and IL count as the same country; a different region is a different place.
+ */
+export function placeKey(place: string, country: string, region = ''): string {
+  return JSON.stringify([
+    typographicKey(place),
+    countryCode(country) || typographicKey(country),
+    typographicKey(region),
+  ]);
 }
 
 export type ResolvedFormats = {
@@ -113,6 +120,7 @@ export function mapRows(
       ...position,
       ...(excluded ? { status: 'excluded' as const, reason: 'duplicate' as const } : {}),
       place,
+      region: text(mapping.region),
       country: text(mapping.country),
       value,
       category: mapping.category ? text(mapping.category) || NO_CATEGORY : ALL_RECORDS,
@@ -129,7 +137,7 @@ export function applyPlaceMatches(points: MappedPoint[], matches: PlaceMatches):
   if (!Object.keys(matches).length) return points;
   return points.map((point) => {
     if (point.status !== 'unresolved') return point;
-    const key = placeKey(point.place, point.country);
+    const key = placeKey(point.place, point.country, point.region);
     const match = Object.hasOwn(matches, key) ? matches[key] : undefined;
     if (!match) return point;
     return {
@@ -143,17 +151,26 @@ export function applyPlaceMatches(points: MappedPoint[], matches: PlaceMatches):
   });
 }
 
-export type PlaceGroup = { key: string; place: string; country: string; count: number };
+export type PlaceGroup = {
+  key: string;
+  place: string;
+  region: string;
+  country: string;
+  count: number;
+};
 
 /** Unique unresolved places, most frequent first so that effort goes where it matters. */
 export function pendingPlaces(points: MappedPoint[]): PlaceGroup[] {
   const groups = new Map<string, PlaceGroup>();
   for (const point of points) {
     if (point.status !== 'unresolved') continue;
-    const key = placeKey(point.place, point.country);
+    const key = placeKey(point.place, point.country, point.region);
     const group = groups.get(key);
     if (group) group.count++;
-    else groups.set(key, { key, place: point.place, country: point.country, count: 1 });
+    else {
+      const { place, region, country } = point;
+      groups.set(key, { key, place, region, country, count: 1 });
+    }
   }
   return [...groups.values()].sort((a, b) => b.count - a.count);
 }

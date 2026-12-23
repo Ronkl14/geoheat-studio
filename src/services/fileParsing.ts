@@ -78,6 +78,28 @@ export function buildTable(grid: unknown[][]): Omit<ParsedFile, 'source'> {
   };
 }
 
+/**
+ * Hebrew in the old Windows code page is runs of bytes E0 to FA and nothing else above ASCII.
+ * Western European text has single accented letters instead, and Cyrillic and Greek use capitals
+ * below E0.
+ */
+function looksHebrew(bytes: Uint8Array): boolean {
+  let letters = 0;
+  let inRuns = 0;
+  let run = 0;
+  for (const byte of [...bytes.subarray(0, 100_000), 0]) {
+    if (byte >= 0xe0 && byte <= 0xfa) {
+      run++;
+      continue;
+    }
+    letters += run;
+    if (run > 1) inRuns += run;
+    run = 0;
+    if (byte >= 0xc0) return false;
+  }
+  return letters > 3 && inRuns >= letters * 0.8;
+}
+
 function decodeText(bytes: Uint8Array, encoding?: string) {
   if (encoding) return { text: new TextDecoder(encoding).decode(bytes), encoding, guessed: false };
   if (bytes[0] === 0xff && bytes[1] === 0xfe)
@@ -97,8 +119,8 @@ function decodeText(bytes: Uint8Array, encoding?: string) {
     return { text, encoding: 'utf-8', guessed: false };
   } catch {
     // Not UTF-8. Older Excel versions save CSV in the regional Windows code page.
-    const text = new TextDecoder('windows-1252').decode(bytes);
-    return { text, encoding: 'windows-1252', guessed: true };
+    const legacy = looksHebrew(bytes) ? 'windows-1255' : 'windows-1252';
+    return { text: new TextDecoder(legacy).decode(bytes), encoding: legacy, guessed: true };
   }
 }
 
@@ -125,7 +147,7 @@ function parseDelimited(bytes: Uint8Array, options: ImportOptions): ParsedFile {
     );
   if (guessed)
     table.notices.push(
-      'The file is not in UTF-8. It was read as Western European; if letters look wrong, choose another text encoding.',
+      `The file is not in UTF-8. It was read as ${encoding === 'windows-1255' ? 'Hebrew' : 'Western European'}; if letters look wrong, choose another text encoding.`,
     );
   return { ...table, source: { kind: 'csv', encoding } };
 }

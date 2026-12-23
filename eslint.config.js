@@ -22,13 +22,18 @@ export default defineConfig(
       globals: Object.fromEntries(
         [
           'AbortController',
+          'AbortSignal',
+          'Buffer',
           'File',
           'Response',
           'TextEncoder',
           'URL',
           'console',
+          'fetch',
           'performance',
+          'clearTimeout',
           'process',
+          'setTimeout',
         ].map((name) => [name, 'readonly']),
       ),
     },
