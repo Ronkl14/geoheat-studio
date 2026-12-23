@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { ChevronLeft, ChevronRight, MapPin, X } from 'lucide-react';
-import { formatCount, formatValue } from '../data/format';
+import { describePlace, formatCount, formatValue } from '../data/format';
 import { REASON_TEXT, STATUS_TEXT, WARNING_TEXT } from '../data/messages';
 import type { MappedPoint } from '../data/types';
 import type { RowSelection } from './QualitySummary';
@@ -102,11 +102,15 @@ export default function RecordsTable({
             {rows.slice(page * PAGE, (page + 1) * PAGE).map((point) => (
               <tr key={point.id}>
                 <td>{point.rowNumber}</td>
-                <td dir="auto">{[point.place, point.country].filter(Boolean).join(', ')}</td>
+                <td>
+                  <bdi>{describePlace(point)}</bdi>
+                </td>
                 <td className="number">{point.lat ?? ''}</td>
                 <td className="number">{point.lng ?? ''}</td>
                 <td className="number">{point.value === null ? '' : formatValue(point.value)}</td>
-                <td dir="auto">{point.category}</td>
+                <td>
+                  <bdi>{point.category}</bdi>
+                </td>
                 <td>{point.dateKey || point.date}</td>
                 <td>
                   {selection === 'mapped' ? (

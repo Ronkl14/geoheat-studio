@@ -9,7 +9,8 @@ const FIELDS: Record<MappedColumn, { title: string; expects?: ColumnType }> = {
   latitude: { title: 'Latitude', expects: 'number' },
   longitude: { title: 'Longitude', expects: 'number' },
   place: { title: 'Place name' },
-  country: { title: 'Country or region' },
+  region: { title: 'State or region' },
+  country: { title: 'Country' },
   value: { title: 'Value (weight)', expects: 'number' },
   category: { title: 'Category' },
   date: { title: 'Date or year', expects: 'date' },
@@ -25,6 +26,7 @@ type Props = {
   workspace: Workspace;
   dataset: Dataset;
   mapping: ColumnMapping;
+  onChange: (change: Partial<ColumnMapping>) => void;
   onShowRows: (selection: RowSelection) => void;
   onResolvePlaces: () => void;
 };
@@ -33,16 +35,17 @@ export default function ColumnsPanel({
   workspace,
   dataset,
   mapping,
+  onChange: changeMapping,
   onShowRows,
   onResolvePlaces,
 }: Props) {
-  const { profiles, formats, quality, changeMapping } = workspace;
+  const { profiles, formats, quality } = workspace;
   const complete = isMappingComplete(mapping);
   const required: MappedColumn[] =
-    mapping.mode === 'coordinates' ? ['latitude', 'longitude'] : ['place', 'country'];
+    mapping.mode === 'coordinates' ? ['latitude', 'longitude'] : ['place', 'region', 'country'];
   const optional: MappedColumn[] =
     mapping.mode === 'coordinates'
-      ? ['value', 'category', 'date', 'place', 'country']
+      ? ['value', 'category', 'date', 'place', 'region', 'country']
       : ['value', 'category', 'date'];
 
   const renderField = (field: MappedColumn) => {
@@ -51,7 +54,7 @@ export default function ColumnsPanel({
     const mismatch =
       field === 'value' && profile && profile.type !== expects && profile.type !== 'empty';
     return (
-      <label className="field" key={field}>
+      <label className="field row" key={field}>
         <span>{title}</span>
         <select
           aria-label={title}
@@ -91,7 +94,7 @@ export default function ColumnsPanel({
           </label>
         ))}
       </fieldset>
-      {required.map(renderField)}
+      <div className="group">{required.map(renderField)}</div>
       {!complete && (
         <Notice tone="warning">
           {mapping.mode === 'coordinates'
@@ -108,7 +111,7 @@ export default function ColumnsPanel({
       <p className="hint">
         The value sets how strongly a row counts in the heatmap. Without one, every row counts once.
       </p>
-      {optional.map(renderField)}
+      <div className="group">{optional.map(renderField)}</div>
 
       {formats?.numberAmbiguous && (
         <Notice tone="warning">
@@ -123,9 +126,9 @@ export default function ColumnsPanel({
         </Notice>
       )}
       {(mapping.value || mapping.date) && (
-        <div className="field-pair">
+        <div className="group">
           {mapping.value && (
-            <label className="field">
+            <label className="field row">
               <span>Number format</span>
               <select
                 value={mapping.numberFormat}
@@ -144,7 +147,7 @@ export default function ColumnsPanel({
             </label>
           )}
           {mapping.date && (
-            <label className="field">
+            <label className="field row">
               <span>Date order</span>
               <select
                 value={mapping.dateOrder}

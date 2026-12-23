@@ -1,3 +1,5 @@
+import type { CSSProperties } from 'react';
+import { Check } from 'lucide-react';
 import { basemaps, type BasemapName } from '../map/basemaps';
 import { palettes, paletteCss, type PaletteName } from '../map/palettes';
 import { DEFAULT_STYLE, type MapStyle } from '../map/style';
@@ -27,43 +29,47 @@ export default function StylePanel({ style, hasValueColumn, onChange }: Props) {
   );
   return (
     <>
-      <h3>Heatmap</h3>
-      <label className="check">
+      <label className="switch">
+        <b>Heatmap</b>
         <input
           type="checkbox"
+          role="switch"
+          aria-label="Show heatmap"
           checked={style.showHeat}
           onChange={(e) => onChange({ showHeat: e.target.checked })}
         />
-        Show heatmap
       </label>
-      <fieldset disabled={!style.showHeat} className="plain">
+      <fieldset disabled={!style.showHeat} className="group">
         <legend className="sr-only">Heatmap settings</legend>
-        <label className="field">
+        <label className="field row">
           <span>Weight</span>
           <select
             value={style.weighted && hasValueColumn ? 'value' : 'count'}
             disabled={!hasValueColumn}
             onChange={(e) => onChange({ weighted: e.target.value === 'value' })}
           >
-            <option value="value">By the value column</option>
-            <option value="count">Every row counts once</option>
+            <option value="value">Value column</option>
+            <option value="count">Row count</option>
           </select>
           {!hasValueColumn && <small>Choose a value column to weight the heatmap.</small>}
         </label>
-        <label className="field">
-          <span>Colors</span>
-          <select
-            value={style.palette}
-            onChange={(e) => onChange({ palette: e.target.value as PaletteName })}
-          >
-            {Object.entries(palettes).map(([name, { label }]) => (
-              <option key={name} value={name}>
-                {label}
-              </option>
-            ))}
-          </select>
-        </label>
-        <div className="ramp" style={{ background: paletteCss(style.palette) }} aria-hidden />
+        <div className="palettes" role="radiogroup" aria-label="Colors">
+          <p>
+            <span>Colors</span> {palettes[style.palette].label}
+          </p>
+          {(Object.keys(palettes) as PaletteName[]).map((name) => (
+            <label key={name} title={palettes[name].label}>
+              <input
+                type="radio"
+                name="palette"
+                aria-label={palettes[name].label}
+                checked={style.palette === name}
+                onChange={() => onChange({ palette: name })}
+              />
+              <span style={{ background: paletteCss(name) }} />
+            </label>
+          ))}
+        </div>
         {SLIDERS.map(({ key, label, min, max, step }) => (
           <label className="slider" key={key}>
             <span>{label}</span>
@@ -76,44 +82,57 @@ export default function StylePanel({ style, hasValueColumn, onChange }: Props) {
               step={step}
               value={style[key]}
               aria-valuetext={display(key, style[key])}
+              style={{ '--level': `${((style[key] - min) / (max - min)) * 100}%` } as CSSProperties}
               onChange={(e) => onChange({ [key]: Number(e.target.value) })}
             />
           </label>
         ))}
       </fieldset>
-      <h3>Markers</h3>
-      <label className="check">
+      <label className="switch">
+        <b>Markers</b>
         <input
           type="checkbox"
+          role="switch"
+          aria-label="Show markers"
           checked={style.showMarkers}
           onChange={(e) => onChange({ showMarkers: e.target.checked })}
         />
-        Show markers
       </label>
-      <label className="check">
-        <input
-          type="checkbox"
-          checked={style.cluster}
-          disabled={!style.showMarkers}
-          onChange={(e) => onChange({ cluster: e.target.checked })}
-        />
-        Group nearby markers
-      </label>
-      <p className="hint">Very large numbers of markers are always grouped.</p>
+      <div className="group">
+        <label className="switch">
+          <span>
+            Group nearby markers
+            <small>Very large numbers are always grouped</small>
+          </span>
+          <input
+            type="checkbox"
+            role="switch"
+            aria-label="Group nearby markers"
+            checked={style.cluster}
+            disabled={!style.showMarkers}
+            onChange={(e) => onChange({ cluster: e.target.checked })}
+          />
+        </label>
+      </div>
       <h3>Base map</h3>
-      <label className="field">
-        <span className="sr-only">Base map</span>
-        <select
-          value={style.basemap}
-          onChange={(e) => onChange({ basemap: e.target.value as BasemapName })}
-        >
-          {Object.entries(basemaps).map(([name, { label }]) => (
-            <option key={name} value={name}>
-              {label}
-            </option>
-          ))}
-        </select>
-      </label>
+      <fieldset className="group choices">
+        <legend className="sr-only">Base map</legend>
+        {(Object.keys(basemaps) as BasemapName[]).map((name) => (
+          <label key={name}>
+            <input
+              type="radio"
+              name="basemap"
+              checked={style.basemap === name}
+              onChange={() => onChange({ basemap: name })}
+            />
+            <span>
+              {basemaps[name].label}
+              <small>{basemaps[name].detail}</small>
+            </span>
+            <Check size={16} aria-hidden />
+          </label>
+        ))}
+      </fieldset>
       <button className="button wide" disabled={isDefault} onClick={() => onChange(DEFAULT_STYLE)}>
         Reset appearance
       </button>

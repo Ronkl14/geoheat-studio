@@ -5,6 +5,8 @@ import type { MappedPoint, RawRow } from '../data/types';
 import { attributionText, basemaps, isMuted } from '../map/basemaps';
 import { renderMapImage, type ImageOptions, type MarkerGlyph } from '../map/exportImage';
 import { clusterLocations, groupLocations, isReady, type Cluster } from '../map/geometry';
+import type { PlaceCandidate } from '../services/geocode';
+import { createCanvasRenderer } from '../map/canvasRenderer';
 import { HeatLayer } from '../map/HeatLayer';
 import { OTHER_COLOR } from '../map/palettes';
 import { createPopup } from '../map/popup';
@@ -13,11 +15,14 @@ import type { MapStyle } from '../map/style';
 export type ViewBounds = { south: number; west: number; north: number; east: number };
 export type MapHandle = {
   fit(): void;
+  zoomBy(step: number): void;
   showRecord(point: MappedPoint): void;
   exportImage(
     details: Pick<ImageOptions, 'title' | 'subtitle' | 'legend' | 'categories'>,
   ): Promise<Blob>;
 };
+/** Search results shown on the map while the user compares them. */
+export type Preview = { candidates: PlaceCandidate[]; active: number };
 type Props = {
   ref: Ref<MapHandle>;
   points: MappedPoint[];
@@ -27,6 +32,7 @@ type Props = {
   valueLabel: string;
   colors: Map<string, string>;
   style: MapStyle;
+  preview: Preview | null;
   /** The view is fitted to the data when this changes, and not on every filter change. */
   fitKey: string;
   onViewChange: (bounds: ViewBounds) => void;
@@ -36,6 +42,9 @@ const CLUSTER_RADIUS = 44;
 /** Above this many separate markers in view, they are grouped even when grouping is off. */
 const MAX_MARKERS = 2500;
 const CLUSTER_MAX_ZOOM = 17;
+const LEGEND_SPACE = 220;
+/** Further out the world repeats, so this is only passed when the data needs it. */
+const MIN_ZOOM = 2;
 
 /** The base map is only a backdrop, so the data stays usable if it cannot be loaded. */
 async function loadLand(signal: AbortSignal): Promise<GeoJSON.MultiPolygon | null> {
@@ -55,6 +64,7 @@ export default function MapView({
   valueLabel,
   colors,
   style,
+  preview,
   fitKey,
   onViewChange,
 }: Props) {
@@ -62,6 +72,8 @@ export default function MapView({
   const mapRef = useRef<L.Map | null>(null);
   const heatRef = useRef<HeatLayer | null>(null);
   const glyphs = useRef<MarkerGlyph[]>([]);
+  const fittedView = useRef<{ center: L.LatLng; zoom: number } | null>(null);
+  const latestFit = useRef<() => void>(() => {});
   const locations = useMemo(() => groupLocations(points), [points]);
   const { basemap, showHeat, showMarkers, cluster, weighted } = style;
   const { palette, radius, blur, intensity, opacity } = style;
@@ -69,11 +81,10 @@ export default function MapView({
   useEffect(() => {
     const map = L.map(root.current!, {
       zoomControl: false,
-      minZoom: 2,
+      minZoom: MIN_ZOOM,
       worldCopyJump: true,
     }).setView([25, 10], 2);
     mapRef.current = map;
-    L.control.zoom({ position: 'bottomright' }).addTo(map);
     L.control.scale({ position: 'bottomright', imperial: false }).addTo(map);
     const heatPane = map.createPane('heat');
     heatPane.style.zIndex = '350';
@@ -81,7 +92,14 @@ export default function MapView({
     heatRef.current = new HeatLayer('heat');
 
     // The map must be told when panels open or close around it.
-    const observer = new ResizeObserver(() => map.invalidateSize({ animate: false }));
+    const observer = new ResizeObserver(() => {
+      // A view the user has not changed keeps showing all of the data in the new space.
+      const fitted = fittedView.current;
+      const untouched =
+        fitted?.zoom === map.getZoom() && map.distance(fitted.center, map.getCenter()) < 1;
+      map.invalidateSize({ animate: false });
+      if (untouched) latestFit.current();
+    });
     observer.observe(root.current!);
     return () => {
       observer.disconnect();
@@ -104,7 +122,7 @@ export default function MapView({
       };
     }
     let layer: L.GeoJSON | null = null;
-    const renderer = L.canvas({ pane: 'tilePane', padding: 0.5 });
+    const renderer = createCanvasRenderer({ pane: 'tilePane', padding: 0.5 });
     const request = new AbortController();
     void loadLand(request.signal).then((land) => {
       if (!land || request.signal.aborted) return;
@@ -163,7 +181,7 @@ export default function MapView({
     const map = mapRef.current;
     if (!map || !showMarkers) return;
     const group = L.layerGroup().addTo(map);
-    const renderer = L.canvas({ padding: 0.3 });
+    const renderer = createCanvasRenderer({ padding: 0.3 });
     let clusters: Cluster[] = [];
     let clusteredAt = '';
 
@@ -251,23 +269,66 @@ export default function MapView({
     };
   }, [locations, rows, extraColumns, valueLabel, colors, showMarkers, cluster]);
 
+  const candidates = preview?.candidates;
+  const activeCandidate = preview?.active ?? -1;
+  const pins = useRef<L.Marker[]>([]);
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !candidates?.length) return;
+    const group = L.layerGroup().addTo(map);
+    pins.current = candidates.map(({ lat, lng }, index) =>
+      L.marker([lat, lng], {
+        interactive: false,
+        keyboard: false,
+        icon: L.divIcon({ className: 'pin', html: String(index + 1), iconSize: [26, 26] }),
+      }).addTo(group),
+    );
+    const bounds = L.latLngBounds(candidates.map(({ lat, lng }) => [lat, lng]));
+    map.fitBounds(bounds, { maxZoom: 9, animate: false, padding: [56, 56] });
+    return () => {
+      group.remove();
+      pins.current = [];
+    };
+  }, [candidates]);
+  useEffect(() => {
+    pins.current.forEach((pin, index) => {
+      pin.getElement()?.classList.toggle('active', index === activeCandidate);
+      pin.setZIndexOffset(index === activeCandidate ? 1000 : -index);
+    });
+  }, [candidates, activeCandidate]);
+
   const fitToData = () => {
     if (!mapRef.current || !locations.length) return;
     const bounds = L.latLngBounds(locations.map(({ lat, lng }) => [lat, lng]));
     const map = mapRef.current;
+    map.setMinZoom(0);
     // Leave room for the legend, unless that would cost a whole zoom level.
-    const besideLegend = L.point(215 + 40, 56 + 36);
+    const besideLegend = L.point(LEGEND_SPACE + 64, 28 + 40);
     const roomy =
       map.getSize().x > 640 &&
       map.getBoundsZoom(bounds, false, besideLegend) === map.getBoundsZoom(bounds);
-    map.fitBounds(bounds, {
-      maxZoom: 12,
-      animate: false,
-      paddingTopLeft: [roomy ? 215 : 20, roomy ? 56 : 44],
-      paddingBottomRight: [roomy ? 40 : 20, roomy ? 36 : 20],
-    });
+    const fit = (left: number, right: number, bottom: number) =>
+      map.fitBounds(bounds, {
+        maxZoom: 12,
+        animate: false,
+        paddingTopLeft: [left, 28],
+        paddingBottomRight: [right, bottom],
+      });
+    if (roomy) fit(LEGEND_SPACE, 64, 40);
+    else fit(24, 24, map.getSize().x <= 640 ? 110 : 28);
+    // Seeing all of the data matters more than the closer zoom.
+    const legend = map.getContainer().closest('.map-area')?.querySelector<HTMLElement>('.legend');
+    if (!roomy && legend && map.getSize().x > 640) {
+      const top = map.getSize().y - legend.offsetHeight - 24;
+      const isCovered = locations.some(({ lat, lng }) => {
+        const { x, y } = map.latLngToContainerPoint([lat, lng]);
+        return x < LEGEND_SPACE && y > top;
+      });
+      if (isCovered) fit(LEGEND_SPACE, 64, 40);
+    }
+    map.setMinZoom(Math.min(MIN_ZOOM, map.getZoom()));
+    fittedView.current = { center: map.getCenter(), zoom: map.getZoom() };
   };
-  const latestFit = useRef(fitToData);
   useEffect(() => {
     latestFit.current = fitToData;
   });
@@ -275,6 +336,7 @@ export default function MapView({
 
   useImperativeHandle(ref, () => ({
     fit: fitToData,
+    zoomBy: (step) => mapRef.current?.setZoom(mapRef.current.getZoom() + step),
     showRecord(point) {
       const map = mapRef.current;
       if (!map || !isReady(point)) return;

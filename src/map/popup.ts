@@ -1,4 +1,4 @@
-import { cellText, formatValue } from '../data/format';
+import { cellText, describePlace, formatValue } from '../data/format';
 import type { MappedPoint, RawRow } from '../data/types';
 
 const MAX_RECORDS = 25;
@@ -18,17 +18,14 @@ export function createPopup(
   const add = (tag: string, text: string, parent: HTMLElement = root) => {
     const element = document.createElement(tag);
     element.textContent = text;
+    element.dir = 'auto';
     parent.append(element);
     return element;
   };
   if (points.length > 1) add('p', `${points.length} records`).className = 'popup-count';
   for (const point of points.slice(0, MAX_RECORDS)) {
     const record = add('section', '');
-    add(
-      'h3',
-      [point.place, point.country].filter(Boolean).join(', ') || `Row ${point.rowNumber}`,
-      record,
-    );
+    add('h3', describePlace(point) || `Row ${point.rowNumber}`, record);
     const list = add('dl', '', record);
     const row = rows[point.id - 1] ?? {};
     const fields: [string, string][] = [

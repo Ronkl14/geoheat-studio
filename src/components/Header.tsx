@@ -1,10 +1,19 @@
-import { useEffect, useRef, useState } from 'react';
-import { ChevronDown, CircleHelp, Download, Github } from 'lucide-react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { ChevronDown, CircleHelp, PanelLeft, PanelRight, Share } from 'lucide-react';
 
 export type ExportAction = { label: string; detail: string; disabled: boolean; run: () => void };
-type Props = { actions: ExportAction[]; onHelp: () => void };
+type Props = {
+  actions: ExportAction[];
+  /** Name and size of the open dataset. */
+  title: ReactNode;
+  leftOpen: boolean;
+  /** Undefined while there is nothing to explore. */
+  rightOpen: boolean | undefined;
+  onToggle: (side: 'left' | 'right') => void;
+  onHelp: () => void;
+};
 
-export default function Header({ actions, onHelp }: Props) {
+export default function Header({ actions, title, leftOpen, rightOpen, onToggle, onHelp }: Props) {
   const [open, setOpen] = useState(false);
   const menu = useRef<HTMLDivElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
@@ -29,31 +38,32 @@ export default function Header({ actions, onHelp }: Props) {
   return (
     <header className="topbar">
       <div className="brand">
-        <img src="/favicon.svg" alt="" width="26" height="26" />
-        <h1>GeoHeat Studio</h1>
-        <p>Turn a spreadsheet into a map</p>
-      </div>
-      <nav aria-label="Application">
-        <a
-          className="button quiet"
-          href="https://github.com/Ronkl14/geoheat-studio"
-          target="_blank"
-          rel="noreferrer"
+        <button
+          className="icon-button panel-toggle"
+          title={leftOpen ? 'Hide data panel' : 'Show data panel'}
+          aria-label="Data panel"
+          aria-pressed={leftOpen}
+          onClick={() => onToggle('left')}
         >
-          <Github size={16} aria-hidden /> <span>Source code</span>
-        </a>
-        <button className="button quiet" onClick={onHelp}>
-          <CircleHelp size={16} aria-hidden /> <span>Help</span>
+          <PanelLeft size={18} aria-hidden />
+        </button>
+        <img src="/favicon.svg" alt="" width="24" height="24" />
+        <h1>GeoHeat Studio</h1>
+      </div>
+      <div className="document">{title}</div>
+      <nav aria-label="Application">
+        <button className="icon-button" title="Help" aria-label="Help" onClick={onHelp}>
+          <CircleHelp size={18} aria-hidden />
         </button>
         <div className="menu" ref={menu}>
           <button
             ref={trigger}
-            className="button primary"
+            className="button"
             aria-expanded={open}
             aria-controls="export-menu"
             onClick={() => setOpen(!open)}
           >
-            <Download size={16} aria-hidden /> Export <ChevronDown size={14} aria-hidden />
+            <Share size={15} aria-hidden /> Export <ChevronDown size={14} aria-hidden />
           </button>
           {open && (
             <div id="export-menu" className="menu-items">
@@ -73,6 +83,17 @@ export default function Header({ actions, onHelp }: Props) {
             </div>
           )}
         </div>
+        {rightOpen !== undefined && (
+          <button
+            className="icon-button panel-toggle"
+            title={rightOpen ? 'Hide explore panel' : 'Show explore panel'}
+            aria-label="Explore panel"
+            aria-pressed={rightOpen}
+            onClick={() => onToggle('right')}
+          >
+            <PanelRight size={18} aria-hidden />
+          </button>
+        )}
       </nav>
     </header>
   );

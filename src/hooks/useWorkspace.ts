@@ -1,4 +1,4 @@
-import { useCallback, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { guessMapping, profileColumns } from '../data/columns';
 import { createDemoDataset } from '../data/demo';
 import { applyPlaceMatches, mapRows, pendingPlaces, resolveFormats } from '../data/mapping';
@@ -64,6 +64,15 @@ export function useWorkspace(onLoaded: (dataset: Dataset | null) => void) {
   const update = useCallback((change: (current: Loaded) => Partial<Loaded>) => {
     setLoaded((current) => current && { ...current, ...change(current) });
   }, []);
+
+  // Reloading the page starts over, which would silently discard the work of matching places.
+  const hasMatches = Object.keys(loaded?.matches ?? {}).length > 0;
+  useEffect(() => {
+    if (!hasMatches) return;
+    const warn = (event: BeforeUnloadEvent) => event.preventDefault();
+    window.addEventListener('beforeunload', warn);
+    return () => window.removeEventListener('beforeunload', warn);
+  }, [hasMatches]);
 
   const dataset = loaded?.dataset ?? null;
   const mapping = loaded?.mapping ?? null;

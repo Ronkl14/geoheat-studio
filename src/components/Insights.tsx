@@ -41,21 +41,7 @@ export default function Insights({ points, mapping, view, colors }: Props) {
   const topPeriod = Math.max(1, ...periods.map(({ count }) => count));
 
   return (
-    <aside className="insights" aria-label="Summary">
-      <fieldset className="segmented">
-        <legend className="sr-only">Summarize</legend>
-        {(['all', 'view'] as const).map((option) => (
-          <label key={option}>
-            <input
-              type="radio"
-              name="scope"
-              checked={scope === option}
-              onChange={() => setScope(option)}
-            />
-            <span>{option === 'all' ? 'All shown' : 'Visible area'}</span>
-          </label>
-        ))}
-      </fieldset>
+    <div className="insights">
       <dl className="figures">
         <div>
           <dt>Mapped rows</dt>
@@ -66,9 +52,25 @@ export default function Insights({ points, mapping, view, colors }: Props) {
           <dd>{formatCount(locations)}</dd>
         </div>
       </dl>
+      {!points.length && (
+        <p className="hint">Figures and charts appear here once rows are on the map.</p>
+      )}
+      {points.length > 0 && (
+        <label className="switch">
+          <span>Visible area only</span>
+          <input
+            type="checkbox"
+            role="switch"
+            checked={scope === 'view'}
+            onChange={(e) => setScope(e.target.checked ? 'view' : 'all')}
+          />
+        </label>
+      )}
       {stats && (
         <section>
-          <h2 dir="auto">{mapping.value}</h2>
+          <h3>
+            <bdi>{mapping.value}</bdi>
+          </h3>
           <dl className="stats">
             {(
               [
@@ -94,14 +96,14 @@ export default function Insights({ points, mapping, view, colors }: Props) {
       )}
       {categories.length > 0 && (
         <section>
-          <h2>
+          <h3>
             Rows by <span dir="auto">{mapping.category}</span>
-          </h2>
+          </h3>
           <ul className="bars">
             {categories.slice(0, TOP).map(({ label, count }) => (
               <li key={label}>
-                <span dir="auto" title={label}>
-                  {label}
+                <span title={label}>
+                  <bdi>{label}</bdi>
                 </span>
                 <b>{formatCount(count)}</b>
                 <i
@@ -121,7 +123,7 @@ export default function Insights({ points, mapping, view, colors }: Props) {
       )}
       {periods.length > 1 && (
         <section>
-          <h2>Rows by {periods[0].label.length === 4 ? 'year' : 'month'}</h2>
+          <h3>Rows by {periods[0].label.length === 4 ? 'year' : 'month'}</h3>
           <ol className="columns">
             {periods.map(({ label, count }, index) => (
               <li key={label} title={`${label}: ${formatCount(count)}`}>
@@ -140,6 +142,6 @@ export default function Insights({ points, mapping, view, colors }: Props) {
           </ol>
         </section>
       )}
-    </aside>
+    </div>
   );
 }

@@ -45,16 +45,18 @@ export default function FilterPanel({
 
   return (
     <>
-      <p className="hint strong" role="status">
-        Showing {formatCount(shown)} of {formatCount(total)} mapped rows
-      </p>
-      <button
-        className="button wide"
-        disabled={!hasActiveFilters(filters)}
-        onClick={() => onChange(NO_FILTERS)}
-      >
-        Clear filters
-      </button>
+      <div className="filter-status">
+        <p>
+          Showing {formatCount(shown)} of {formatCount(total)} mapped rows
+        </p>
+        <button
+          className="button small"
+          disabled={!hasActiveFilters(filters)}
+          onClick={() => onChange(NO_FILTERS)}
+        >
+          Clear filters
+        </button>
+      </div>
 
       <h3>Category</h3>
       {hasCategoryColumn ? (
@@ -67,7 +69,7 @@ export default function FilterPanel({
               None
             </button>
           </div>
-          <ul className="checks">
+          <ul className="checks group">
             {visible.map(({ label, count }) => (
               <li key={label}>
                 <label className="check">
@@ -96,21 +98,24 @@ export default function FilterPanel({
       <h3>Date</h3>
       {years.length ? (
         <>
-          <label className="field">
-            <span>Year</span>
-            <select
-              value={singleYear}
-              onChange={(e) => onChange({ ...filters, from: e.target.value, to: e.target.value })}
-            >
-              <option value="">{filters.from || filters.to ? 'Custom range' : 'All years'}</option>
-              {years.map((year) => (
-                <option key={year}>{year}</option>
-              ))}
-            </select>
-          </label>
-          <div className="field-pair">
+          <div className="group">
+            <label className="field row">
+              <span>Year</span>
+              <select
+                aria-label="Year"
+                value={singleYear}
+                onChange={(e) => onChange({ ...filters, from: e.target.value, to: e.target.value })}
+              >
+                <option value="">
+                  {filters.from || filters.to ? 'Custom range' : 'All years'}
+                </option>
+                {years.map((year) => (
+                  <option key={year}>{year}</option>
+                ))}
+              </select>
+            </label>
             {(['from', 'to'] as const).map((bound) => (
-              <label className="field" key={bound}>
+              <label className="field row" key={bound}>
                 <span>{bound === 'from' ? 'From' : 'To'}</span>
                 {daily ? (
                   <input

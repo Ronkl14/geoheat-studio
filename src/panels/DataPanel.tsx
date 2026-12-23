@@ -1,10 +1,9 @@
-import { useRef } from 'react';
-import { ArrowRight, FileSpreadsheet, Loader2, Lock, Trash2, Upload } from 'lucide-react';
+import { ArrowRight, FileSpreadsheet, Loader2, FolderOpen, Lock, Trash2 } from 'lucide-react';
 import Notice from '../components/Notice';
 import { cellText, formatCount, plural } from '../data/format';
 import { DEMO_NAME } from '../data/demo';
 import type { Workspace } from '../hooks/useWorkspace';
-import { ACCEPTED_FILES } from '../services/fileParsing.constants';
+import { isRightToLeft } from '../data/names';
 
 const ENCODINGS = [
   ['utf-8', 'Unicode (UTF-8)'],
@@ -21,54 +20,44 @@ const ENCODINGS = [
   ['euc-kr', 'Korean (EUC-KR)'],
 ];
 
-type Props = { workspace: Workspace; onNext: () => void; onHelp: () => void };
+type Props = {
+  workspace: Workspace;
+  onOpenFile: () => void;
+  onNext: () => void;
+  onHelp: () => void;
+};
 
-export default function DataPanel({ workspace, onNext, onHelp }: Props) {
-  const { dataset, importing, error, openFile, reopen, cancelImport, loadDemo, clear } = workspace;
-  const input = useRef<HTMLInputElement>(null);
+export default function DataPanel({ workspace, onOpenFile, onNext, onHelp }: Props) {
+  const { dataset, importing, error, reopen, cancelImport, loadDemo, clear } = workspace;
   const { sheets, sheet, encoding } = dataset?.source ?? {};
   return (
     <>
-      <div className="dropzone">
-        {importing ? (
-          <div className="importing" role="status">
-            <Loader2 size={18} className="spin" aria-hidden />
-            <span>Reading {importing}</span>
-            <button className="button small" onClick={cancelImport}>
-              Cancel
+      {importing ? (
+        <div className="importing group" role="status">
+          <Loader2 size={18} className="spin" aria-hidden />
+          <span>Reading {importing}</span>
+          <button className="button small" onClick={cancelImport}>
+            Cancel
+          </button>
+        </div>
+      ) : (
+        <div className="open-file">
+          <button className="button primary wide" onClick={onOpenFile}>
+            <FolderOpen size={16} aria-hidden /> {dataset ? 'Open another file' : 'Open a file'}
+          </button>
+          <p className="hint">
+            CSV or Excel, or drop it anywhere on this page.{' '}
+            <button className="link inline" onClick={onHelp}>
+              Which data works?
             </button>
-          </div>
-        ) : (
-          <>
-            <button className="button primary" onClick={() => input.current?.click()}>
-              <Upload size={16} aria-hidden /> {dataset ? 'Open another file' : 'Open a file'}
-            </button>
-            <p>
-              or drop a CSV or Excel (.xlsx) file anywhere on this page.{' '}
-              <button className="link inline" onClick={onHelp}>
-                Which data works?
-              </button>
-            </p>
-          </>
-        )}
-        <input
-          ref={input}
-          type="file"
-          accept={ACCEPTED_FILES}
-          hidden
-          aria-label="Data file"
-          onChange={(event) => {
-            const file = event.target.files?.[0];
-            event.target.value = '';
-            if (file) openFile(file);
-          }}
-        />
-      </div>
+          </p>
+        </div>
+      )}
       {error && <Notice tone="error">{error}</Notice>}
 
       {dataset ? (
         <>
-          <div className="file-card">
+          <div className="file-card group">
             <FileSpreadsheet size={18} aria-hidden />
             <div>
               <strong title={dataset.name}>{dataset.name}</strong>
@@ -92,7 +81,7 @@ export default function DataPanel({ workspace, onNext, onHelp }: Props) {
             </Notice>
           ))}
           {sheets && sheets.length > 1 && (
-            <label className="field">
+            <label className="field row group">
               <span>Sheet</span>
               <select value={sheet} onChange={(e) => reopen({ sheet: e.target.value })}>
                 {sheets.map((name) => (
@@ -102,7 +91,7 @@ export default function DataPanel({ workspace, onNext, onHelp }: Props) {
             </label>
           )}
           {!dataset.isDemo && dataset.source.kind === 'csv' && (
-            <label className="field">
+            <label className="field row group">
               <span>Text encoding</span>
               <select value={encoding} onChange={(e) => reopen({ encoding: e.target.value })}>
                 {ENCODINGS.map(([value, label]) => (
@@ -117,12 +106,20 @@ export default function DataPanel({ workspace, onNext, onHelp }: Props) {
             </label>
           )}
           <h3>Preview</h3>
-          <div className="table-scroll" tabIndex={0} role="region" aria-label="Dataset preview">
+          <div
+            className="table-scroll"
+            dir={isRightToLeft(dataset.headers.join(' ')) ? 'rtl' : 'ltr'}
+            tabIndex={0}
+            role="region"
+            aria-label="Dataset preview"
+          >
             <table>
               <thead>
                 <tr>
                   {dataset.headers.map((header) => (
-                    <th key={header}>{header}</th>
+                    <th key={header}>
+                      <bdi>{header}</bdi>
+                    </th>
                   ))}
                 </tr>
               </thead>
@@ -130,8 +127,8 @@ export default function DataPanel({ workspace, onNext, onHelp }: Props) {
                 {dataset.rows.slice(0, 5).map((row, index) => (
                   <tr key={index}>
                     {dataset.headers.map((header) => (
-                      <td key={header} dir="auto">
-                        {cellText(row[header])}
+                      <td key={header}>
+                        <bdi>{cellText(row[header])}</bdi>
                       </td>
                     ))}
                   </tr>
@@ -146,13 +143,7 @@ export default function DataPanel({ workspace, onNext, onHelp }: Props) {
             Check columns <ArrowRight size={16} aria-hidden />
           </button>
         </>
-      ) : (
-        !importing && (
-          <button className="button wide" onClick={loadDemo}>
-            Load the demo dataset
-          </button>
-        )
-      )}
+      ) : null}
       {dataset && !dataset.isDemo && (
         <button className="link" onClick={loadDemo}>
           Go back to the demo ({DEMO_NAME.toLowerCase()})

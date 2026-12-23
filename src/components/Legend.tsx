@@ -24,7 +24,7 @@ export default function Legend({
   if (!style.showHeat && !showCategories) return null;
   const others = categories.length - CATEGORY_COLORS.length;
   return (
-    <section className="legend" aria-label="Legend">
+    <section className="legend material" aria-label="Legend">
       {style.showHeat && (
         <div>
           <h2>{weightLabel}</h2>
