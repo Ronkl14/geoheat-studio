@@ -65,10 +65,14 @@ export default function HelpDialog({ onClose }: { onClose: () => void }) {
             Only the location is required: latitude and longitude in degrees (WGS 84), or place
             names that you match one by one.
           </li>
+          <li>
+            For place names, add country and state columns. They separate places that share a name,
+            and countries can be written in many languages or as a code, such as IL.
+          </li>
           <li>Column names and order do not matter. Unused columns are kept in the export.</li>
           <li>
-            Also read: decimal commas, 51°30′26″N notation, semicolon and tab separators, and
-            non-Latin text.
+            Also read: decimal commas, 51°30′26″N notation, semicolon and tab separators, and any
+            script, including right-to-left.
           </li>
           <li>Files can be up to 50 MB. Older .xls files must be saved as .xlsx first.</li>
         </ul>

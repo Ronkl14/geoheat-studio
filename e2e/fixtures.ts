@@ -3,6 +3,11 @@ import { test as base, expect, type Page } from '@playwright/test';
 
 const TILE = `<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256"><rect width="256" height="256" fill="#d7e3ea" stroke="#c3d2da"/></svg>`;
 
+/** How Chromium and WebKit, and Firefox, log a request that failed. */
+const FAILED_REQUEST = /^Failed to load resource|Reason: CORS request did not succeed/;
+/** Leaflet 1.9 copies every property of a mouse event, including two that Firefox deprecates. */
+const LEAFLET_IN_FIREFOX = /MouseEvent\.moz(Pressure|InputSource) is deprecated/;
+
 type Fixtures = { external: string[]; allowFailedRequests: boolean };
 /** Replaces the external services, and fails a test on any console problem or unexpected request. */
 export const test = base.extend<Fixtures>({
@@ -15,7 +20,8 @@ export const test = base.extend<Fixtures>({
       page.on('pageerror', (error) => problems.push(error.message));
       page.on('console', (message) => {
         const text = message.text();
-        if (allowFailedRequests && text.startsWith('Failed to load resource')) return;
+        if (allowFailedRequests && FAILED_REQUEST.test(text)) return;
+        if (LEAFLET_IN_FIREFOX.test(text)) return;
         if (['error', 'warning'].includes(message.type())) problems.push(text);
       });
       page.on('request', (request) => {
