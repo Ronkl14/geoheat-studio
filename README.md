@@ -118,4 +118,4 @@ Issues and pull requests are welcome. Please describe the problem first for larg
 
 ## License
 
-No license has been chosen yet, so default copyright applies.
+[MIT](LICENSE). Map data and tiles have their own terms, listed above.

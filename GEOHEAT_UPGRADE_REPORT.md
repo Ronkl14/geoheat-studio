@@ -98,15 +98,14 @@ The browser tests run against the production build and fail on any console warni
 
 See "Limitations" in the README. In short: points only, one place search at a time, nothing saved between visits. The land outline (about 260 kB compressed) is coarse when zoomed in, and downloads only when chosen.
 
-**No license.** The repository has no license file, so others may not legally reuse it. This is the owner's decision and was not made here; MIT is a common choice for a project like this.
+**License.** The repository had none. MIT was added at the owner's request.
 
 ## 8. Recommended next steps
 
-1. Choose a license.
-2. Save and reopen a workspace as a local file.
-3. Import and export GeoJSON.
-4. Accept a single "latitude, longitude" column.
-5. Marker size by value.
+1. Save and reopen a workspace as a local file.
+2. Import and export GeoJSON.
+3. Accept a single "latitude, longitude" column.
+4. Marker size by value.
 
 ## 9. Deployment readiness
 
